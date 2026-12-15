@@ -31,7 +31,7 @@ class TestCaloriesMethods(unittest.TestCase):
 
 	def test_convert_known_calories_to_u_s_therms(self):
 		self.assertAlmostEqual(0.356995242, units.energy.calories.to_u_s_therms(9000000.0), places=1)
-		self.assertAlmostEqual(0.475993657, units.energy.calories.to_u_s_therms(12e6), places=1)
+		self.assertAlmostEqual(0.475993657, units.energy.calories.to_u_s_therms(12.0e6), places=1)
 		self.assertAlmostEqual(3.974558932, units.energy.calories.to_u_s_therms(100200300.0), places=1)
 
 	def test_convert_known_calories_to_watt_hours(self):
@@ -50,9 +50,9 @@ class TestCaloriesMethods(unittest.TestCase):
 		self.assertAlmostEqual(8.64069, units.energy.calories.to_foot_pounds(2.8), places=1)
 
 	def test_convert_known_calories_to_electronvolts(self):
-		self.assertAlmostEqual(237800626261534.66, units.energy.calories.to_electronvolts(0.0000091), places=1)
-		self.assertAlmostEqual(20905549561453600.0, units.energy.calories.to_electronvolts(0.0008), places=1)
-		self.assertAlmostEqual(32142282450734908.0, units.energy.calories.to_electronvolts(0.00123), places=1)
+		self.assertAlmostEqual(206043.1996039, units.energy.calories.to_electronvolts(7.89e-15), places=1)
+		self.assertAlmostEqual(117515.1328539, units.energy.calories.to_electronvolts(4.5e-15), places=1)
+		self.assertAlmostEqual(522028.3346112, units.energy.calories.to_electronvolts(1.999e-14), places=1)
 
 if __name__ == '__main__':
     unittest.main()

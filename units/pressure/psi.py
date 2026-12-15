@@ -12,4 +12,14 @@ def to_atmospheres(value):
 	return value / 14.69596432068
 def to_torrs(value): 
 	return value / 0.01933679515879
+def to_kilopascals(value): 
+	return value * 6.8947572931683613
+def to_hectopascals(value): 
+	return value * 68.947572931683613
+def to_megapascals(value): 
+	return value / 145.03773773020922
+def to_millimetres_of_mercury(value): 
+	return value * 51.71492520387193
+def to_inches_of_mercury(value): 
+	return value * 2.0360206773177925
 

@@ -5,7 +5,7 @@
 # </auto-generated>
 
 def to_square_metres(value): 
-	return value * 1e+6
+	return value * 1.0e+6
 def to_square_miles(value): 
 	return value / 2.58999
 def to_square_yards(value): 

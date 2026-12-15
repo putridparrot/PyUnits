@@ -29,5 +29,30 @@ class TestBarsMethods(unittest.TestCase):
 		self.assertAlmostEqual(14518.29290, units.pressure.bars.to_psi(1001.0), places=1)
 		self.assertAlmostEqual(87.0226, units.pressure.bars.to_psi(6.0), places=1)
 
+	def test_convert_known_bars_to_kilopascals(self):
+		self.assertAlmostEqual(3660.0, units.pressure.bars.to_kilopascals(36.6), places=1)
+		self.assertAlmostEqual(508.0, units.pressure.bars.to_kilopascals(5.08), places=1)
+		self.assertAlmostEqual(670.0, units.pressure.bars.to_kilopascals(6.7), places=1)
+
+	def test_convert_known_bars_to_hectopascals(self):
+		self.assertAlmostEqual(55550.0, units.pressure.bars.to_hectopascals(55.55), places=1)
+		self.assertAlmostEqual(6700.0, units.pressure.bars.to_hectopascals(6.7), places=1)
+		self.assertAlmostEqual(98760.0, units.pressure.bars.to_hectopascals(98.76), places=1)
+
+	def test_convert_known_bars_to_megapascals(self):
+		self.assertAlmostEqual(1.999, units.pressure.bars.to_megapascals(19.99), places=1)
+		self.assertAlmostEqual(7.0, units.pressure.bars.to_megapascals(70.0), places=1)
+		self.assertAlmostEqual(4.5, units.pressure.bars.to_megapascals(45.0), places=1)
+
+	def test_convert_known_bars_to_millimetres_of_mercury(self):
+		self.assertAlmostEqual(3375.277091305, units.pressure.bars.to_millimetres_of_mercury(4.5), places=1)
+		self.assertAlmostEqual(68180.59724437, units.pressure.bars.to_millimetres_of_mercury(90.9), places=1)
+		self.assertAlmostEqual(12751.04678938, units.pressure.bars.to_millimetres_of_mercury(17.0), places=1)
+
+	def test_convert_known_bars_to_inches_of_mercury(self):
+		self.assertAlmostEqual(32.48298163111, units.pressure.bars.to_inches_of_mercury(1.1), places=1)
+		self.assertAlmostEqual(1246.017645386, units.pressure.bars.to_inches_of_mercury(42.195), places=1)
+		self.assertAlmostEqual(9833.484439236, units.pressure.bars.to_inches_of_mercury(333.0), places=1)
+
 if __name__ == '__main__':
     unittest.main()

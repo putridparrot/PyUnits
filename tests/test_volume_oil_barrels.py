@@ -85,9 +85,9 @@ class TestOilBarrelsMethods(unittest.TestCase):
 		self.assertAlmostEqual(16128.0, units.volume.oil_barrels.to_u_s_fluid_ounces(3.0), places=1)
 
 	def test_convert_known_oil_barrels_to_u_s_cups(self):
-		self.assertAlmostEqual(36434.5849, units.volume.oil_barrels.to_u_s_cups(55.0), places=1)
-		self.assertAlmostEqual(455.0, units.volume.oil_barrels.to_u_s_cups(0.686847), places=1)
-		self.assertAlmostEqual(6094.51, units.volume.oil_barrels.to_u_s_cups(9.2), places=1)
+		self.assertAlmostEqual(4502.4, units.volume.oil_barrels.to_u_s_cups(6.7), places=1)
+		self.assertAlmostEqual(43008.0, units.volume.oil_barrels.to_u_s_cups(64.0), places=1)
+		self.assertAlmostEqual(223776.0, units.volume.oil_barrels.to_u_s_cups(333.0), places=1)
 
 	def test_convert_known_oil_barrels_to_cubic_metres(self):
 		self.assertAlmostEqual(1.1129112, units.volume.oil_barrels.to_cubic_metres(7.0), places=1)

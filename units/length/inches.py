@@ -20,4 +20,8 @@ def to_miles(value):
 	return value / 63360.0
 def to_nautical_miles(value): 
 	return value / 72913.4
+def to_micrometres(value): 
+	return value * 25400.0
+def to_nanometres(value): 
+	return value * 2.54e+7
 

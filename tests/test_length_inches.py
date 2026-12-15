@@ -49,5 +49,15 @@ class TestInchesMethods(unittest.TestCase):
 		self.assertAlmostEqual(1.69318704, units.length.inches.to_nautical_miles(123456.0), places=1)
 		self.assertAlmostEqual(1.37423326, units.length.inches.to_nautical_miles(100200.0), places=1)
 
+	def test_convert_known_inches_to_micrometres(self):
+		self.assertAlmostEqual(230886.0, units.length.inches.to_micrometres(9.09), places=1)
+		self.assertAlmostEqual(107175.3, units.length.inches.to_micrometres(4.2195), places=1)
+		self.assertAlmostEqual(431800.0, units.length.inches.to_micrometres(17.0), places=1)
+
+	def test_convert_known_inches_to_nanometres(self):
+		self.assertAlmostEqual(230886.0, units.length.inches.to_nanometres(0.00909), places=1)
+		self.assertAlmostEqual(205740.0, units.length.inches.to_nanometres(0.0081), places=1)
+		self.assertAlmostEqual(107175.3, units.length.inches.to_nanometres(0.0042195), places=1)
+
 if __name__ == '__main__':
     unittest.main()

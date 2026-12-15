@@ -14,14 +14,34 @@ def to_giga_bits_per_second(value):
 	return value / 125000.0
 def to_tera_bits_per_second(value): 
 	return value / 1.25e+8
+def to_peta_bits_per_second(value): 
+	return value / 1.25e+11
 def to_mega_bytes_per_second(value): 
 	return value / 1000.0
 def to_giga_bytes_per_second(value): 
-	return value / 1e+6
+	return value / 1.0e+6
 def to_tera_bytes_per_second(value): 
-	return value / 1e+9
+	return value / 1.0e+9
+def to_peta_bytes_per_second(value): 
+	return value / 1.0e+12
 def to_kibibits_per_second(value): 
 	return value * 7.8125
 def to_mebibits_per_second(value): 
-	return value * 0.00762939
+	return value / 131.072
+def to_gibibits_per_second(value): 
+	return value / 134217.728
+def to_tebibits_per_second(value): 
+	return value / 137438953.472
+def to_pebibits_per_second(value): 
+	return value / 140737488355.328
+def to_kibibytes_per_second(value): 
+	return value / 1.024
+def to_mebibytes_per_second(value): 
+	return value / 1048.576
+def to_gibibytes_per_second(value): 
+	return value / 1073741.824
+def to_tebibytes_per_second(value): 
+	return value / 1099511627.776
+def to_pebibytes_per_second(value): 
+	return value / 1125899906842.624
 

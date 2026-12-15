@@ -29,6 +29,11 @@ class TestBitsPerSecondMethods(unittest.TestCase):
 		self.assertAlmostEqual(1234.567890123455982, units.data_transfer_rate.bits_per_second.to_tera_bits_per_second(1234567890123456.0), places=1)
 		self.assertAlmostEqual(999.888777666555029, units.data_transfer_rate.bits_per_second.to_tera_bits_per_second(999888777666555.0), places=1)
 
+	def test_convert_known_bits_per_second_to_peta_bits_per_second(self):
+		self.assertAlmostEqual(1.2, units.data_transfer_rate.bits_per_second.to_peta_bits_per_second(1.2e+15), places=1)
+		self.assertAlmostEqual(7.13, units.data_transfer_rate.bits_per_second.to_peta_bits_per_second(7.13e+15), places=1)
+		self.assertAlmostEqual(1.999, units.data_transfer_rate.bits_per_second.to_peta_bits_per_second(1.999e+15), places=1)
+
 	def test_convert_known_bits_per_second_to_kilo_bytes_per_second(self):
 		self.assertAlmostEqual(0.1125, units.data_transfer_rate.bits_per_second.to_kilo_bytes_per_second(900.0), places=1)
 		self.assertAlmostEqual(1.543125, units.data_transfer_rate.bits_per_second.to_kilo_bytes_per_second(12345.0), places=1)
@@ -49,6 +54,11 @@ class TestBitsPerSecondMethods(unittest.TestCase):
 		self.assertAlmostEqual(1.5432098640431251, units.data_transfer_rate.bits_per_second.to_tera_bytes_per_second(12345678912345.0), places=1)
 		self.assertAlmostEqual(13.9999028610416243, units.data_transfer_rate.bits_per_second.to_tera_bytes_per_second(111999222888333.0), places=1)
 
+	def test_convert_known_bits_per_second_to_peta_bytes_per_second(self):
+		self.assertAlmostEqual(4.575, units.data_transfer_rate.bits_per_second.to_peta_bytes_per_second(3.66e+16), places=1)
+		self.assertAlmostEqual(1.13625, units.data_transfer_rate.bits_per_second.to_peta_bytes_per_second(9.09e+15), places=1)
+		self.assertAlmostEqual(1.875, units.data_transfer_rate.bits_per_second.to_peta_bytes_per_second(1.5e+16), places=1)
+
 	def test_convert_known_bits_per_second_to_kibibits_per_second(self):
 		self.assertAlmostEqual(1.757813, units.data_transfer_rate.bits_per_second.to_kibibits_per_second(1800.0), places=1)
 		self.assertAlmostEqual(0.867188, units.data_transfer_rate.bits_per_second.to_kibibits_per_second(888.0), places=1)
@@ -58,6 +68,46 @@ class TestBitsPerSecondMethods(unittest.TestCase):
 		self.assertAlmostEqual(0.953567505, units.data_transfer_rate.bits_per_second.to_mebibits_per_second(999888.0), places=1)
 		self.assertAlmostEqual(1.17737484, units.data_transfer_rate.bits_per_second.to_mebibits_per_second(1234567.0), places=1)
 		self.assertAlmostEqual(0.859069824, units.data_transfer_rate.bits_per_second.to_mebibits_per_second(900800.0), places=1)
+
+	def test_convert_known_bits_per_second_to_gibibits_per_second(self):
+		self.assertAlmostEqual(6.640329957008, units.data_transfer_rate.bits_per_second.to_gibibits_per_second(7.13e+9), places=1)
+		self.assertAlmostEqual(3.408640623093, units.data_transfer_rate.bits_per_second.to_gibibits_per_second(3.66e+9), places=1)
+		self.assertAlmostEqual(3.10130417347, units.data_transfer_rate.bits_per_second.to_gibibits_per_second(3.33e+9), places=1)
+
+	def test_convert_known_bits_per_second_to_tebibits_per_second(self):
+		self.assertAlmostEqual(2.273736754432, units.data_transfer_rate.bits_per_second.to_tebibits_per_second(2.5e+12), places=1)
+		self.assertAlmostEqual(3.328750608489, units.data_transfer_rate.bits_per_second.to_tebibits_per_second(3.66e+12), places=1)
+		self.assertAlmostEqual(1.00044417195, units.data_transfer_rate.bits_per_second.to_tebibits_per_second(1.1e+12), places=1)
+
+	def test_convert_known_bits_per_second_to_pebibits_per_second(self):
+		self.assertAlmostEqual(6.217248937901, units.data_transfer_rate.bits_per_second.to_pebibits_per_second(7.0e+15), places=1)
+		self.assertAlmostEqual(2.22044604925, units.data_transfer_rate.bits_per_second.to_pebibits_per_second(2.5e+15), places=1)
+		self.assertAlmostEqual(7.216449660064, units.data_transfer_rate.bits_per_second.to_pebibits_per_second(8.125e+15), places=1)
+
+	def test_convert_known_bits_per_second_to_kibibytes_per_second(self):
+		self.assertAlmostEqual(2.440185546875, units.data_transfer_rate.bits_per_second.to_kibibytes_per_second(19990.0), places=1)
+		self.assertAlmostEqual(8.544921875, units.data_transfer_rate.bits_per_second.to_kibibytes_per_second(70000.0), places=1)
+		self.assertAlmostEqual(8.1787109375, units.data_transfer_rate.bits_per_second.to_kibibytes_per_second(67000.0), places=1)
+
+	def test_convert_known_bits_per_second_to_mebibytes_per_second(self):
+		self.assertAlmostEqual(5.364418029785, units.data_transfer_rate.bits_per_second.to_mebibytes_per_second(4.5e+7), places=1)
+		self.assertAlmostEqual(9.655952453613, units.data_transfer_rate.bits_per_second.to_mebibytes_per_second(8.1e+7), places=1)
+		self.assertAlmostEqual(8.344650268555, units.data_transfer_rate.bits_per_second.to_mebibytes_per_second(7.0e+7), places=1)
+
+	def test_convert_known_bits_per_second_to_gibibytes_per_second(self):
+		self.assertAlmostEqual(1.396983861923, units.data_transfer_rate.bits_per_second.to_gibibytes_per_second(1.2e+10), places=1)
+		self.assertAlmostEqual(2.910383045673, units.data_transfer_rate.bits_per_second.to_gibibytes_per_second(2.5e+10), places=1)
+		self.assertAlmostEqual(9.458744898438, units.data_transfer_rate.bits_per_second.to_gibibytes_per_second(8.125e+10), places=1)
+
+	def test_convert_known_bits_per_second_to_tebibytes_per_second(self):
+		self.assertAlmostEqual(4.797016117664, units.data_transfer_rate.bits_per_second.to_tebibytes_per_second(42195000000000.0), places=1)
+		self.assertAlmostEqual(5.775291356258, units.data_transfer_rate.bits_per_second.to_tebibytes_per_second(5.08e+13), places=1)
+		self.assertAlmostEqual(3.78577169613, units.data_transfer_rate.bits_per_second.to_tebibytes_per_second(3.33e+13), places=1)
+
+	def test_convert_known_bits_per_second_to_pebibytes_per_second(self):
+		self.assertAlmostEqual(1.665334536938, units.data_transfer_rate.bits_per_second.to_pebibytes_per_second(1.5e+16), places=1)
+		self.assertAlmostEqual(2.775557561563, units.data_transfer_rate.bits_per_second.to_pebibytes_per_second(2.5e+16), places=1)
+		self.assertAlmostEqual(7.915890165577, units.data_transfer_rate.bits_per_second.to_pebibytes_per_second(7.13e+16), places=1)
 
 if __name__ == '__main__':
     unittest.main()

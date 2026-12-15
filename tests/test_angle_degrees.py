@@ -35,5 +35,10 @@ class TestDegreesMethods(unittest.TestCase):
 		self.assertAlmostEqual(3277440.0, units.angle.degrees.to_seconds_of_arc(910.4), places=1)
 		self.assertAlmostEqual(20160.0, units.angle.degrees.to_seconds_of_arc(5.6), places=1)
 
+	def test_convert_known_degrees_to_turns(self):
+		self.assertAlmostEqual(3.055555555556, units.angle.degrees.to_turns(1100.0), places=1)
+		self.assertAlmostEqual(6.944444444444, units.angle.degrees.to_turns(2500.0), places=1)
+		self.assertAlmostEqual(2.743333333333, units.angle.degrees.to_turns(987.6), places=1)
+
 if __name__ == '__main__':
     unittest.main()

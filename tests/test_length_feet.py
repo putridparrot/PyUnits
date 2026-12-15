@@ -49,5 +49,15 @@ class TestFeetMethods(unittest.TestCase):
 		self.assertAlmostEqual(3.1269978, units.length.feet.to_nautical_miles(19000.0), places=1)
 		self.assertAlmostEqual(0.164579, units.length.feet.to_nautical_miles(1000.0), places=1)
 
+	def test_convert_known_feet_to_micrometres(self):
+		self.assertAlmostEqual(217322.4, units.length.feet.to_micrometres(0.713), places=1)
+		self.assertAlmostEqual(762000.0, units.length.feet.to_micrometres(2.5), places=1)
+		self.assertAlmostEqual(128610.36, units.length.feet.to_micrometres(0.42195), places=1)
+
+	def test_convert_known_feet_to_nanometres(self):
+		self.assertAlmostEqual(301020.48, units.length.feet.to_nanometres(0.0009876), places=1)
+		self.assertAlmostEqual(204216.0, units.length.feet.to_nanometres(0.00067), places=1)
+		self.assertAlmostEqual(169316.4, units.length.feet.to_nanometres(0.0005555), places=1)
+
 if __name__ == '__main__':
     unittest.main()

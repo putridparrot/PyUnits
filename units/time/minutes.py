@@ -5,9 +5,9 @@
 # </auto-generated>
 
 def to_nanoseconds(value): 
-	return value * 6e+10
+	return value * 6.0e+10
 def to_microseconds(value): 
-	return value * 6e+7
+	return value * 6.0e+7
 def to_milliseconds(value): 
 	return value * 60000.0
 def to_seconds(value): 

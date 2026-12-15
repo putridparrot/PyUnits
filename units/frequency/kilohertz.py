@@ -9,5 +9,5 @@ def to_hertz(value):
 def to_megahertz(value): 
 	return value / 1000.0
 def to_gigahertz(value): 
-	return value / 1e+6
+	return value / 1.0e+6
 

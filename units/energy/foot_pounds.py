@@ -15,7 +15,7 @@ def to_btu(value):
 def to_calories(value): 
 	return value / 3.08596
 def to_u_s_therms(value): 
-	return value / 77816937.099186
+	return value / 77798350.530625661
 def to_watt_hours(value): 
 	return value / 2655.22
 def to_kilowatt_hours(value): 

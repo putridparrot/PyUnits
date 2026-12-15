@@ -34,5 +34,10 @@ class TestMinuteOfArcMethods(unittest.TestCase):
 		self.assertAlmostEqual(4200.0, units.angle.minute_of_arc.to_seconds_of_arc(70.0), places=1)
 		self.assertAlmostEqual(54096.0, units.angle.minute_of_arc.to_seconds_of_arc(901.6), places=1)
 
+	def test_convert_known_minute_of_arc_to_turns(self):
+		self.assertAlmostEqual(3.761574074074, units.angle.minute_of_arc.to_turns(81250.0), places=1)
+		self.assertAlmostEqual(2.571759259259, units.angle.minute_of_arc.to_turns(55550.0), places=1)
+		self.assertAlmostEqual(3.652777777778, units.angle.minute_of_arc.to_turns(78900.0), places=1)
+
 if __name__ == '__main__':
     unittest.main()

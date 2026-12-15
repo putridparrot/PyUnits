@@ -18,4 +18,10 @@ def to_stones(value):
 	return value / 14.0
 def to_carats(value): 
 	return value / 0.000440925
+def to_u_s_tons(value): 
+	return value / 2000.0
+def to_imperial_tons(value): 
+	return value / 2240.0
+def to_atomic_mass_units(value): 
+	return value * 2.7315970969295681e+26
 

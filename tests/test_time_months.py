@@ -9,10 +9,20 @@ import units.time.months
 
 class TestMonthsMethods(unittest.TestCase):
 
+	def test_convert_known_months_to_nanoseconds(self):
+		self.assertAlmostEqual(168192.0, units.time.months.to_nanoseconds(6.4e-11), places=1)
+		self.assertAlmostEqual(238885.2, units.time.months.to_nanoseconds(9.09e-11), places=1)
+		self.assertAlmostEqual(110888.46, units.time.months.to_nanoseconds(4.2195e-11), places=1)
+
+	def test_convert_known_months_to_microseconds(self):
+		self.assertAlmostEqual(324295.2, units.time.months.to_microseconds(1.234e-7), places=1)
+		self.assertAlmostEqual(207349.2, units.time.months.to_microseconds(7.89e-8), places=1)
+		self.assertAlmostEqual(168192.0, units.time.months.to_microseconds(6.4e-8), places=1)
+
 	def test_convert_known_months_to_milliseconds(self):
-		self.assertAlmostEqual(894113.64, units.time.months.to_milliseconds(0.00034), places=1)
-		self.assertAlmostEqual(2629746.0, units.time.months.to_milliseconds(0.001), places=1)
-		self.assertAlmostEqual(15778476.0, units.time.months.to_milliseconds(0.006), places=1)
+		self.assertAlmostEqual(187376.4, units.time.months.to_milliseconds(0.0000713), places=1)
+		self.assertAlmostEqual(446760.0, units.time.months.to_milliseconds(0.00017), places=1)
+		self.assertAlmostEqual(657000.0, units.time.months.to_milliseconds(0.00025), places=1)
 
 	def test_convert_known_months_to_seconds(self):
 		self.assertAlmostEqual(78840.00, units.time.months.to_seconds(0.03), places=1)
@@ -21,8 +31,8 @@ class TestMonthsMethods(unittest.TestCase):
 
 	def test_convert_known_months_to_minutes(self):
 		self.assertAlmostEqual(30660.0, units.time.months.to_minutes(0.7), places=1)
-		self.assertAlmostEqual(61319.99, units.time.months.to_minutes(1.4), places=1)
 		self.assertAlmostEqual(219000.0, units.time.months.to_minutes(5.0), places=1)
+		self.assertAlmostEqual(432568.8, units.time.months.to_minutes(9.876), places=1)
 
 	def test_convert_known_months_to_hours(self):
 		self.assertAlmostEqual(2920.0, units.time.months.to_hours(4.0), places=1)
@@ -43,6 +53,16 @@ class TestMonthsMethods(unittest.TestCase):
 		self.assertAlmostEqual(1.050001, units.time.months.to_years(12.6), places=1)
 		self.assertAlmostEqual(9.08334, units.time.months.to_years(109.0), places=1)
 		self.assertAlmostEqual(1.91667, units.time.months.to_years(23.0), places=1)
+
+	def test_convert_known_months_to_decades(self):
+		self.assertAlmostEqual(1.665833333333, units.time.months.to_decades(199.9), places=1)
+		self.assertAlmostEqual(9.166666666667, units.time.months.to_decades(1100.0), places=1)
+		self.assertAlmostEqual(5.941666666667, units.time.months.to_decades(713.0), places=1)
+
+	def test_convert_known_months_to_centuries(self):
+		self.assertAlmostEqual(2.083333333333, units.time.months.to_centuries(2500.0), places=1)
+		self.assertAlmostEqual(1.0, units.time.months.to_centuries(1200.0), places=1)
+		self.assertAlmostEqual(3.05, units.time.months.to_centuries(3660.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

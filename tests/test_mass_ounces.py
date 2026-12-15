@@ -44,5 +44,20 @@ class TestOuncesMethods(unittest.TestCase):
 		self.assertAlmostEqual(566.99, units.mass.ounces.to_carats(4.0), places=1)
 		self.assertAlmostEqual(198.447, units.mass.ounces.to_carats(1.4), places=1)
 
+	def test_convert_known_ounces_to_u_s_tons(self):
+		self.assertAlmostEqual(2.09375, units.mass.ounces.to_u_s_tons(67000.0), places=1)
+		self.assertAlmostEqual(2.465625, units.mass.ounces.to_u_s_tons(78900.0), places=1)
+		self.assertAlmostEqual(3.85625, units.mass.ounces.to_u_s_tons(123400.0), places=1)
+
+	def test_convert_known_ounces_to_imperial_tons(self):
+		self.assertAlmostEqual(2.755580357143, units.mass.ounces.to_imperial_tons(98760.0), places=1)
+		self.assertAlmostEqual(1.869419642857, units.mass.ounces.to_imperial_tons(67000.0), places=1)
+		self.assertAlmostEqual(2.267020089286, units.mass.ounces.to_imperial_tons(81250.0), places=1)
+
+	def test_convert_known_ounces_to_atomic_mass_units(self):
+		self.assertAlmostEqual(138713.9150785, units.mass.ounces.to_atomic_mass_units(8.125e-21), places=1)
+		self.assertAlmostEqual(134701.8818423, units.mass.ounces.to_atomic_mass_units(7.89e-21), places=1)
+		self.assertAlmostEqual(768261.6835114, units.mass.ounces.to_atomic_mass_units(4.5e-20), places=1)
+
 if __name__ == '__main__':
     unittest.main()

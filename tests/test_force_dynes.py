@@ -24,5 +24,15 @@ class TestDynesMethods(unittest.TestCase):
 		self.assertAlmostEqual(0.081577297, units.force.dynes.to_kilogramforce(80000.0), places=1)
 		self.assertAlmostEqual(1007.12712394, units.force.dynes.to_kilogramforce(987654321.0), places=1)
 
+	def test_convert_known_dynes_to_pounds_force(self):
+		self.assertAlmostEqual(1.826572662685, units.force.dynes.to_pounds_force(812500.0), places=1)
+		self.assertAlmostEqual(9.485813354092, units.force.dynes.to_pounds_force(4219500.0), places=1)
+		self.assertAlmostEqual(2.472898374097, units.force.dynes.to_pounds_force(1.1e+6), places=1)
+
+	def test_convert_known_dynes_to_kilonewtons(self):
+		self.assertAlmostEqual(6.7, units.force.dynes.to_kilonewtons(6.7e+8), places=1)
+		self.assertAlmostEqual(1.234, units.force.dynes.to_kilonewtons(1.234e+8), places=1)
+		self.assertAlmostEqual(3.66, units.force.dynes.to_kilonewtons(3.66e+8), places=1)
+
 if __name__ == '__main__':
     unittest.main()

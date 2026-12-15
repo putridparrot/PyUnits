@@ -29,5 +29,30 @@ class TestAtmospheresMethods(unittest.TestCase):
 		self.assertAlmostEqual(5.87838, units.pressure.atmospheres.to_psi(0.4), places=1)
 		self.assertAlmostEqual(17.6351, units.pressure.atmospheres.to_psi(1.2), places=1)
 
+	def test_convert_known_atmospheres_to_kilopascals(self):
+		self.assertAlmostEqual(2533.125, units.pressure.atmospheres.to_kilopascals(25.0), places=1)
+		self.assertAlmostEqual(111.4575, units.pressure.atmospheres.to_kilopascals(1.1), places=1)
+		self.assertAlmostEqual(1215.9, units.pressure.atmospheres.to_kilopascals(12.0), places=1)
+
+	def test_convert_known_atmospheres_to_hectopascals(self):
+		self.assertAlmostEqual(4559.625, units.pressure.atmospheres.to_hectopascals(4.5), places=1)
+		self.assertAlmostEqual(823265.625, units.pressure.atmospheres.to_hectopascals(812.5), places=1)
+		self.assertAlmostEqual(2533.125, units.pressure.atmospheres.to_hectopascals(2.5), places=1)
+
+	def test_convert_known_atmospheres_to_megapascals(self):
+		self.assertAlmostEqual(1.722525, units.pressure.atmospheres.to_megapascals(17.0), places=1)
+		self.assertAlmostEqual(3.708495, units.pressure.atmospheres.to_megapascals(36.6), places=1)
+		self.assertAlmostEqual(2.533125, units.pressure.atmospheres.to_megapascals(25.0), places=1)
+
+	def test_convert_known_atmospheres_to_millimetres_of_mercury(self):
+		self.assertAlmostEqual(5996.399145715, units.pressure.atmospheres.to_millimetres_of_mercury(7.89), places=1)
+		self.assertAlmostEqual(12919.99815934, units.pressure.atmospheres.to_millimetres_of_mercury(17.0), places=1)
+		self.assertAlmostEqual(617499.9120271, units.pressure.atmospheres.to_millimetres_of_mercury(812.5), places=1)
+
+	def test_convert_known_atmospheres_to_inches_of_mercury(self):
+		self.assertAlmostEqual(200.4724123843, units.pressure.atmospheres.to_inches_of_mercury(6.7), places=1)
+		self.assertAlmostEqual(2133.385522836, units.pressure.atmospheres.to_inches_of_mercury(71.3), places=1)
+		self.assertAlmostEqual(32.91338113772, units.pressure.atmospheres.to_inches_of_mercury(1.1), places=1)
+
 if __name__ == '__main__':
     unittest.main()

@@ -44,5 +44,20 @@ class TestMilligramsMethods(unittest.TestCase):
 		self.assertAlmostEqual(6.17, units.mass.milligrams.to_carats(1234.0), places=1)
 		self.assertAlmostEqual(45.45, units.mass.milligrams.to_carats(9090.0), places=1)
 
+	def test_convert_known_milligrams_to_u_s_tons(self):
+		self.assertAlmostEqual(1.322773573109, units.mass.milligrams.to_u_s_tons(1.2e+9), places=1)
+		self.assertAlmostEqual(7.716179176471, units.mass.milligrams.to_u_s_tons(7.0e+9), places=1)
+		self.assertAlmostEqual(6.123339332185, units.mass.milligrams.to_u_s_tons(5.555e+9), places=1)
+
+	def test_convert_known_milligrams_to_imperial_tons(self):
+		self.assertAlmostEqual(6.594183734994, units.mass.milligrams.to_imperial_tons(6.7e+9), places=1)
+		self.assertAlmostEqual(4.999769160264, units.mass.milligrams.to_imperial_tons(5.08e+9), places=1)
+		self.assertAlmostEqual(1.476309791417, units.mass.milligrams.to_imperial_tons(1.5e+9), places=1)
+
+	def test_convert_known_milligrams_to_atomic_mass_units(self):
+		self.assertAlmostEqual(120382.5936658, units.mass.milligrams.to_atomic_mass_units(1.999e-16), places=1)
+		self.assertAlmostEqual(200537.2870971, units.mass.milligrams.to_atomic_mass_units(3.33e-16), places=1)
+		self.assertAlmostEqual(547412.5945084, units.mass.milligrams.to_atomic_mass_units(9.09e-16), places=1)
+
 if __name__ == '__main__':
     unittest.main()

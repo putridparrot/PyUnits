@@ -10,3 +10,8 @@ def to_dynes(value):
 	return value * 13825.4954376
 def to_kilogramforce(value): 
 	return value / 70.93163528397
+def to_pounds_force(value): 
+	return value / 32.174048556430446
+def to_kilonewtons(value): 
+	return value * 0.000138254954376
+

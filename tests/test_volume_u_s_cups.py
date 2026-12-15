@@ -85,24 +85,24 @@ class TestUSCupsMethods(unittest.TestCase):
 		self.assertAlmostEqual(7.2, units.volume.u_s_cups.to_u_s_fluid_ounces(0.9), places=1)
 
 	def test_convert_known_u_s_cups_to_cubic_metres(self):
-		self.assertAlmostEqual(1.0932, units.volume.u_s_cups.to_cubic_metres(4555.0), places=1)
-		self.assertAlmostEqual(24.216, units.volume.u_s_cups.to_cubic_metres(100900.0), places=1)
-		self.assertAlmostEqual(1.872, units.volume.u_s_cups.to_cubic_metres(7800.0), places=1)
+		self.assertAlmostEqual(2.336545423674, units.volume.u_s_cups.to_cubic_metres(9876.0), places=1)
+		self.assertAlmostEqual(7.87838827545, units.volume.u_s_cups.to_cubic_metres(33300.0), places=1)
+		self.assertAlmostEqual(5.9147059125, units.volume.u_s_cups.to_cubic_metres(25000.0), places=1)
 
 	def test_convert_known_u_s_cups_to_cubic_feet(self):
-		self.assertAlmostEqual(0.745846, units.volume.u_s_cups.to_cubic_feet(88.0), places=1)
-		self.assertAlmostEqual(4.0, units.volume.u_s_cups.to_cubic_feet(471.947), places=1)
-		self.assertAlmostEqual(1.04249, units.volume.u_s_cups.to_cubic_feet(123.0), places=1)
+		self.assertAlmostEqual(5.597873263889, units.volume.u_s_cups.to_cubic_feet(670.0), places=1)
+		self.assertAlmostEqual(5.848524305556, units.volume.u_s_cups.to_cubic_feet(700.0), places=1)
+		self.assertAlmostEqual(2.7822265625, units.volume.u_s_cups.to_cubic_feet(333.0), places=1)
 
 	def test_convert_known_u_s_cups_to_cubic_inches(self):
-		self.assertAlmostEqual(87.8742, units.volume.u_s_cups.to_cubic_inches(6.0), places=1)
-		self.assertAlmostEqual(33.6851, units.volume.u_s_cups.to_cubic_inches(2.3), places=1)
-		self.assertAlmostEqual(13.1811, units.volume.u_s_cups.to_cubic_inches(0.9), places=1)
+		self.assertAlmostEqual(15.88125, units.volume.u_s_cups.to_cubic_inches(1.1), places=1)
+		self.assertAlmostEqual(4807.6875, units.volume.u_s_cups.to_cubic_inches(333.0), places=1)
+		self.assertAlmostEqual(924.0, units.volume.u_s_cups.to_cubic_inches(64.0), places=1)
 
 	def test_convert_known_u_s_cups_to_oil_barrels(self):
-		self.assertAlmostEqual(66.0, units.volume.u_s_cups.to_oil_barrels(43721.5), places=1)
-		self.assertAlmostEqual(1.677115, units.volume.u_s_cups.to_oil_barrels(1111.0), places=1)
-		self.assertAlmostEqual(5.0, units.volume.u_s_cups.to_oil_barrels(3312.24), places=1)
+		self.assertAlmostEqual(5.446428571429, units.volume.u_s_cups.to_oil_barrels(3660.0), places=1)
+		self.assertAlmostEqual(2.974702380952, units.volume.u_s_cups.to_oil_barrels(1999.0), places=1)
+		self.assertAlmostEqual(4.955357142857, units.volume.u_s_cups.to_oil_barrels(3330.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

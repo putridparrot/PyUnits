@@ -16,4 +16,6 @@ def to_minute_of_arc(value):
 	return value * 54.0
 def to_seconds_of_arc(value): 
 	return value * 3240.0
+def to_turns(value): 
+	return value / 400.0
 

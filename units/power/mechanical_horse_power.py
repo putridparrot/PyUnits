@@ -6,4 +6,12 @@
 
 def to_metric_horse_power(value): 
 	return value * 1.013869665424
+def to_watts(value): 
+	return value * 745.69987158227022
+def to_kilowatts(value): 
+	return value * 0.74569987158227022
+def to_megawatts(value): 
+	return value * 0.00074569987158227022
+def to_btu_per_hour(value): 
+	return value * 2544.4335776440241
 

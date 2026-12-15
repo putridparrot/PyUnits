@@ -44,5 +44,20 @@ class TestPoundsMethods(unittest.TestCase):
 		self.assertAlmostEqual(5307.031, units.mass.pounds.to_carats(2.34), places=1)
 		self.assertAlmostEqual(2041.17, units.mass.pounds.to_carats(0.9), places=1)
 
+	def test_convert_known_pounds_to_u_s_tons(self):
+		self.assertAlmostEqual(3.565, units.mass.pounds.to_u_s_tons(7130.0), places=1)
+		self.assertAlmostEqual(2.10975, units.mass.pounds.to_u_s_tons(4219.5), places=1)
+		self.assertAlmostEqual(1.65, units.mass.pounds.to_u_s_tons(3300.0), places=1)
+
+	def test_convert_known_pounds_to_imperial_tons(self):
+		self.assertAlmostEqual(1.116071428571, units.mass.pounds.to_imperial_tons(2500.0), places=1)
+		self.assertAlmostEqual(8.924107142857, units.mass.pounds.to_imperial_tons(19990.0), places=1)
+		self.assertAlmostEqual(4.408928571429, units.mass.pounds.to_imperial_tons(9876.0), places=1)
+
+	def test_convert_known_pounds_to_atomic_mass_units(self):
+		self.assertAlmostEqual(682899.2742324, units.mass.pounds.to_atomic_mass_units(2.5e-21), places=1)
+		self.assertAlmostEqual(115259.7395049, units.mass.pounds.to_atomic_mass_units(4.2195e-22), places=1)
+		self.assertAlmostEqual(409739.5645394, units.mass.pounds.to_atomic_mass_units(1.5e-21), places=1)
+
 if __name__ == '__main__':
     unittest.main()

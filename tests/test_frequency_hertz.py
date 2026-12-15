@@ -21,7 +21,7 @@ class TestHertzMethods(unittest.TestCase):
 
 	def test_convert_known_hertz_to_gigahertz(self):
 		self.assertAlmostEqual(0.1009009, units.frequency.hertz.to_gigahertz(100900900.0), places=1)
-		self.assertAlmostEqual(9e-9, units.frequency.hertz.to_gigahertz(9.0), places=1)
+		self.assertAlmostEqual(9.0e-9, units.frequency.hertz.to_gigahertz(9.0), places=1)
 		self.assertAlmostEqual(0.09090909, units.frequency.hertz.to_gigahertz(90909090.0), places=1)
 
 if __name__ == '__main__':

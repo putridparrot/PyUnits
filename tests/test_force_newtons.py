@@ -24,5 +24,15 @@ class TestNewtonsMethods(unittest.TestCase):
 		self.assertAlmostEqual(11.1149, units.force.newtons.to_kilogramforce(109.0), places=1)
 		self.assertAlmostEqual(0.703604, units.force.newtons.to_kilogramforce(6.9), places=1)
 
+	def test_convert_known_newtons_to_pounds_force(self):
+		self.assertAlmostEqual(3.821752032695, units.force.newtons.to_pounds_force(17.0), places=1)
+		self.assertAlmostEqual(1.820952439108, units.force.newtons.to_pounds_force(8.1), places=1)
+		self.assertAlmostEqual(7.41869512229, units.force.newtons.to_pounds_force(33.0), places=1)
+
+	def test_convert_known_newtons_to_kilonewtons(self):
+		self.assertAlmostEqual(1.2, units.force.newtons.to_kilonewtons(1200.0), places=1)
+		self.assertAlmostEqual(4.2195, units.force.newtons.to_kilonewtons(4219.5), places=1)
+		self.assertAlmostEqual(5.08, units.force.newtons.to_kilonewtons(5080.0), places=1)
+
 if __name__ == '__main__':
     unittest.main()

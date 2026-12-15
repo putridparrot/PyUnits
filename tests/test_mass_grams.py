@@ -44,5 +44,20 @@ class TestGramsMethods(unittest.TestCase):
 		self.assertAlmostEqual(450.5, units.mass.grams.to_carats(90.1), places=1)
 		self.assertAlmostEqual(25000.0, units.mass.grams.to_carats(5000.0), places=1)
 
+	def test_convert_known_grams_to_u_s_tons(self):
+		self.assertAlmostEqual(8.697236243193, units.mass.grams.to_u_s_tons(7.89e+6), places=1)
+		self.assertAlmostEqual(1.653466966387, units.mass.grams.to_u_s_tons(1.5e+6), places=1)
+		self.assertAlmostEqual(4.651202576445, units.mass.grams.to_u_s_tons(4219500.0), places=1)
+
+	def test_convert_known_grams_to_imperial_tons(self):
+		self.assertAlmostEqual(7.017392541867, units.mass.grams.to_imperial_tons(7.13e+6), places=1)
+		self.assertAlmostEqual(1.214510855072, units.mass.grams.to_imperial_tons(1.234e+6), places=1)
+		self.assertAlmostEqual(1.967428848695, units.mass.grams.to_imperial_tons(1.999e+6), places=1)
+
+	def test_convert_known_grams_to_atomic_mass_units(self):
+		self.assertAlmostEqual(385417.0082347, units.mass.grams.to_atomic_mass_units(6.4e-19), places=1)
+		self.assertAlmostEqual(200537.2870971, units.mass.grams.to_atomic_mass_units(3.33e-19), places=1)
+		self.assertAlmostEqual(334529.9188662, units.mass.grams.to_atomic_mass_units(5.555e-19), places=1)
+
 if __name__ == '__main__':
     unittest.main()

@@ -5,7 +5,7 @@
 # </auto-generated>
 
 def to_kilojoules(value): 
-	return value * 105480.04
+	return value * 105480.4
 def to_kilocalories(value): 
 	return value * 25210.44007218
 def to_joules(value): 
@@ -19,7 +19,7 @@ def to_watt_hours(value):
 def to_kilowatt_hours(value): 
 	return value * 29.3001
 def to_foot_pounds(value): 
-	return value * 77816937.099186
+	return value * 77798350.530625661
 def to_electronvolts(value): 
-	return value * 6.5835660010911e+26
+	return value * 6.5835687377775102e+26
 

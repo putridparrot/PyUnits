@@ -7,9 +7,9 @@
 def to_grams(value): 
 	return value / 1000.0
 def to_kilograms(value): 
-	return value / 1e+6
+	return value / 1.0e+6
 def to_tonnes(value): 
-	return value / 1e+9
+	return value / 1.0e+9
 def to_ounces(value): 
 	return value / 28349.5231
 def to_pounds(value): 
@@ -18,4 +18,10 @@ def to_stones(value):
 	return value / 6350293.18
 def to_carats(value): 
 	return value / 200.0
+def to_u_s_tons(value): 
+	return value / 907184740.0
+def to_imperial_tons(value): 
+	return value / 1016046908.8
+def to_atomic_mass_units(value): 
+	return value / 1.66053906892e-21
 

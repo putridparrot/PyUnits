@@ -5,9 +5,9 @@
 # </auto-generated>
 
 def to_hertz(value): 
-	return value * 1e+9
+	return value * 1.0e+9
 def to_kilohertz(value): 
-	return value * 1e+6
+	return value * 1.0e+6
 def to_megahertz(value): 
 	return value * 1000.0
 
