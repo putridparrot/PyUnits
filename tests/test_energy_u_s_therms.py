@@ -11,8 +11,8 @@ class TestUSThermsMethods(unittest.TestCase):
 
 	def test_convert_known_u_s_therms_to_kilojoules(self):
 		self.assertAlmostEqual(949.3236, units.energy.u_s_therms.to_kilojoules(0.009), places=1)
-		self.assertAlmostEqual(316440.12, units.energy.u_s_therms.to_kilojoules(3.0), places=1)
-		self.assertAlmostEqual(200412.075, units.energy.u_s_therms.to_kilojoules(1.9), places=1)
+		self.assertAlmostEqual(445074.5478, units.energy.u_s_therms.to_kilojoules(4.2195), places=1)
+		self.assertAlmostEqual(116028.44, units.energy.u_s_therms.to_kilojoules(1.1), places=1)
 
 	def test_convert_known_u_s_therms_to_kilocalories(self):
 		self.assertAlmostEqual(27731.484079398004, units.energy.u_s_therms.to_kilocalories(1.1), places=1)
@@ -45,14 +45,14 @@ class TestUSThermsMethods(unittest.TestCase):
 		self.assertAlmostEqual(41.0202, units.energy.u_s_therms.to_kilowatt_hours(1.4), places=1)
 
 	def test_convert_known_u_s_therms_to_foot_pounds(self):
-		self.assertAlmostEqual(700352.43389267, units.energy.u_s_therms.to_foot_pounds(0.009), places=1)
-		self.assertAlmostEqual(1556338.74198, units.energy.u_s_therms.to_foot_pounds(0.02), places=1)
-		self.assertAlmostEqual(23345.081129, units.energy.u_s_therms.to_foot_pounds(0.0003), places=1)
+		self.assertAlmostEqual(630166.6392981, units.energy.u_s_therms.to_foot_pounds(0.0081), places=1)
+		self.assertAlmostEqual(194495.8763266, units.energy.u_s_therms.to_foot_pounds(0.0025), places=1)
+		self.assertAlmostEqual(116697.5257959, units.energy.u_s_therms.to_foot_pounds(0.0015), places=1)
 
 	def test_convert_known_u_s_therms_to_electronvolts(self):
-		self.assertAlmostEqual(592520940098199000000.0, units.energy.u_s_therms.to_electronvolts(0.0000009), places=1)
-		self.assertAlmostEqual(8.815394875460983E+17, units.energy.u_s_therms.to_electronvolts(0.000000001339), places=1)
-		self.assertAlmostEqual(43846549567266728.0, units.energy.u_s_therms.to_electronvolts(0.0000000000666), places=1)
+		self.assertAlmostEqual(131605.5390682, units.energy.u_s_therms.to_electronvolts(1.999e-22), places=1)
+		self.assertAlmostEqual(598446.398264, units.energy.u_s_therms.to_electronvolts(9.09e-22), places=1)
+		self.assertAlmostEqual(724192.5611555, units.energy.u_s_therms.to_electronvolts(1.1e-21), places=1)
 
 if __name__ == '__main__':
     unittest.main()

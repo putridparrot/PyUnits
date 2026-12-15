@@ -44,5 +44,20 @@ class TestKilogramsMethods(unittest.TestCase):
 		self.assertAlmostEqual(400.0, units.mass.kilograms.to_carats(0.08), places=1)
 		self.assertAlmostEqual(10000.0, units.mass.kilograms.to_carats(2.0), places=1)
 
+	def test_convert_known_kilograms_to_u_s_tons(self):
+		self.assertAlmostEqual(1.873929228571, units.mass.kilograms.to_u_s_tons(1700.0), places=1)
+		self.assertAlmostEqual(7.385485783193, units.mass.kilograms.to_u_s_tons(6700.0), places=1)
+		self.assertAlmostEqual(8.956279401261, units.mass.kilograms.to_u_s_tons(8125.0), places=1)
+
+	def test_convert_known_kilograms_to_imperial_tons(self):
+		self.assertAlmostEqual(4.152859443255, units.mass.kilograms.to_imperial_tons(4219.5), places=1)
+		self.assertAlmostEqual(1.673151096939, units.mass.kilograms.to_imperial_tons(1700.0), places=1)
+		self.assertAlmostEqual(1.967428848695, units.mass.kilograms.to_imperial_tons(1999.0), places=1)
+
+	def test_convert_known_kilograms_to_atomic_mass_units(self):
+		self.assertAlmostEqual(403483.4304957, units.mass.kilograms.to_atomic_mass_units(6.7e-22), places=1)
+		self.assertAlmostEqual(903321.1130501, units.mass.kilograms.to_atomic_mass_units(1.5e-21), places=1)
+		self.assertAlmostEqual(594746.6208322, units.mass.kilograms.to_atomic_mass_units(9.876e-22), places=1)
+
 if __name__ == '__main__':
     unittest.main()

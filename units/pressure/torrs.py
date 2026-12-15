@@ -12,3 +12,13 @@ def to_atmospheres(value):
 	return value / 760.0
 def to_psi(value): 
 	return value * 0.01933679515879
+def to_kilopascals(value): 
+	return value / 7.5006168270416975
+def to_hectopascals(value): 
+	return value * 1.3332236842105263
+def to_megapascals(value): 
+	return value / 7500.6168270416975
+def to_millimetres_of_mercury(value): 
+	return value / 1.0000001424663212
+def to_inches_of_mercury(value): 
+	return value / 25.40000361864456

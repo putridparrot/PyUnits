@@ -20,4 +20,8 @@ def to_yards(value):
 	return value * 2025.37
 def to_miles(value): 
 	return value * 1.15078
+def to_micrometres(value): 
+	return value * 1.852e+9
+def to_nanometres(value): 
+	return value * 1.852e+12
 

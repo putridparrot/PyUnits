@@ -12,4 +12,14 @@ def to_torrs(value):
 	return value * 760.0
 def to_psi(value): 
 	return value * 14.69596432068
+def to_kilopascals(value): 
+	return value * 101.325
+def to_hectopascals(value): 
+	return value * 1013.25
+def to_megapascals(value): 
+	return value * 0.101325
+def to_millimetres_of_mercury(value): 
+	return value * 759.99989172561128
+def to_inches_of_mercury(value): 
+	return value * 29.921255579748476
 

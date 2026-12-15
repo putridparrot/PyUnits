@@ -9,6 +9,16 @@ import units.time.weeks
 
 class TestWeeksMethods(unittest.TestCase):
 
+	def test_convert_known_weeks_to_nanoseconds(self):
+		self.assertAlmostEqual(387072.0, units.time.weeks.to_nanoseconds(6.4e-10), places=1)
+		self.assertAlmostEqual(489888.0, units.time.weeks.to_nanoseconds(8.1e-10), places=1)
+		self.assertAlmostEqual(725760.0, units.time.weeks.to_nanoseconds(1.2e-9), places=1)
+
+	def test_convert_known_weeks_to_microseconds(self):
+		self.assertAlmostEqual(102816.0, units.time.weeks.to_microseconds(1.7e-7), places=1)
+		self.assertAlmostEqual(307238.4, units.time.weeks.to_microseconds(5.08e-7), places=1)
+		self.assertAlmostEqual(120899.52, units.time.weeks.to_microseconds(1.999e-7), places=1)
+
 	def test_convert_known_weeks_to_milliseconds(self):
 		self.assertAlmostEqual(604800.0, units.time.weeks.to_milliseconds(0.001), places=1)
 		self.assertAlmostEqual(3024000.0, units.time.weeks.to_milliseconds(0.005), places=1)
@@ -43,6 +53,16 @@ class TestWeeksMethods(unittest.TestCase):
 		self.assertAlmostEqual(0.0575342, units.time.weeks.to_years(3.0), places=1)
 		self.assertAlmostEqual(4.50685, units.time.weeks.to_years(235.0), places=1)
 		self.assertAlmostEqual(20.90411, units.time.weeks.to_years(1090.0), places=1)
+
+	def test_convert_known_weeks_to_decades(self):
+		self.assertAlmostEqual(3.260273972603, units.time.weeks.to_decades(1700.0), places=1)
+		self.assertAlmostEqual(2.366575342466, units.time.weeks.to_decades(1234.0), places=1)
+		self.assertAlmostEqual(8.092191780822, units.time.weeks.to_decades(4219.5), places=1)
+
+	def test_convert_known_weeks_to_centuries(self):
+		self.assertAlmostEqual(2.876712328767, units.time.weeks.to_centuries(15000.0), places=1)
+		self.assertAlmostEqual(7.019178082192, units.time.weeks.to_centuries(36600.0), places=1)
+		self.assertAlmostEqual(4.794520547945, units.time.weeks.to_centuries(25000.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

@@ -15,9 +15,9 @@ class TestElectronvoltsMethods(unittest.TestCase):
 		self.assertAlmostEqual(1.977995743237493669e-5, units.energy.electronvolts.to_kilojoules(123456789123456789.0), places=1)
 
 	def test_convert_known_electronvolts_to_kilocalories(self):
-		self.assertAlmostEqual(1.6053857310684e-11, units.energy.electronvolts.to_kilocalories(100200300400.0), places=1)
-		self.assertAlmostEqual(1.9779957413e-14, units.energy.electronvolts.to_kilocalories(123456789.0), places=1)
-		self.assertAlmostEqual(1.4432417722369e-10, units.energy.electronvolts.to_kilocalories(900800700600.0), places=1)
+		self.assertAlmostEqual(5.743941087476, units.energy.electronvolts.to_kilocalories(1.5e+23), places=1)
+		self.assertAlmostEqual(6.50979989914, units.energy.electronvolts.to_kilocalories(1.7e+23), places=1)
+		self.assertAlmostEqual(3.480828299011, units.energy.electronvolts.to_kilocalories(9.09e+22), places=1)
 
 	def test_convert_known_electronvolts_to_joules(self):
 		self.assertAlmostEqual(1.9779957432302e-8, units.energy.electronvolts.to_joules(123456789123.0), places=1)
@@ -35,9 +35,9 @@ class TestElectronvoltsMethods(unittest.TestCase):
 		self.assertAlmostEqual(4.727523282641506e-7, units.energy.electronvolts.to_calories(12345678901234.0), places=1)
 
 	def test_convert_known_electronvolts_to_u_s_therms(self):
-		self.assertAlmostEqual(1.0118737258101e-10, units.energy.electronvolts.to_u_s_therms(666333111999.0), places=1)
-		self.assertAlmostEqual(1.5184014791308327e-7, units.energy.electronvolts.to_u_s_therms(999888777666555.0), places=1)
-		self.assertAlmostEqual(1.874778227659974e-9, units.energy.electronvolts.to_u_s_therms(12345678901234.0), places=1)
+		self.assertAlmostEqual(3.79733257079, units.energy.electronvolts.to_u_s_therms(2.5e+27), places=1)
+		self.assertAlmostEqual(2.582186148137, units.energy.electronvolts.to_u_s_therms(1.7e+27), places=1)
+		self.assertAlmostEqual(9.721171381223, units.energy.electronvolts.to_u_s_therms(6.4e+27), places=1)
 
 	def test_convert_known_electronvolts_to_watt_hours(self):
 		self.assertAlmostEqual(4.490576030342e-12, units.energy.electronvolts.to_watt_hours(100900700100.0), places=1)

@@ -9,6 +9,16 @@ import units.time.days
 
 class TestDaysMethods(unittest.TestCase):
 
+	def test_convert_known_days_to_nanoseconds(self):
+		self.assertAlmostEqual(552960.0, units.time.days.to_nanoseconds(6.4e-9), places=1)
+		self.assertAlmostEqual(388800.0, units.time.days.to_nanoseconds(4.5e-9), places=1)
+		self.assertAlmostEqual(364564.8, units.time.days.to_nanoseconds(4.2195e-9), places=1)
+
+	def test_convert_known_days_to_microseconds(self):
+		self.assertAlmostEqual(172713.6, units.time.days.to_microseconds(0.000001999), places=1)
+		self.assertAlmostEqual(129600.0, units.time.days.to_microseconds(0.0000015), places=1)
+		self.assertAlmostEqual(479952.0, units.time.days.to_microseconds(0.000005555), places=1)
+
 	def test_convert_known_days_to_milliseconds(self):
 		self.assertAlmostEqual(77760.0, units.time.days.to_milliseconds(0.0009), places=1)
 		self.assertAlmostEqual(2592000.0, units.time.days.to_milliseconds(0.03), places=1)
@@ -43,6 +53,16 @@ class TestDaysMethods(unittest.TestCase):
 		self.assertAlmostEqual(0.150685, units.time.days.to_years(55.0), places=1)
 		self.assertAlmostEqual(0.336986, units.time.days.to_years(123.0), places=1)
 		self.assertAlmostEqual(2.46575, units.time.days.to_years(900.0), places=1)
+
+	def test_convert_known_days_to_decades(self):
+		self.assertAlmostEqual(1.521917808219, units.time.days.to_decades(5555.0), places=1)
+		self.assertAlmostEqual(1.232876712329, units.time.days.to_decades(4500.0), places=1)
+		self.assertAlmostEqual(6.849315068493, units.time.days.to_decades(25000.0), places=1)
+
+	def test_convert_known_days_to_centuries(self):
+		self.assertAlmostEqual(2.161643835616, units.time.days.to_centuries(78900.0), places=1)
+		self.assertAlmostEqual(9.123287671233, units.time.days.to_centuries(333000.0), places=1)
+		self.assertAlmostEqual(6.849315068493, units.time.days.to_centuries(250000.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

@@ -5,21 +5,21 @@
 # </auto-generated>
 
 def to_nanoseconds(value): 
-	return value * 2629746000000000.0
+	return value * 2.628e+15
 def to_microseconds(value): 
-	return value * 2629746000000.0
+	return value * 2.628e+12
 def to_milliseconds(value): 
-	return value * 2629746000.0
+	return value * 2.628e+9
 def to_seconds(value): 
 	return value * 2.628e+6
 def to_minutes(value): 
 	return value * 43800.0
 def to_hours(value): 
-	return value * 730.001
+	return value * 730.0
 def to_days(value): 
-	return value * 30.4167
+	return value * 30.416666666666667
 def to_weeks(value): 
-	return value * 4.34524
+	return value * 4.3452380952380952
 def to_years(value): 
 	return value / 12.0
 def to_decades(value): 

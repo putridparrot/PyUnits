@@ -19,7 +19,7 @@ def to_hours(value):
 def to_weeks(value): 
 	return value / 7.0
 def to_months(value): 
-	return value / 30.4167
+	return value / 30.416666666666667
 def to_years(value): 
 	return value / 365.0
 def to_decades(value): 

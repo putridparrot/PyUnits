@@ -24,5 +24,15 @@ class TestKilogramforceMethods(unittest.TestCase):
 		self.assertAlmostEqual(595.826, units.force.kilogramforce.to_poundals(8.4), places=1)
 		self.assertAlmostEqual(63.8385, units.force.kilogramforce.to_poundals(0.9), places=1)
 
+	def test_convert_known_kilogramforce_to_pounds_force(self):
+		self.assertAlmostEqual(330.6933932773, units.force.kilogramforce.to_pounds_force(150.0), places=1)
+		self.assertAlmostEqual(7.275254652101, units.force.kilogramforce.to_pounds_force(3.3), places=1)
+		self.assertAlmostEqual(157.1895929378, units.force.kilogramforce.to_pounds_force(71.3), places=1)
+
+	def test_convert_known_kilogramforce_to_kilonewtons(self):
+		self.assertAlmostEqual(3.5892339, units.force.kilogramforce.to_kilonewtons(366.0), places=1)
+		self.assertAlmostEqual(9.68504754, units.force.kilogramforce.to_kilonewtons(987.6), places=1)
+		self.assertAlmostEqual(6.99214145, units.force.kilogramforce.to_kilonewtons(713.0), places=1)
+
 if __name__ == '__main__':
     unittest.main()

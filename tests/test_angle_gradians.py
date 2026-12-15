@@ -34,5 +34,10 @@ class TestGradiansMethods(unittest.TestCase):
 		self.assertAlmostEqual(39852.0, units.angle.gradians.to_seconds_of_arc(12.3), places=1)
 		self.assertAlmostEqual(16524.0, units.angle.gradians.to_seconds_of_arc(5.1), places=1)
 
+	def test_convert_known_gradians_to_turns(self):
+		self.assertAlmostEqual(6.25, units.angle.gradians.to_turns(2500.0), places=1)
+		self.assertAlmostEqual(9.15, units.angle.gradians.to_turns(3660.0), places=1)
+		self.assertAlmostEqual(1.9725, units.angle.gradians.to_turns(789.0), places=1)
+
 if __name__ == '__main__':
     unittest.main()

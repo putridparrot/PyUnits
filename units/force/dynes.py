@@ -10,4 +10,8 @@ def to_poundals(value):
 	return value / 13825.4954376
 def to_kilogramforce(value): 
 	return value / 980665.0
+def to_pounds_force(value): 
+	return value / 444822.16152605
+def to_kilonewtons(value): 
+	return value / 1.0e+8
 

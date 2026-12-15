@@ -14,5 +14,25 @@ class TestMetricHorsePowerMethods(unittest.TestCase):
 		self.assertAlmostEqual(90.0, units.power.metric_horse_power.to_mechanical_horse_power(91.2483), places=1)
 		self.assertAlmostEqual(419.9997, units.power.metric_horse_power.to_mechanical_horse_power(425.825), places=1)
 
+	def test_convert_known_metric_horse_power_to_watts(self):
+		self.assertAlmostEqual(1838.746875, units.power.metric_horse_power.to_watts(2.5), places=1)
+		self.assertAlmostEqual(3736.33365, units.power.metric_horse_power.to_watts(5.08), places=1)
+		self.assertAlmostEqual(31034.36975625, units.power.metric_horse_power.to_watts(42.195), places=1)
+
+	def test_convert_known_metric_horse_power_to_kilowatts(self):
+		self.assertAlmostEqual(12.50347875, units.power.metric_horse_power.to_kilowatts(17.0), places=1)
+		self.assertAlmostEqual(3.309744375, units.power.metric_horse_power.to_kilowatts(4.5), places=1)
+		self.assertAlmostEqual(40.8569555625, units.power.metric_horse_power.to_kilowatts(55.55), places=1)
+
+	def test_convert_known_metric_horse_power_to_megawatts(self):
+		self.assertAlmostEqual(3.73633365, units.power.metric_horse_power.to_megawatts(5080.0), places=1)
+		self.assertAlmostEqual(1.47026200125, units.power.metric_horse_power.to_megawatts(1999.0), places=1)
+		self.assertAlmostEqual(4.707192, units.power.metric_horse_power.to_megawatts(6400.0), places=1)
+
+	def test_convert_known_metric_horse_power_to_btu_per_hour(self):
+		self.assertAlmostEqual(309687.836799, units.power.metric_horse_power.to_btu_per_hour(123.4), places=1)
+		self.assertAlmostEqual(8281.765489762, units.power.metric_horse_power.to_btu_per_hour(3.3), places=1)
+		self.assertAlmostEqual(160616.0579833, units.power.metric_horse_power.to_btu_per_hour(64.0), places=1)
+
 if __name__ == '__main__':
     unittest.main()

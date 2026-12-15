@@ -35,5 +35,10 @@ class TestRadiansMethods(unittest.TestCase):
 		self.assertAlmostEqual(206.26481, units.angle.radians.to_seconds_of_arc(0.001), places=1)
 		self.assertAlmostEqual(185638.32562238674, units.angle.radians.to_seconds_of_arc(0.9), places=1)
 
+	def test_convert_known_radians_to_turns(self):
+		self.assertAlmostEqual(1.114084601643, units.angle.radians.to_turns(7.0), places=1)
+		self.assertAlmostEqual(1.289155039044, units.angle.radians.to_turns(8.1), places=1)
+		self.assertAlmostEqual(129.3133912622, units.angle.radians.to_turns(812.5), places=1)
+
 if __name__ == '__main__':
     unittest.main()

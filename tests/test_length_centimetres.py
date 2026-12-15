@@ -49,5 +49,15 @@ class TestCentimetresMethods(unittest.TestCase):
 		self.assertAlmostEqual(5.33290497, units.length.centimetres.to_nautical_miles(987654.0), places=1)
 		self.assertAlmostEqual(0.541036717, units.length.centimetres.to_nautical_miles(100200.0), places=1)
 
+	def test_convert_known_centimetres_to_micrometres(self):
+		self.assertAlmostEqual(640000.0, units.length.centimetres.to_micrometres(64.0), places=1)
+		self.assertAlmostEqual(120000.0, units.length.centimetres.to_micrometres(12.0), places=1)
+		self.assertAlmostEqual(555500.0, units.length.centimetres.to_micrometres(55.55), places=1)
+
+	def test_convert_known_centimetres_to_nanometres(self):
+		self.assertAlmostEqual(110000.0, units.length.centimetres.to_nanometres(0.011), places=1)
+		self.assertAlmostEqual(789000.0, units.length.centimetres.to_nanometres(0.0789), places=1)
+		self.assertAlmostEqual(421950.0, units.length.centimetres.to_nanometres(0.042195), places=1)
+
 if __name__ == '__main__':
     unittest.main()

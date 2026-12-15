@@ -49,5 +49,15 @@ class TestKilometresMethods(unittest.TestCase):
 		self.assertAlmostEqual(0.107991, units.length.kilometres.to_nautical_miles(0.2), places=1)
 		self.assertAlmostEqual(53.94168, units.length.kilometres.to_nautical_miles(99.9), places=1)
 
+	def test_convert_known_kilometres_to_micrometres(self):
+		self.assertAlmostEqual(450000.0, units.length.kilometres.to_micrometres(0.00045), places=1)
+		self.assertAlmostEqual(909000.0, units.length.kilometres.to_micrometres(0.000909), places=1)
+		self.assertAlmostEqual(812500.0, units.length.kilometres.to_micrometres(0.0008125), places=1)
+
+	def test_convert_known_kilometres_to_nanometres(self):
+		self.assertAlmostEqual(110000.0, units.length.kilometres.to_nanometres(1.1e-7), places=1)
+		self.assertAlmostEqual(330000.0, units.length.kilometres.to_nanometres(3.3e-7), places=1)
+		self.assertAlmostEqual(366000.0, units.length.kilometres.to_nanometres(3.66e-7), places=1)
+
 if __name__ == '__main__':
     unittest.main()

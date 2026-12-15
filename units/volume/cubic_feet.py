@@ -35,7 +35,7 @@ def to_u_s_gallons(value):
 def to_u_s_fluid_ounces(value): 
 	return value * 957.506
 def to_u_s_cups(value): 
-	return value * 117.987
+	return value * 119.68831168831169
 def to_cubic_metres(value): 
 	return value / 35.3147
 def to_cubic_inches(value): 

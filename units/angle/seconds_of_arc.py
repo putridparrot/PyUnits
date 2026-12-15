@@ -16,3 +16,6 @@ def to_milliradians(value):
 	return value * (1000.0 * pi) / (180.0 * 3600.0)
 def to_minute_of_arc(value): 
 	return value / 60.0
+def to_turns(value): 
+	return value / 1.296e+6
+

@@ -44,5 +44,20 @@ class TestCaratsMethods(unittest.TestCase):
 		self.assertAlmostEqual(3.88819843, units.mass.carats.to_stones(123456.0), places=1)
 		self.assertAlmostEqual(2.519593906, units.mass.carats.to_stones(80000.8), places=1)
 
+	def test_convert_known_carats_to_u_s_tons(self):
+		self.assertAlmostEqual(2.177285301338, units.mass.carats.to_u_s_tons(9.876e+6), places=1)
+		self.assertAlmostEqual(7.275254652101, units.mass.carats.to_u_s_tons(3.3e+7), places=1)
+		self.assertAlmostEqual(1.119948291899, units.mass.carats.to_u_s_tons(5.08e+6), places=1)
+
+	def test_convert_known_carats_to_imperial_tons(self):
+		self.assertAlmostEqual(2.362095666267, units.mass.carats.to_imperial_tons(1.2e+7), places=1)
+		self.assertAlmostEqual(9.999538320528, units.mass.carats.to_imperial_tons(5.08e+7), places=1)
+		self.assertAlmostEqual(1.59441457473, units.mass.carats.to_imperial_tons(8.1e+6), places=1)
+
+	def test_convert_known_carats_to_atomic_mass_units(self):
+		self.assertAlmostEqual(508208.458202, units.mass.carats.to_atomic_mass_units(4.2195e-18), places=1)
+		self.assertAlmostEqual(180664.22261, units.mass.carats.to_atomic_mass_units(1.5e-18), places=1)
+		self.assertAlmostEqual(975586.8020941, units.mass.carats.to_atomic_mass_units(8.1e-18), places=1)
+
 if __name__ == '__main__':
     unittest.main()

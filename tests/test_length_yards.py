@@ -49,5 +49,15 @@ class TestYardsMethods(unittest.TestCase):
 		self.assertAlmostEqual(99.7446479, units.length.yards.to_nautical_miles(202020.0), places=1)
 		self.assertAlmostEqual(35.513479, units.length.yards.to_nautical_miles(71928.0), places=1)
 
+	def test_convert_known_yards_to_micrometres(self):
+		self.assertAlmostEqual(640080.0, units.length.yards.to_micrometres(0.7), places=1)
+		self.assertAlmostEqual(651967.2, units.length.yards.to_micrometres(0.713), places=1)
+		self.assertAlmostEqual(721461.6, units.length.yards.to_micrometres(0.789), places=1)
+
+	def test_convert_known_yards_to_nanometres(self):
+		self.assertAlmostEqual(155448.0, units.length.yards.to_nanometres(0.00017), places=1)
+		self.assertAlmostEqual(228600.0, units.length.yards.to_nanometres(0.00025), places=1)
+		self.assertAlmostEqual(831189.6, units.length.yards.to_nanometres(0.000909), places=1)
+
 if __name__ == '__main__':
     unittest.main()

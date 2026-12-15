@@ -44,5 +44,20 @@ class TestStonesMethods(unittest.TestCase):
 		self.assertAlmostEqual(190.5088, units.mass.stones.to_carats(0.006), places=1)
 		self.assertAlmostEqual(66677.25, units.mass.stones.to_carats(2.1), places=1)
 
+	def test_convert_known_stones_to_u_s_tons(self):
+		self.assertAlmostEqual(8.4, units.mass.stones.to_u_s_tons(1200.0), places=1)
+		self.assertAlmostEqual(2.31, units.mass.stones.to_u_s_tons(330.0), places=1)
+		self.assertAlmostEqual(1.05, units.mass.stones.to_u_s_tons(150.0), places=1)
+
+	def test_convert_known_stones_to_imperial_tons(self):
+		self.assertAlmostEqual(9.375, units.mass.stones.to_imperial_tons(1500.0), places=1)
+		self.assertAlmostEqual(1.5625, units.mass.stones.to_imperial_tons(250.0), places=1)
+		self.assertAlmostEqual(4.45625, units.mass.stones.to_imperial_tons(713.0), places=1)
+
+	def test_convert_known_stones_to_atomic_mass_units(self):
+		self.assertAlmostEqual(650120.1090692, units.mass.stones.to_atomic_mass_units(1.7e-22), places=1)
+		self.assertAlmostEqual(256223.807692, units.mass.stones.to_atomic_mass_units(6.7e-23), places=1)
+		self.assertAlmostEqual(212436.3062282, units.mass.stones.to_atomic_mass_units(5.555e-23), places=1)
+
 if __name__ == '__main__':
     unittest.main()

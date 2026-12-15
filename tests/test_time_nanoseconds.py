@@ -34,5 +34,35 @@ class TestNanosecondsMethods(unittest.TestCase):
 		self.assertAlmostEqual(0.250222416833333, units.time.nanoseconds.to_hours(900800700600.0), places=1)
 		self.assertAlmostEqual(0.018521608055278, units.time.nanoseconds.to_hours(66677788999.0), places=1)
 
+	def test_convert_known_nanoseconds_to_days(self):
+		self.assertAlmostEqual(1.428240740741, units.time.nanoseconds.to_days(1.234e+14), places=1)
+		self.assertAlmostEqual(4.236111111111, units.time.nanoseconds.to_days(3.66e+14), places=1)
+		self.assertAlmostEqual(5.87962962963, units.time.nanoseconds.to_days(5.08e+14), places=1)
+
+	def test_convert_known_nanoseconds_to_weeks(self):
+		self.assertAlmostEqual(7.440476190476, units.time.nanoseconds.to_weeks(4.5e+15), places=1)
+		self.assertAlmostEqual(4.133597883598, units.time.nanoseconds.to_weeks(2.5e+15), places=1)
+		self.assertAlmostEqual(1.502976190476, units.time.nanoseconds.to_weeks(9.09e+14), places=1)
+
+	def test_convert_known_nanoseconds_to_months(self):
+		self.assertAlmostEqual(1.392694063927, units.time.nanoseconds.to_months(3.66e+15), places=1)
+		self.assertAlmostEqual(9.512937595129, units.time.nanoseconds.to_months(2.5e+16), places=1)
+		self.assertAlmostEqual(3.75799086758, units.time.nanoseconds.to_months(9.876e+15), places=1)
+
+	def test_convert_known_nanoseconds_to_years(self):
+		self.assertAlmostEqual(5.39066463724, units.time.nanoseconds.to_years(1.7e+17), places=1)
+		self.assertAlmostEqual(1.761478944698, units.time.nanoseconds.to_years(5.555e+16), places=1)
+		self.assertAlmostEqual(3.131659056317, units.time.nanoseconds.to_years(9.876e+16), places=1)
+
+	def test_convert_known_nanoseconds_to_decades(self):
+		self.assertAlmostEqual(5.39066463724, units.time.nanoseconds.to_decades(1.7e+18), places=1)
+		self.assertAlmostEqual(1.761478944698, units.time.nanoseconds.to_decades(5.555e+17), places=1)
+		self.assertAlmostEqual(1.337994672755, units.time.nanoseconds.to_decades(421950000000000000.0), places=1)
+
+	def test_convert_known_nanoseconds_to_centuries(self):
+		self.assertAlmostEqual(1.055936073059, units.time.nanoseconds.to_centuries(3.33e+18), places=1)
+		self.assertAlmostEqual(1.426940639269, units.time.nanoseconds.to_centuries(4.5e+18), places=1)
+		self.assertAlmostEqual(1.046423135464, units.time.nanoseconds.to_centuries(3.3e+18), places=1)
+
 if __name__ == '__main__':
     unittest.main()

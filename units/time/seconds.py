@@ -5,9 +5,9 @@
 # </auto-generated>
 
 def to_nanoseconds(value): 
-	return value * 1e+9
+	return value * 1.0e+9
 def to_microseconds(value): 
-	return value * 1e+6
+	return value * 1.0e+6
 def to_milliseconds(value): 
 	return value * 1000.0
 def to_minutes(value): 
@@ -23,7 +23,7 @@ def to_months(value):
 def to_years(value): 
 	return value / 3.1536e+7
 def to_decades(value): 
-	return value / 3.154e+8
+	return value / 315360000.0
 def to_centuries(value): 
-	return value / 3.154e+9
+	return value / 3153600000.0
 

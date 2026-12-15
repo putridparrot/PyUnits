@@ -5,23 +5,45 @@
 # </auto-generated>
 
 def to_bits(value): 
-	return value * 8e+6
+	return value * 8.0e+6
 def to_kilobits(value): 
 	return value * 8000.0
-def to_megabits(value): 
-	return value * 8.0
-def to_gigabits(value): 
-	return value / 125.0
-def to_terabits(value): 
-	return value / 125000.0
-def to_kilobytes(value): 
-	return value * 1000.0
-def to_gigabytes(value): 
-	return value / 1000.0
-def to_terabytes(value): 
-	return value / 1e+6
 def to_kibibits(value): 
 	return value * 7812.5
+def to_megabits(value): 
+	return value * 8.0
 def to_mebibits(value): 
-	return value * 7.62939
+	return value / 0.131072
+def to_gigabits(value): 
+	return value / 125.0
+def to_gibibits(value): 
+	return value / 134.217728
+def to_terabits(value): 
+	return value / 125000.0
+def to_tebibits(value): 
+	return value / 137438.953472
+def to_petabits(value): 
+	return value / 1.25e+8
+def to_pebibits(value): 
+	return value / 140737488.355328
+def to_bytes(value): 
+	return value * 1.0e+6
+def to_kilobytes(value): 
+	return value * 1000.0
+def to_kibibytes(value): 
+	return value / 0.001024
+def to_mebibytes(value): 
+	return value / 1.048576
+def to_gigabytes(value): 
+	return value / 1000.0
+def to_gibibytes(value): 
+	return value / 1073.741824
+def to_terabytes(value): 
+	return value / 1.0e+6
+def to_tebibytes(value): 
+	return value / 1099511.627776
+def to_petabytes(value): 
+	return value / 1.0e+9
+def to_pebibytes(value): 
+	return value / 1125899906.842624
 

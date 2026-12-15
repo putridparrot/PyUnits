@@ -7,15 +7,15 @@
 def to_kilojoules(value): 
 	return value / 6241509744511500156928.00
 def to_kilocalories(value): 
-	return value / 26131952998320305078272.00
+	return value / 2.6114473967543831e+22
 def to_joules(value): 
 	return value / 6241509343300000000.0
 def to_btu(value): 
 	return value / 6585141385224143241216.0
 def to_calories(value): 
-	return value / 2.6131936951817e+19
+	return value / 2.6114473967543831e+19
 def to_u_s_therms(value): 
-	return value / 6.5835660010911e+26
+	return value / 6.5835687377775102e+26
 def to_watt_hours(value): 
 	return value / 2.2469422907138e+22
 def to_kilowatt_hours(value): 

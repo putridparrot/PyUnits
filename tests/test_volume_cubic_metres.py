@@ -85,9 +85,9 @@ class TestCubicMetresMethods(unittest.TestCase):
 		self.assertAlmostEqual(111586.2, units.volume.cubic_metres.to_u_s_fluid_ounces(3.3), places=1)
 
 	def test_convert_known_cubic_metres_to_u_s_cups(self):
-		self.assertAlmostEqual(29166.7, units.volume.cubic_metres.to_u_s_cups(7.0), places=1)
-		self.assertAlmostEqual(45833.37, units.volume.cubic_metres.to_u_s_cups(11.0), places=1)
-		self.assertAlmostEqual(275000.22, units.volume.cubic_metres.to_u_s_cups(66.0), places=1)
+		self.assertAlmostEqual(21471.90441567, units.volume.cubic_metres.to_u_s_cups(5.08), places=1)
+		self.assertAlmostEqual(417434.1102543, units.volume.cubic_metres.to_u_s_cups(98.76), places=1)
+		self.assertAlmostEqual(301367.4773302, units.volume.cubic_metres.to_u_s_cups(71.3), places=1)
 
 	def test_convert_known_cubic_metres_to_cubic_feet(self):
 		self.assertAlmostEqual(28.2517, units.volume.cubic_metres.to_cubic_feet(0.8), places=1)

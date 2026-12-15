@@ -35,11 +35,11 @@ def to_u_s_gallons(value):
 def to_u_s_fluid_ounces(value): 
 	return value * 8.0
 def to_cubic_metres(value): 
-	return value / 4166.67
+	return value * 0.0002365882365
 def to_cubic_feet(value): 
-	return value / 117.987
+	return value / 119.68831168831169
 def to_cubic_inches(value): 
-	return value * 14.6457
+	return value * 14.4375
 def to_oil_barrels(value): 
-	return value / 662.447
+	return value / 672.0
 

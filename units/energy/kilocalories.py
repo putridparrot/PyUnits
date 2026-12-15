@@ -21,5 +21,5 @@ def to_kilowatt_hours(value):
 def to_foot_pounds(value): 
 	return value * 3085.96
 def to_electronvolts(value): 
-	return value * 26131952998320305078272.00
+	return value * 2.6114473967543831e+22
 

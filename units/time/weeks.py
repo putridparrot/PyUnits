@@ -19,11 +19,11 @@ def to_hours(value):
 def to_days(value): 
 	return value * 7.0
 def to_months(value): 
-	return value / 4.34524
+	return value / 4.3452380952380952
 def to_years(value): 
-	return value / 52.143
+	return value / 52.142857142857143
 def to_decades(value): 
-	return value / 521.429
+	return value / 521.42857142857143
 def to_centuries(value): 
-	return value / 5214.29
+	return value / 5214.2857142857143
 
