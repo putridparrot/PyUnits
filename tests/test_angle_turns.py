@@ -5,39 +5,39 @@
 # </auto-generated>
 
 import unittest
-import units.angle.turns
+import unit_conversions.angle.turns
 
 class TestTurnsMethods(unittest.TestCase):
 
 	def test_convert_known_turns_to_degrees(self):
-		self.assertAlmostEqual(7196.4, units.angle.turns.to_degrees(19.99), places=1)
-		self.assertAlmostEqual(1828.8, units.angle.turns.to_degrees(5.08), places=1)
-		self.assertAlmostEqual(35553.6, units.angle.turns.to_degrees(98.76), places=1)
+		self.assertAlmostEqual(7196.4, unit_conversions.angle.turns.to_degrees(19.99), places=1)
+		self.assertAlmostEqual(1828.8, unit_conversions.angle.turns.to_degrees(5.08), places=1)
+		self.assertAlmostEqual(35553.6, unit_conversions.angle.turns.to_degrees(98.76), places=1)
 
 	def test_convert_known_turns_to_radians(self):
-		self.assertAlmostEqual(571.1415444226, units.angle.turns.to_radians(90.9), places=1)
-		self.assertAlmostEqual(75.39822368616, units.angle.turns.to_radians(12.0), places=1)
-		self.assertAlmostEqual(20.73451151369, units.angle.turns.to_radians(3.3), places=1)
+		self.assertAlmostEqual(571.1415444226, unit_conversions.angle.turns.to_radians(90.9), places=1)
+		self.assertAlmostEqual(75.39822368616, unit_conversions.angle.turns.to_radians(12.0), places=1)
+		self.assertAlmostEqual(20.73451151369, unit_conversions.angle.turns.to_radians(3.3), places=1)
 
 	def test_convert_known_turns_to_gradians(self):
-		self.assertAlmostEqual(22220.0, units.angle.turns.to_gradians(55.55), places=1)
-		self.assertAlmostEqual(3240.0, units.angle.turns.to_gradians(8.1), places=1)
-		self.assertAlmostEqual(440.0, units.angle.turns.to_gradians(1.1), places=1)
+		self.assertAlmostEqual(22220.0, unit_conversions.angle.turns.to_gradians(55.55), places=1)
+		self.assertAlmostEqual(3240.0, unit_conversions.angle.turns.to_gradians(8.1), places=1)
+		self.assertAlmostEqual(440.0, unit_conversions.angle.turns.to_gradians(1.1), places=1)
 
 	def test_convert_known_turns_to_milliradians(self):
-		self.assertAlmostEqual(75398.22368616, units.angle.turns.to_milliradians(12.0), places=1)
-		self.assertAlmostEqual(510508.8062083, units.angle.turns.to_milliradians(81.25), places=1)
-		self.assertAlmostEqual(229964.5822428, units.angle.turns.to_milliradians(36.6), places=1)
+		self.assertAlmostEqual(75398.22368616, unit_conversions.angle.turns.to_milliradians(12.0), places=1)
+		self.assertAlmostEqual(510508.8062083, unit_conversions.angle.turns.to_milliradians(81.25), places=1)
+		self.assertAlmostEqual(229964.5822428, unit_conversions.angle.turns.to_milliradians(36.6), places=1)
 
 	def test_convert_known_turns_to_minute_of_arc(self):
-		self.assertAlmostEqual(154008.0, units.angle.turns.to_minute_of_arc(7.13), places=1)
-		self.assertAlmostEqual(175500.0, units.angle.turns.to_minute_of_arc(8.125), places=1)
-		self.assertAlmostEqual(259200.0, units.angle.turns.to_minute_of_arc(12.0), places=1)
+		self.assertAlmostEqual(154008.0, unit_conversions.angle.turns.to_minute_of_arc(7.13), places=1)
+		self.assertAlmostEqual(175500.0, unit_conversions.angle.turns.to_minute_of_arc(8.125), places=1)
+		self.assertAlmostEqual(259200.0, unit_conversions.angle.turns.to_minute_of_arc(12.0), places=1)
 
 	def test_convert_known_turns_to_seconds_of_arc(self):
-		self.assertAlmostEqual(259070.4, units.angle.turns.to_seconds_of_arc(0.1999), places=1)
-		self.assertAlmostEqual(105300.0, units.angle.turns.to_seconds_of_arc(0.08125), places=1)
-		self.assertAlmostEqual(431568.0, units.angle.turns.to_seconds_of_arc(0.333), places=1)
+		self.assertAlmostEqual(259070.4, unit_conversions.angle.turns.to_seconds_of_arc(0.1999), places=1)
+		self.assertAlmostEqual(105300.0, unit_conversions.angle.turns.to_seconds_of_arc(0.08125), places=1)
+		self.assertAlmostEqual(431568.0, unit_conversions.angle.turns.to_seconds_of_arc(0.333), places=1)
 
 if __name__ == '__main__':
     unittest.main()

@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.mass.grams
+import unit_conversions.mass.grams
 
 class TestGramsMethods(unittest.TestCase):
 
 	def test_convert_known_grams_to_milligrams(self):
-		self.assertAlmostEqual(1200.0, units.mass.grams.to_milligrams(1.2), places=1)
-		self.assertAlmostEqual(900.0, units.mass.grams.to_milligrams(0.9), places=1)
-		self.assertAlmostEqual(2000.0, units.mass.grams.to_milligrams(2.0), places=1)
+		self.assertAlmostEqual(1200.0, unit_conversions.mass.grams.to_milligrams(1.2), places=1)
+		self.assertAlmostEqual(900.0, unit_conversions.mass.grams.to_milligrams(0.9), places=1)
+		self.assertAlmostEqual(2000.0, unit_conversions.mass.grams.to_milligrams(2.0), places=1)
 
 	def test_convert_known_grams_to_kilograms(self):
-		self.assertAlmostEqual(0.9, units.mass.grams.to_kilograms(900.0), places=1)
-		self.assertAlmostEqual(12.345, units.mass.grams.to_kilograms(12345.0), places=1)
-		self.assertAlmostEqual(0.67, units.mass.grams.to_kilograms(670.0), places=1)
+		self.assertAlmostEqual(0.9, unit_conversions.mass.grams.to_kilograms(900.0), places=1)
+		self.assertAlmostEqual(12.345, unit_conversions.mass.grams.to_kilograms(12345.0), places=1)
+		self.assertAlmostEqual(0.67, unit_conversions.mass.grams.to_kilograms(670.0), places=1)
 
 	def test_convert_known_grams_to_tonnes(self):
-		self.assertAlmostEqual(6.7, units.mass.grams.to_tonnes(6700000.0), places=1)
-		self.assertAlmostEqual(0.123456, units.mass.grams.to_tonnes(123456.0), places=1)
-		self.assertAlmostEqual(9.809789, units.mass.grams.to_tonnes(9809789.0), places=1)
+		self.assertAlmostEqual(6.7, unit_conversions.mass.grams.to_tonnes(6700000.0), places=1)
+		self.assertAlmostEqual(0.123456, unit_conversions.mass.grams.to_tonnes(123456.0), places=1)
+		self.assertAlmostEqual(9.809789, unit_conversions.mass.grams.to_tonnes(9809789.0), places=1)
 
 	def test_convert_known_grams_to_ounces(self):
-		self.assertAlmostEqual(0.151678, units.mass.grams.to_ounces(4.3), places=1)
-		self.assertAlmostEqual(5.99657, units.mass.grams.to_ounces(170.0), places=1)
-		self.assertAlmostEqual(0.317466, units.mass.grams.to_ounces(9.0), places=1)
+		self.assertAlmostEqual(0.151678, unit_conversions.mass.grams.to_ounces(4.3), places=1)
+		self.assertAlmostEqual(5.99657, unit_conversions.mass.grams.to_ounces(170.0), places=1)
+		self.assertAlmostEqual(0.317466, unit_conversions.mass.grams.to_ounces(9.0), places=1)
 
 	def test_convert_known_grams_to_pounds(self):
-		self.assertAlmostEqual(0.17637, units.mass.grams.to_pounds(80.0), places=1)
-		self.assertAlmostEqual(0.418878, units.mass.grams.to_pounds(190.0), places=1)
-		self.assertAlmostEqual(9.920802, units.mass.grams.to_pounds(4500.0), places=1)
+		self.assertAlmostEqual(0.17637, unit_conversions.mass.grams.to_pounds(80.0), places=1)
+		self.assertAlmostEqual(0.418878, unit_conversions.mass.grams.to_pounds(190.0), places=1)
+		self.assertAlmostEqual(9.920802, unit_conversions.mass.grams.to_pounds(4500.0), places=1)
 
 	def test_convert_known_grams_to_stones(self):
-		self.assertAlmostEqual(1.259784, units.mass.grams.to_stones(8000.0), places=1)
-		self.assertAlmostEqual(1.9440047, units.mass.grams.to_stones(12345.0), places=1)
-		self.assertAlmostEqual(0.141726, units.mass.grams.to_stones(900.0), places=1)
+		self.assertAlmostEqual(1.259784, unit_conversions.mass.grams.to_stones(8000.0), places=1)
+		self.assertAlmostEqual(1.9440047, unit_conversions.mass.grams.to_stones(12345.0), places=1)
+		self.assertAlmostEqual(0.141726, unit_conversions.mass.grams.to_stones(900.0), places=1)
 
 	def test_convert_known_grams_to_carats(self):
-		self.assertAlmostEqual(615.0, units.mass.grams.to_carats(123.0), places=1)
-		self.assertAlmostEqual(450.5, units.mass.grams.to_carats(90.1), places=1)
-		self.assertAlmostEqual(25000.0, units.mass.grams.to_carats(5000.0), places=1)
+		self.assertAlmostEqual(615.0, unit_conversions.mass.grams.to_carats(123.0), places=1)
+		self.assertAlmostEqual(450.5, unit_conversions.mass.grams.to_carats(90.1), places=1)
+		self.assertAlmostEqual(25000.0, unit_conversions.mass.grams.to_carats(5000.0), places=1)
 
 	def test_convert_known_grams_to_u_s_tons(self):
-		self.assertAlmostEqual(8.697236243193, units.mass.grams.to_u_s_tons(7.89e+6), places=1)
-		self.assertAlmostEqual(1.653466966387, units.mass.grams.to_u_s_tons(1.5e+6), places=1)
-		self.assertAlmostEqual(4.651202576445, units.mass.grams.to_u_s_tons(4219500.0), places=1)
+		self.assertAlmostEqual(8.697236243193, unit_conversions.mass.grams.to_u_s_tons(7.89e+6), places=1)
+		self.assertAlmostEqual(1.653466966387, unit_conversions.mass.grams.to_u_s_tons(1.5e+6), places=1)
+		self.assertAlmostEqual(4.651202576445, unit_conversions.mass.grams.to_u_s_tons(4219500.0), places=1)
 
 	def test_convert_known_grams_to_imperial_tons(self):
-		self.assertAlmostEqual(7.017392541867, units.mass.grams.to_imperial_tons(7.13e+6), places=1)
-		self.assertAlmostEqual(1.214510855072, units.mass.grams.to_imperial_tons(1.234e+6), places=1)
-		self.assertAlmostEqual(1.967428848695, units.mass.grams.to_imperial_tons(1.999e+6), places=1)
+		self.assertAlmostEqual(7.017392541867, unit_conversions.mass.grams.to_imperial_tons(7.13e+6), places=1)
+		self.assertAlmostEqual(1.214510855072, unit_conversions.mass.grams.to_imperial_tons(1.234e+6), places=1)
+		self.assertAlmostEqual(1.967428848695, unit_conversions.mass.grams.to_imperial_tons(1.999e+6), places=1)
 
 	def test_convert_known_grams_to_atomic_mass_units(self):
-		self.assertAlmostEqual(385417.0082347, units.mass.grams.to_atomic_mass_units(6.4e-19), places=1)
-		self.assertAlmostEqual(200537.2870971, units.mass.grams.to_atomic_mass_units(3.33e-19), places=1)
-		self.assertAlmostEqual(334529.9188662, units.mass.grams.to_atomic_mass_units(5.555e-19), places=1)
+		self.assertAlmostEqual(385417.0082347, unit_conversions.mass.grams.to_atomic_mass_units(6.4e-19), places=1)
+		self.assertAlmostEqual(200537.2870971, unit_conversions.mass.grams.to_atomic_mass_units(3.33e-19), places=1)
+		self.assertAlmostEqual(334529.9188662, unit_conversions.mass.grams.to_atomic_mass_units(5.555e-19), places=1)
 
 if __name__ == '__main__':
     unittest.main()

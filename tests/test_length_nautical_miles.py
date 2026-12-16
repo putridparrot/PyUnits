@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.length.nautical_miles
+import unit_conversions.length.nautical_miles
 
 class TestNauticalMilesMethods(unittest.TestCase):
 
 	def test_convert_known_nautical_miles_to_millimetres(self):
-		self.assertAlmostEqual(148160.0, units.length.nautical_miles.to_millimetres(0.08), places=1)
-		self.assertAlmostEqual(1852.0, units.length.nautical_miles.to_millimetres(0.001), places=1)
-		self.assertAlmostEqual(37040.0, units.length.nautical_miles.to_millimetres(0.02), places=1)
+		self.assertAlmostEqual(148160.0, unit_conversions.length.nautical_miles.to_millimetres(0.08), places=1)
+		self.assertAlmostEqual(1852.0, unit_conversions.length.nautical_miles.to_millimetres(0.001), places=1)
+		self.assertAlmostEqual(37040.0, unit_conversions.length.nautical_miles.to_millimetres(0.02), places=1)
 
 	def test_convert_known_nautical_miles_to_centimetres(self):
-		self.assertAlmostEqual(166680.0, units.length.nautical_miles.to_centimetres(0.9), places=1)
-		self.assertAlmostEqual(222240.0, units.length.nautical_miles.to_centimetres(1.2), places=1)
-		self.assertAlmostEqual(18520.0, units.length.nautical_miles.to_centimetres(0.1), places=1)
+		self.assertAlmostEqual(166680.0, unit_conversions.length.nautical_miles.to_centimetres(0.9), places=1)
+		self.assertAlmostEqual(222240.0, unit_conversions.length.nautical_miles.to_centimetres(1.2), places=1)
+		self.assertAlmostEqual(18520.0, unit_conversions.length.nautical_miles.to_centimetres(0.1), places=1)
 
 	def test_convert_known_nautical_miles_to_metres(self):
-		self.assertAlmostEqual(185.2, units.length.nautical_miles.to_metres(0.1), places=1)
-		self.assertAlmostEqual(2222.4, units.length.nautical_miles.to_metres(1.2), places=1)
-		self.assertAlmostEqual(164828.0, units.length.nautical_miles.to_metres(89.0), places=1)
+		self.assertAlmostEqual(185.2, unit_conversions.length.nautical_miles.to_metres(0.1), places=1)
+		self.assertAlmostEqual(2222.4, unit_conversions.length.nautical_miles.to_metres(1.2), places=1)
+		self.assertAlmostEqual(164828.0, unit_conversions.length.nautical_miles.to_metres(89.0), places=1)
 
 	def test_convert_known_nautical_miles_to_kilometres(self):
-		self.assertAlmostEqual(42.596, units.length.nautical_miles.to_kilometres(23.0), places=1)
-		self.assertAlmostEqual(3.1484, units.length.nautical_miles.to_kilometres(1.7), places=1)
-		self.assertAlmostEqual(103.712, units.length.nautical_miles.to_kilometres(56.0), places=1)
+		self.assertAlmostEqual(42.596, unit_conversions.length.nautical_miles.to_kilometres(23.0), places=1)
+		self.assertAlmostEqual(3.1484, unit_conversions.length.nautical_miles.to_kilometres(1.7), places=1)
+		self.assertAlmostEqual(103.712, unit_conversions.length.nautical_miles.to_kilometres(56.0), places=1)
 
 	def test_convert_known_nautical_miles_to_inches(self):
-		self.assertAlmostEqual(7291.34, units.length.nautical_miles.to_inches(0.1), places=1)
-		self.assertAlmostEqual(145826.7999, units.length.nautical_miles.to_inches(2.0), places=1)
-		self.assertAlmostEqual(255196.899, units.length.nautical_miles.to_inches(3.5), places=1)
+		self.assertAlmostEqual(7291.34, unit_conversions.length.nautical_miles.to_inches(0.1), places=1)
+		self.assertAlmostEqual(145826.7999, unit_conversions.length.nautical_miles.to_inches(2.0), places=1)
+		self.assertAlmostEqual(255196.899, unit_conversions.length.nautical_miles.to_inches(3.5), places=1)
 
 	def test_convert_known_nautical_miles_to_feet(self):
-		self.assertAlmostEqual(8506.56, units.length.nautical_miles.to_feet(1.4), places=1)
-		self.assertAlmostEqual(607.612, units.length.nautical_miles.to_feet(0.1), places=1)
-		self.assertAlmostEqual(54077.4680, units.length.nautical_miles.to_feet(8.9), places=1)
+		self.assertAlmostEqual(8506.56, unit_conversions.length.nautical_miles.to_feet(1.4), places=1)
+		self.assertAlmostEqual(607.612, unit_conversions.length.nautical_miles.to_feet(0.1), places=1)
+		self.assertAlmostEqual(54077.4680, unit_conversions.length.nautical_miles.to_feet(8.9), places=1)
 
 	def test_convert_known_nautical_miles_to_yards(self):
-		self.assertAlmostEqual(18228.329, units.length.nautical_miles.to_yards(9.0), places=1)
-		self.assertAlmostEqual(3038.06, units.length.nautical_miles.to_yards(1.5), places=1)
-		self.assertAlmostEqual(1620.3, units.length.nautical_miles.to_yards(0.8), places=1)
+		self.assertAlmostEqual(18228.329, unit_conversions.length.nautical_miles.to_yards(9.0), places=1)
+		self.assertAlmostEqual(3038.06, unit_conversions.length.nautical_miles.to_yards(1.5), places=1)
+		self.assertAlmostEqual(1620.3, unit_conversions.length.nautical_miles.to_yards(0.8), places=1)
 
 	def test_convert_known_nautical_miles_to_miles(self):
-		self.assertAlmostEqual(0.57539, units.length.nautical_miles.to_miles(0.5), places=1)
-		self.assertAlmostEqual(26.4679, units.length.nautical_miles.to_miles(23.0), places=1)
-		self.assertAlmostEqual(9.43639, units.length.nautical_miles.to_miles(8.2), places=1)
+		self.assertAlmostEqual(0.57539, unit_conversions.length.nautical_miles.to_miles(0.5), places=1)
+		self.assertAlmostEqual(26.4679, unit_conversions.length.nautical_miles.to_miles(23.0), places=1)
+		self.assertAlmostEqual(9.43639, unit_conversions.length.nautical_miles.to_miles(8.2), places=1)
 
 	def test_convert_known_nautical_miles_to_micrometres(self):
-		self.assertAlmostEqual(463000.0, units.length.nautical_miles.to_micrometres(0.00025), places=1)
-		self.assertAlmostEqual(228536.8, units.length.nautical_miles.to_micrometres(0.0001234), places=1)
-		self.assertAlmostEqual(222240.0, units.length.nautical_miles.to_micrometres(0.00012), places=1)
+		self.assertAlmostEqual(463000.0, unit_conversions.length.nautical_miles.to_micrometres(0.00025), places=1)
+		self.assertAlmostEqual(228536.8, unit_conversions.length.nautical_miles.to_micrometres(0.0001234), places=1)
+		self.assertAlmostEqual(222240.0, unit_conversions.length.nautical_miles.to_micrometres(0.00012), places=1)
 
 	def test_convert_known_nautical_miles_to_nanometres(self):
-		self.assertAlmostEqual(277800.0, units.length.nautical_miles.to_nanometres(1.5e-7), places=1)
-		self.assertAlmostEqual(611160.0, units.length.nautical_miles.to_nanometres(3.3e-7), places=1)
-		self.assertAlmostEqual(150475.0, units.length.nautical_miles.to_nanometres(8.125e-8), places=1)
+		self.assertAlmostEqual(277800.0, unit_conversions.length.nautical_miles.to_nanometres(1.5e-7), places=1)
+		self.assertAlmostEqual(611160.0, unit_conversions.length.nautical_miles.to_nanometres(3.3e-7), places=1)
+		self.assertAlmostEqual(150475.0, unit_conversions.length.nautical_miles.to_nanometres(8.125e-8), places=1)
 
 if __name__ == '__main__':
     unittest.main()

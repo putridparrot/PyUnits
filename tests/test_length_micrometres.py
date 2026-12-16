@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.length.micrometres
+import unit_conversions.length.micrometres
 
 class TestMicrometresMethods(unittest.TestCase):
 
 	def test_convert_known_micrometres_to_millimetres(self):
-		self.assertAlmostEqual(1.2, units.length.micrometres.to_millimetres(1200.0), places=1)
-		self.assertAlmostEqual(1.1, units.length.micrometres.to_millimetres(1100.0), places=1)
-		self.assertAlmostEqual(4.5, units.length.micrometres.to_millimetres(4500.0), places=1)
+		self.assertAlmostEqual(1.2, unit_conversions.length.micrometres.to_millimetres(1200.0), places=1)
+		self.assertAlmostEqual(1.1, unit_conversions.length.micrometres.to_millimetres(1100.0), places=1)
+		self.assertAlmostEqual(4.5, unit_conversions.length.micrometres.to_millimetres(4500.0), places=1)
 
 	def test_convert_known_micrometres_to_centimetres(self):
-		self.assertAlmostEqual(7.0, units.length.micrometres.to_centimetres(70000.0), places=1)
-		self.assertAlmostEqual(1.2, units.length.micrometres.to_centimetres(12000.0), places=1)
-		self.assertAlmostEqual(9.876, units.length.micrometres.to_centimetres(98760.0), places=1)
+		self.assertAlmostEqual(7.0, unit_conversions.length.micrometres.to_centimetres(70000.0), places=1)
+		self.assertAlmostEqual(1.2, unit_conversions.length.micrometres.to_centimetres(12000.0), places=1)
+		self.assertAlmostEqual(9.876, unit_conversions.length.micrometres.to_centimetres(98760.0), places=1)
 
 	def test_convert_known_micrometres_to_metres(self):
-		self.assertAlmostEqual(7.0, units.length.micrometres.to_metres(7.0e+6), places=1)
-		self.assertAlmostEqual(1.234, units.length.micrometres.to_metres(1.234e+6), places=1)
-		self.assertAlmostEqual(6.7, units.length.micrometres.to_metres(6.7e+6), places=1)
+		self.assertAlmostEqual(7.0, unit_conversions.length.micrometres.to_metres(7.0e+6), places=1)
+		self.assertAlmostEqual(1.234, unit_conversions.length.micrometres.to_metres(1.234e+6), places=1)
+		self.assertAlmostEqual(6.7, unit_conversions.length.micrometres.to_metres(6.7e+6), places=1)
 
 	def test_convert_known_micrometres_to_kilometres(self):
-		self.assertAlmostEqual(9.09, units.length.micrometres.to_kilometres(9.09e+9), places=1)
-		self.assertAlmostEqual(7.89, units.length.micrometres.to_kilometres(7.89e+9), places=1)
-		self.assertAlmostEqual(7.13, units.length.micrometres.to_kilometres(7.13e+9), places=1)
+		self.assertAlmostEqual(9.09, unit_conversions.length.micrometres.to_kilometres(9.09e+9), places=1)
+		self.assertAlmostEqual(7.89, unit_conversions.length.micrometres.to_kilometres(7.89e+9), places=1)
+		self.assertAlmostEqual(7.13, unit_conversions.length.micrometres.to_kilometres(7.13e+9), places=1)
 
 	def test_convert_known_micrometres_to_inches(self):
-		self.assertAlmostEqual(2.187007874016, units.length.micrometres.to_inches(55550.0), places=1)
-		self.assertAlmostEqual(6.692913385827, units.length.micrometres.to_inches(170000.0), places=1)
-		self.assertAlmostEqual(1.44094488189, units.length.micrometres.to_inches(36600.0), places=1)
+		self.assertAlmostEqual(2.187007874016, unit_conversions.length.micrometres.to_inches(55550.0), places=1)
+		self.assertAlmostEqual(6.692913385827, unit_conversions.length.micrometres.to_inches(170000.0), places=1)
+		self.assertAlmostEqual(1.44094488189, unit_conversions.length.micrometres.to_inches(36600.0), places=1)
 
 	def test_convert_known_micrometres_to_feet(self):
-		self.assertAlmostEqual(1.384350393701, units.length.micrometres.to_feet(421950.0), places=1)
-		self.assertAlmostEqual(2.339238845144, units.length.micrometres.to_feet(713000.0), places=1)
-		self.assertAlmostEqual(3.240157480315, units.length.micrometres.to_feet(987600.0), places=1)
+		self.assertAlmostEqual(1.384350393701, unit_conversions.length.micrometres.to_feet(421950.0), places=1)
+		self.assertAlmostEqual(2.339238845144, unit_conversions.length.micrometres.to_feet(713000.0), places=1)
+		self.assertAlmostEqual(3.240157480315, unit_conversions.length.micrometres.to_feet(987600.0), places=1)
 
 	def test_convert_known_micrometres_to_yards(self):
-		self.assertAlmostEqual(7.797462817148, units.length.micrometres.to_yards(7.13e+6), places=1)
-		self.assertAlmostEqual(8.885608048994, units.length.micrometres.to_yards(8.125e+6), places=1)
-		self.assertAlmostEqual(6.999125109361, units.length.micrometres.to_yards(6.4e+6), places=1)
+		self.assertAlmostEqual(7.797462817148, unit_conversions.length.micrometres.to_yards(7.13e+6), places=1)
+		self.assertAlmostEqual(8.885608048994, unit_conversions.length.micrometres.to_yards(8.125e+6), places=1)
+		self.assertAlmostEqual(6.999125109361, unit_conversions.length.micrometres.to_yards(6.4e+6), places=1)
 
 	def test_convert_known_micrometres_to_miles(self):
-		self.assertAlmostEqual(2.050524934383, units.length.micrometres.to_miles(3.3e+9), places=1)
-		self.assertAlmostEqual(1.056331026803, units.length.micrometres.to_miles(1.7e+9), places=1)
-		self.assertAlmostEqual(2.621875745645, units.length.micrometres.to_miles(4219500000.0), places=1)
+		self.assertAlmostEqual(2.050524934383, unit_conversions.length.micrometres.to_miles(3.3e+9), places=1)
+		self.assertAlmostEqual(1.056331026803, unit_conversions.length.micrometres.to_miles(1.7e+9), places=1)
+		self.assertAlmostEqual(2.621875745645, unit_conversions.length.micrometres.to_miles(4219500000.0), places=1)
 
 	def test_convert_known_micrometres_to_nautical_miles(self):
-		self.assertAlmostEqual(1.349892008639, units.length.micrometres.to_nautical_miles(2.5e+9), places=1)
-		self.assertAlmostEqual(3.455723542117, units.length.micrometres.to_nautical_miles(6.4e+9), places=1)
-		self.assertAlmostEqual(4.387149028078, units.length.micrometres.to_nautical_miles(8.125e+9), places=1)
+		self.assertAlmostEqual(1.349892008639, unit_conversions.length.micrometres.to_nautical_miles(2.5e+9), places=1)
+		self.assertAlmostEqual(3.455723542117, unit_conversions.length.micrometres.to_nautical_miles(6.4e+9), places=1)
+		self.assertAlmostEqual(4.387149028078, unit_conversions.length.micrometres.to_nautical_miles(8.125e+9), places=1)
 
 	def test_convert_known_micrometres_to_nanometres(self):
-		self.assertAlmostEqual(8100.0, units.length.micrometres.to_nanometres(8.1), places=1)
-		self.assertAlmostEqual(7890.0, units.length.micrometres.to_nanometres(7.89), places=1)
-		self.assertAlmostEqual(6700.0, units.length.micrometres.to_nanometres(6.7), places=1)
+		self.assertAlmostEqual(8100.0, unit_conversions.length.micrometres.to_nanometres(8.1), places=1)
+		self.assertAlmostEqual(7890.0, unit_conversions.length.micrometres.to_nanometres(7.89), places=1)
+		self.assertAlmostEqual(6700.0, unit_conversions.length.micrometres.to_nanometres(6.7), places=1)
 
 if __name__ == '__main__':
     unittest.main()

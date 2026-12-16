@@ -5,29 +5,29 @@
 # </auto-generated>
 
 import unittest
-import units.density.grams_per_cubic_centimetre
+import unit_conversions.density.grams_per_cubic_centimetre
 
 class TestGramsPerCubicCentimetreMethods(unittest.TestCase):
 
 	def test_convert_known_grams_per_cubic_centimetre_to_kilograms_per_cubic_metre(self):
-		self.assertAlmostEqual(90900.0, units.density.grams_per_cubic_centimetre.to_kilograms_per_cubic_metre(90.9), places=1)
-		self.assertAlmostEqual(98760.0, units.density.grams_per_cubic_centimetre.to_kilograms_per_cubic_metre(98.76), places=1)
-		self.assertAlmostEqual(3300.0, units.density.grams_per_cubic_centimetre.to_kilograms_per_cubic_metre(3.3), places=1)
+		self.assertAlmostEqual(90900.0, unit_conversions.density.grams_per_cubic_centimetre.to_kilograms_per_cubic_metre(90.9), places=1)
+		self.assertAlmostEqual(98760.0, unit_conversions.density.grams_per_cubic_centimetre.to_kilograms_per_cubic_metre(98.76), places=1)
+		self.assertAlmostEqual(3300.0, unit_conversions.density.grams_per_cubic_centimetre.to_kilograms_per_cubic_metre(3.3), places=1)
 
 	def test_convert_known_grams_per_cubic_centimetre_to_pounds_per_cubic_foot(self):
-		self.assertAlmostEqual(1560.699014404, units.density.grams_per_cubic_centimetre.to_pounds_per_cubic_foot(25.0), places=1)
-		self.assertAlmostEqual(206.0122699013, units.density.grams_per_cubic_centimetre.to_pounds_per_cubic_foot(3.3), places=1)
-		self.assertAlmostEqual(4451.113589079, units.density.grams_per_cubic_centimetre.to_pounds_per_cubic_foot(71.3), places=1)
+		self.assertAlmostEqual(1560.699014404, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_cubic_foot(25.0), places=1)
+		self.assertAlmostEqual(206.0122699013, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_cubic_foot(3.3), places=1)
+		self.assertAlmostEqual(4451.113589079, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_cubic_foot(71.3), places=1)
 
 	def test_convert_known_grams_per_cubic_centimetre_to_pounds_per_cubic_inch(self):
-		self.assertAlmostEqual(4.45810783281, units.density.grams_per_cubic_centimetre.to_pounds_per_cubic_inch(123.4), places=1)
-		self.assertAlmostEqual(1.835266433604, units.density.grams_per_cubic_centimetre.to_pounds_per_cubic_inch(50.8), places=1)
-		self.assertAlmostEqual(1.625728140004, units.density.grams_per_cubic_centimetre.to_pounds_per_cubic_inch(45.0), places=1)
+		self.assertAlmostEqual(4.45810783281, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_cubic_inch(123.4), places=1)
+		self.assertAlmostEqual(1.835266433604, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_cubic_inch(50.8), places=1)
+		self.assertAlmostEqual(1.625728140004, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_cubic_inch(45.0), places=1)
 
 	def test_convert_known_grams_per_cubic_centimetre_to_pounds_per_u_s_gallon(self):
-		self.assertAlmostEqual(55.91420982853, units.density.grams_per_cubic_centimetre.to_pounds_per_u_s_gallon(6.7), places=1)
-		self.assertAlmostEqual(758.5972646886, units.density.grams_per_cubic_centimetre.to_pounds_per_u_s_gallon(90.9), places=1)
-		self.assertAlmostEqual(1029.822909379, units.density.grams_per_cubic_centimetre.to_pounds_per_u_s_gallon(123.4), places=1)
+		self.assertAlmostEqual(55.91420982853, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_u_s_gallon(6.7), places=1)
+		self.assertAlmostEqual(758.5972646886, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_u_s_gallon(90.9), places=1)
+		self.assertAlmostEqual(1029.822909379, unit_conversions.density.grams_per_cubic_centimetre.to_pounds_per_u_s_gallon(123.4), places=1)
 
 if __name__ == '__main__':
     unittest.main()

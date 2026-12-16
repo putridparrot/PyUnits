@@ -5,64 +5,64 @@
 # </auto-generated>
 
 import unittest
-import units.time.minutes
+import unit_conversions.time.minutes
 
 class TestMinutesMethods(unittest.TestCase):
 
 	def test_convert_known_minutes_to_nanoseconds(self):
-		self.assertAlmostEqual(384000.0, units.time.minutes.to_nanoseconds(0.0000064), places=1)
-		self.assertAlmostEqual(150000.0, units.time.minutes.to_nanoseconds(0.0000025), places=1)
-		self.assertAlmostEqual(592560.0, units.time.minutes.to_nanoseconds(0.000009876), places=1)
+		self.assertAlmostEqual(384000.0, unit_conversions.time.minutes.to_nanoseconds(0.0000064), places=1)
+		self.assertAlmostEqual(150000.0, unit_conversions.time.minutes.to_nanoseconds(0.0000025), places=1)
+		self.assertAlmostEqual(592560.0, unit_conversions.time.minutes.to_nanoseconds(0.000009876), places=1)
 
 	def test_convert_known_minutes_to_microseconds(self):
-		self.assertAlmostEqual(199800.0, units.time.minutes.to_microseconds(0.00333), places=1)
-		self.assertAlmostEqual(473400.0, units.time.minutes.to_microseconds(0.00789), places=1)
-		self.assertAlmostEqual(487500.0, units.time.minutes.to_microseconds(0.008125), places=1)
+		self.assertAlmostEqual(199800.0, unit_conversions.time.minutes.to_microseconds(0.00333), places=1)
+		self.assertAlmostEqual(473400.0, unit_conversions.time.minutes.to_microseconds(0.00789), places=1)
+		self.assertAlmostEqual(487500.0, unit_conversions.time.minutes.to_microseconds(0.008125), places=1)
 
 	def test_convert_known_minutes_to_milliseconds(self):
-		self.assertAlmostEqual(420.0, units.time.minutes.to_milliseconds(0.007), places=1)
-		self.assertAlmostEqual(48000.0, units.time.minutes.to_milliseconds(0.8), places=1)
-		self.assertAlmostEqual(540000.0, units.time.minutes.to_milliseconds(9.0), places=1)
+		self.assertAlmostEqual(420.0, unit_conversions.time.minutes.to_milliseconds(0.007), places=1)
+		self.assertAlmostEqual(48000.0, unit_conversions.time.minutes.to_milliseconds(0.8), places=1)
+		self.assertAlmostEqual(540000.0, unit_conversions.time.minutes.to_milliseconds(9.0), places=1)
 
 	def test_convert_known_minutes_to_seconds(self):
-		self.assertAlmostEqual(5400.0, units.time.minutes.to_seconds(90.0), places=1)
-		self.assertAlmostEqual(54.0, units.time.minutes.to_seconds(0.9), places=1)
-		self.assertAlmostEqual(7380.0, units.time.minutes.to_seconds(123.0), places=1)
+		self.assertAlmostEqual(5400.0, unit_conversions.time.minutes.to_seconds(90.0), places=1)
+		self.assertAlmostEqual(54.0, unit_conversions.time.minutes.to_seconds(0.9), places=1)
+		self.assertAlmostEqual(7380.0, unit_conversions.time.minutes.to_seconds(123.0), places=1)
 
 	def test_convert_known_minutes_to_hours(self):
-		self.assertAlmostEqual(2.05, units.time.minutes.to_hours(123.0), places=1)
-		self.assertAlmostEqual(1.28333, units.time.minutes.to_hours(77.0), places=1)
-		self.assertAlmostEqual(0.0133333, units.time.minutes.to_hours(0.8), places=1)
+		self.assertAlmostEqual(2.05, unit_conversions.time.minutes.to_hours(123.0), places=1)
+		self.assertAlmostEqual(1.28333, unit_conversions.time.minutes.to_hours(77.0), places=1)
+		self.assertAlmostEqual(0.0133333, unit_conversions.time.minutes.to_hours(0.8), places=1)
 
 	def test_convert_known_minutes_to_days(self):
-		self.assertAlmostEqual(0.555556, units.time.minutes.to_days(800.0), places=1)
-		self.assertAlmostEqual(0.131944, units.time.minutes.to_days(190.0), places=1)
-		self.assertAlmostEqual(0.0381944, units.time.minutes.to_days(55.0), places=1)
+		self.assertAlmostEqual(0.555556, unit_conversions.time.minutes.to_days(800.0), places=1)
+		self.assertAlmostEqual(0.131944, unit_conversions.time.minutes.to_days(190.0), places=1)
+		self.assertAlmostEqual(0.0381944, unit_conversions.time.minutes.to_days(55.0), places=1)
 
 	def test_convert_known_minutes_to_weeks(self):
-		self.assertAlmostEqual(0.1884921, units.time.minutes.to_weeks(1900.0), places=1)
-		self.assertAlmostEqual(0.0793651, units.time.minutes.to_weeks(800.0), places=1)
-		self.assertAlmostEqual(1.2247024, units.time.minutes.to_weeks(12345.0), places=1)
+		self.assertAlmostEqual(0.1884921, unit_conversions.time.minutes.to_weeks(1900.0), places=1)
+		self.assertAlmostEqual(0.0793651, unit_conversions.time.minutes.to_weeks(800.0), places=1)
+		self.assertAlmostEqual(1.2247024, unit_conversions.time.minutes.to_weeks(12345.0), places=1)
 
 	def test_convert_known_minutes_to_months(self):
-		self.assertAlmostEqual(0.02817349, units.time.minutes.to_months(1234.0), places=1)
-		self.assertAlmostEqual(2.0547923, units.time.minutes.to_months(90000.0), places=1)
-		self.assertAlmostEqual(0.1621003, units.time.minutes.to_months(7100.0), places=1)
+		self.assertAlmostEqual(0.02817349, unit_conversions.time.minutes.to_months(1234.0), places=1)
+		self.assertAlmostEqual(2.0547923, unit_conversions.time.minutes.to_months(90000.0), places=1)
+		self.assertAlmostEqual(0.1621003, unit_conversions.time.minutes.to_months(7100.0), places=1)
 
 	def test_convert_known_minutes_to_years(self):
-		self.assertAlmostEqual(1.71385084, units.time.minutes.to_years(900800.0), places=1)
-		self.assertAlmostEqual(0.023487443, units.time.minutes.to_years(12345.0), places=1)
-		self.assertAlmostEqual(1.16230974, units.time.minutes.to_years(610910.0), places=1)
+		self.assertAlmostEqual(1.71385084, unit_conversions.time.minutes.to_years(900800.0), places=1)
+		self.assertAlmostEqual(0.023487443, unit_conversions.time.minutes.to_years(12345.0), places=1)
+		self.assertAlmostEqual(1.16230974, unit_conversions.time.minutes.to_years(610910.0), places=1)
 
 	def test_convert_known_minutes_to_decades(self):
-		self.assertAlmostEqual(2.347792998478, units.time.minutes.to_decades(1.234e+7), places=1)
-		self.assertAlmostEqual(3.234398782344, units.time.minutes.to_decades(1.7e+7), places=1)
-		self.assertAlmostEqual(9.665144596651, units.time.minutes.to_decades(5.08e+7), places=1)
+		self.assertAlmostEqual(2.347792998478, unit_conversions.time.minutes.to_decades(1.234e+7), places=1)
+		self.assertAlmostEqual(3.234398782344, unit_conversions.time.minutes.to_decades(1.7e+7), places=1)
+		self.assertAlmostEqual(9.665144596651, unit_conversions.time.minutes.to_decades(5.08e+7), places=1)
 
 	def test_convert_known_minutes_to_centuries(self):
-		self.assertAlmostEqual(3.234398782344, units.time.minutes.to_centuries(1.7e+8), places=1)
-		self.assertAlmostEqual(6.963470319635, units.time.minutes.to_centuries(3.66e+8), places=1)
-		self.assertAlmostEqual(1.501141552511, units.time.minutes.to_centuries(7.89e+7), places=1)
+		self.assertAlmostEqual(3.234398782344, unit_conversions.time.minutes.to_centuries(1.7e+8), places=1)
+		self.assertAlmostEqual(6.963470319635, unit_conversions.time.minutes.to_centuries(3.66e+8), places=1)
+		self.assertAlmostEqual(1.501141552511, unit_conversions.time.minutes.to_centuries(7.89e+7), places=1)
 
 if __name__ == '__main__':
     unittest.main()

@@ -5,54 +5,54 @@
 # </auto-generated>
 
 import unittest
-import units.energy.kilocalories
+import unit_conversions.energy.kilocalories
 
 class TestKilocaloriesMethods(unittest.TestCase):
 
 	def test_convert_known_kilocalories_to_kilojoules(self):
-		self.assertAlmostEqual(280.328, units.energy.kilocalories.to_kilojoules(67.0), places=1)
-		self.assertAlmostEqual(18.828, units.energy.kilocalories.to_kilojoules(4.5), places=1)
-		self.assertAlmostEqual(419.6552, units.energy.kilocalories.to_kilojoules(100.3), places=1)
+		self.assertAlmostEqual(280.328, unit_conversions.energy.kilocalories.to_kilojoules(67.0), places=1)
+		self.assertAlmostEqual(18.828, unit_conversions.energy.kilocalories.to_kilojoules(4.5), places=1)
+		self.assertAlmostEqual(419.6552, unit_conversions.energy.kilocalories.to_kilojoules(100.3), places=1)
 
 	def test_convert_known_kilocalories_to_joules(self):
-		self.assertAlmostEqual(419655.2, units.energy.kilocalories.to_joules(100.3), places=1)
-		self.assertAlmostEqual(3765.6, units.energy.kilocalories.to_joules(0.9), places=1)
-		self.assertAlmostEqual(14225.6, units.energy.kilocalories.to_joules(3.4), places=1)
+		self.assertAlmostEqual(419655.2, unit_conversions.energy.kilocalories.to_joules(100.3), places=1)
+		self.assertAlmostEqual(3765.6, unit_conversions.energy.kilocalories.to_joules(0.9), places=1)
+		self.assertAlmostEqual(14225.6, unit_conversions.energy.kilocalories.to_joules(3.4), places=1)
 
 	def test_convert_known_kilocalories_to_btu(self):
-		self.assertAlmostEqual(13.4833, units.energy.kilocalories.to_btu(3.4), places=1)
-		self.assertAlmostEqual(432.2576846216055, units.energy.kilocalories.to_btu(109.0), places=1)
-		self.assertAlmostEqual(90.77411377053717, units.energy.kilocalories.to_btu(22.89), places=1)
+		self.assertAlmostEqual(13.4833, unit_conversions.energy.kilocalories.to_btu(3.4), places=1)
+		self.assertAlmostEqual(432.2576846216055, unit_conversions.energy.kilocalories.to_btu(109.0), places=1)
+		self.assertAlmostEqual(90.77411377053717, unit_conversions.energy.kilocalories.to_btu(22.89), places=1)
 
 	def test_convert_known_kilocalories_to_calories(self):
-		self.assertAlmostEqual(22800.0, units.energy.kilocalories.to_calories(22.8), places=1)
-		self.assertAlmostEqual(76230.0, units.energy.kilocalories.to_calories(76.23), places=1)
-		self.assertAlmostEqual(70.0, units.energy.kilocalories.to_calories(0.07), places=1)
+		self.assertAlmostEqual(22800.0, unit_conversions.energy.kilocalories.to_calories(22.8), places=1)
+		self.assertAlmostEqual(76230.0, unit_conversions.energy.kilocalories.to_calories(76.23), places=1)
+		self.assertAlmostEqual(70.0, unit_conversions.energy.kilocalories.to_calories(0.07), places=1)
 
 	def test_convert_known_kilocalories_to_u_s_therms(self):
-		self.assertAlmostEqual(0.4896388, units.energy.kilocalories.to_u_s_therms(12345.0), places=1)
-		self.assertAlmostEqual(3.5700317, units.energy.kilocalories.to_u_s_therms(90002.0), places=1)
-		self.assertAlmostEqual(7.14704457, units.energy.kilocalories.to_u_s_therms(180180.0), places=1)
+		self.assertAlmostEqual(0.4896388, unit_conversions.energy.kilocalories.to_u_s_therms(12345.0), places=1)
+		self.assertAlmostEqual(3.5700317, unit_conversions.energy.kilocalories.to_u_s_therms(90002.0), places=1)
+		self.assertAlmostEqual(7.14704457, unit_conversions.energy.kilocalories.to_u_s_therms(180180.0), places=1)
 
 	def test_convert_known_kilocalories_to_watt_hours(self):
-		self.assertAlmostEqual(103.438, units.energy.kilocalories.to_watt_hours(89.0), places=1)
-		self.assertAlmostEqual(27.42844, units.energy.kilocalories.to_watt_hours(23.6), places=1)
-		self.assertAlmostEqual(1.046, units.energy.kilocalories.to_watt_hours(0.9), places=1)
+		self.assertAlmostEqual(103.438, unit_conversions.energy.kilocalories.to_watt_hours(89.0), places=1)
+		self.assertAlmostEqual(27.42844, unit_conversions.energy.kilocalories.to_watt_hours(23.6), places=1)
+		self.assertAlmostEqual(1.046, unit_conversions.energy.kilocalories.to_watt_hours(0.9), places=1)
 
 	def test_convert_known_kilocalories_to_kilowatt_hours(self):
-		self.assertAlmostEqual(0.529973, units.energy.kilocalories.to_kilowatt_hours(456.0), places=1)
-		self.assertAlmostEqual(1.267752, units.energy.kilocalories.to_kilowatt_hours(1090.8), places=1)
-		self.assertAlmostEqual(0.65909622, units.energy.kilocalories.to_kilowatt_hours(567.1), places=1)
+		self.assertAlmostEqual(0.529973, unit_conversions.energy.kilocalories.to_kilowatt_hours(456.0), places=1)
+		self.assertAlmostEqual(1.267752, unit_conversions.energy.kilocalories.to_kilowatt_hours(1090.8), places=1)
+		self.assertAlmostEqual(0.65909622, unit_conversions.energy.kilocalories.to_kilowatt_hours(567.1), places=1)
 
 	def test_convert_known_kilocalories_to_foot_pounds(self):
-		self.assertAlmostEqual(336369.64, units.energy.kilocalories.to_foot_pounds(109.0), places=1)
-		self.assertAlmostEqual(1542.98, units.energy.kilocalories.to_foot_pounds(0.5), places=1)
-		self.assertAlmostEqual(7406.3, units.energy.kilocalories.to_foot_pounds(2.4), places=1)
+		self.assertAlmostEqual(336369.64, unit_conversions.energy.kilocalories.to_foot_pounds(109.0), places=1)
+		self.assertAlmostEqual(1542.98, unit_conversions.energy.kilocalories.to_foot_pounds(0.5), places=1)
+		self.assertAlmostEqual(7406.3, unit_conversions.energy.kilocalories.to_foot_pounds(2.4), places=1)
 
 	def test_convert_known_kilocalories_to_electronvolts(self):
-		self.assertAlmostEqual(211527.2391371, units.energy.kilocalories.to_electronvolts(8.1e-18), places=1)
-		self.assertAlmostEqual(869611.9831192, units.energy.kilocalories.to_electronvolts(3.33e-17), places=1)
-		self.assertAlmostEqual(174966.9755825, units.energy.kilocalories.to_electronvolts(6.7e-18), places=1)
+		self.assertAlmostEqual(211527.2391371, unit_conversions.energy.kilocalories.to_electronvolts(8.1e-18), places=1)
+		self.assertAlmostEqual(869611.9831192, unit_conversions.energy.kilocalories.to_electronvolts(3.33e-17), places=1)
+		self.assertAlmostEqual(174966.9755825, unit_conversions.energy.kilocalories.to_electronvolts(6.7e-18), places=1)
 
 if __name__ == '__main__':
     unittest.main()

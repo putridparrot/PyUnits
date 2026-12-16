@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.mass.milligrams
+import unit_conversions.mass.milligrams
 
 class TestMilligramsMethods(unittest.TestCase):
 
 	def test_convert_known_milligrams_to_grams(self):
-		self.assertAlmostEqual(0.19, units.mass.milligrams.to_grams(190.0), places=1)
-		self.assertAlmostEqual(2.3, units.mass.milligrams.to_grams(2300.0), places=1)
-		self.assertAlmostEqual(19.0, units.mass.milligrams.to_grams(19000.0), places=1)
+		self.assertAlmostEqual(0.19, unit_conversions.mass.milligrams.to_grams(190.0), places=1)
+		self.assertAlmostEqual(2.3, unit_conversions.mass.milligrams.to_grams(2300.0), places=1)
+		self.assertAlmostEqual(19.0, unit_conversions.mass.milligrams.to_grams(19000.0), places=1)
 
 	def test_convert_known_milligrams_to_kilograms(self):
-		self.assertAlmostEqual(1.234567, units.mass.milligrams.to_kilograms(1234567.0), places=1)
-		self.assertAlmostEqual(0.9008, units.mass.milligrams.to_kilograms(900800.0), places=1)
-		self.assertAlmostEqual(7.8, units.mass.milligrams.to_kilograms(7800000.0), places=1)
+		self.assertAlmostEqual(1.234567, unit_conversions.mass.milligrams.to_kilograms(1234567.0), places=1)
+		self.assertAlmostEqual(0.9008, unit_conversions.mass.milligrams.to_kilograms(900800.0), places=1)
+		self.assertAlmostEqual(7.8, unit_conversions.mass.milligrams.to_kilograms(7800000.0), places=1)
 
 	def test_convert_known_milligrams_to_tonnes(self):
-		self.assertAlmostEqual(0.9, units.mass.milligrams.to_tonnes(900000000.0), places=1)
-		self.assertAlmostEqual(0.06, units.mass.milligrams.to_tonnes(60000000.0), places=1)
-		self.assertAlmostEqual(0.123456789, units.mass.milligrams.to_tonnes(123456789.0), places=1)
+		self.assertAlmostEqual(0.9, unit_conversions.mass.milligrams.to_tonnes(900000000.0), places=1)
+		self.assertAlmostEqual(0.06, unit_conversions.mass.milligrams.to_tonnes(60000000.0), places=1)
+		self.assertAlmostEqual(0.123456789, unit_conversions.mass.milligrams.to_tonnes(123456789.0), places=1)
 
 	def test_convert_known_milligrams_to_ounces(self):
-		self.assertAlmostEqual(0.2116438, units.mass.milligrams.to_ounces(6000.0), places=1)
-		self.assertAlmostEqual(4.35478225, units.mass.milligrams.to_ounces(123456.0), places=1)
-		self.assertAlmostEqual(0.282227, units.mass.milligrams.to_ounces(8001.0), places=1)
+		self.assertAlmostEqual(0.2116438, unit_conversions.mass.milligrams.to_ounces(6000.0), places=1)
+		self.assertAlmostEqual(4.35478225, unit_conversions.mass.milligrams.to_ounces(123456.0), places=1)
+		self.assertAlmostEqual(0.282227, unit_conversions.mass.milligrams.to_ounces(8001.0), places=1)
 
 	def test_convert_known_milligrams_to_pounds(self):
-		self.assertAlmostEqual(0.27217389, units.mass.milligrams.to_pounds(123456.0), places=1)
-		self.assertAlmostEqual(1.76568226, units.mass.milligrams.to_pounds(800900.0), places=1)
-		self.assertAlmostEqual(1.46974694, units.mass.milligrams.to_pounds(666666.0), places=1)
+		self.assertAlmostEqual(0.27217389, unit_conversions.mass.milligrams.to_pounds(123456.0), places=1)
+		self.assertAlmostEqual(1.76568226, unit_conversions.mass.milligrams.to_pounds(800900.0), places=1)
+		self.assertAlmostEqual(1.46974694, unit_conversions.mass.milligrams.to_pounds(666666.0), places=1)
 
 	def test_convert_known_milligrams_to_stones(self):
-		self.assertAlmostEqual(0.14172574, units.mass.milligrams.to_stones(900000.0), places=1)
-		self.assertAlmostEqual(1.9441115001, units.mass.milligrams.to_stones(12345678.0), places=1)
-		self.assertAlmostEqual(0.125994183, units.mass.milligrams.to_stones(800100.0), places=1)
+		self.assertAlmostEqual(0.14172574, unit_conversions.mass.milligrams.to_stones(900000.0), places=1)
+		self.assertAlmostEqual(1.9441115001, unit_conversions.mass.milligrams.to_stones(12345678.0), places=1)
+		self.assertAlmostEqual(0.125994183, unit_conversions.mass.milligrams.to_stones(800100.0), places=1)
 
 	def test_convert_known_milligrams_to_carats(self):
-		self.assertAlmostEqual(3.0, units.mass.milligrams.to_carats(600.0), places=1)
-		self.assertAlmostEqual(6.17, units.mass.milligrams.to_carats(1234.0), places=1)
-		self.assertAlmostEqual(45.45, units.mass.milligrams.to_carats(9090.0), places=1)
+		self.assertAlmostEqual(3.0, unit_conversions.mass.milligrams.to_carats(600.0), places=1)
+		self.assertAlmostEqual(6.17, unit_conversions.mass.milligrams.to_carats(1234.0), places=1)
+		self.assertAlmostEqual(45.45, unit_conversions.mass.milligrams.to_carats(9090.0), places=1)
 
 	def test_convert_known_milligrams_to_u_s_tons(self):
-		self.assertAlmostEqual(1.322773573109, units.mass.milligrams.to_u_s_tons(1.2e+9), places=1)
-		self.assertAlmostEqual(7.716179176471, units.mass.milligrams.to_u_s_tons(7.0e+9), places=1)
-		self.assertAlmostEqual(6.123339332185, units.mass.milligrams.to_u_s_tons(5.555e+9), places=1)
+		self.assertAlmostEqual(1.322773573109, unit_conversions.mass.milligrams.to_u_s_tons(1.2e+9), places=1)
+		self.assertAlmostEqual(7.716179176471, unit_conversions.mass.milligrams.to_u_s_tons(7.0e+9), places=1)
+		self.assertAlmostEqual(6.123339332185, unit_conversions.mass.milligrams.to_u_s_tons(5.555e+9), places=1)
 
 	def test_convert_known_milligrams_to_imperial_tons(self):
-		self.assertAlmostEqual(6.594183734994, units.mass.milligrams.to_imperial_tons(6.7e+9), places=1)
-		self.assertAlmostEqual(4.999769160264, units.mass.milligrams.to_imperial_tons(5.08e+9), places=1)
-		self.assertAlmostEqual(1.476309791417, units.mass.milligrams.to_imperial_tons(1.5e+9), places=1)
+		self.assertAlmostEqual(6.594183734994, unit_conversions.mass.milligrams.to_imperial_tons(6.7e+9), places=1)
+		self.assertAlmostEqual(4.999769160264, unit_conversions.mass.milligrams.to_imperial_tons(5.08e+9), places=1)
+		self.assertAlmostEqual(1.476309791417, unit_conversions.mass.milligrams.to_imperial_tons(1.5e+9), places=1)
 
 	def test_convert_known_milligrams_to_atomic_mass_units(self):
-		self.assertAlmostEqual(120382.5936658, units.mass.milligrams.to_atomic_mass_units(1.999e-16), places=1)
-		self.assertAlmostEqual(200537.2870971, units.mass.milligrams.to_atomic_mass_units(3.33e-16), places=1)
-		self.assertAlmostEqual(547412.5945084, units.mass.milligrams.to_atomic_mass_units(9.09e-16), places=1)
+		self.assertAlmostEqual(120382.5936658, unit_conversions.mass.milligrams.to_atomic_mass_units(1.999e-16), places=1)
+		self.assertAlmostEqual(200537.2870971, unit_conversions.mass.milligrams.to_atomic_mass_units(3.33e-16), places=1)
+		self.assertAlmostEqual(547412.5945084, unit_conversions.mass.milligrams.to_atomic_mass_units(9.09e-16), places=1)
 
 if __name__ == '__main__':
     unittest.main()

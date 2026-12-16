@@ -5,24 +5,24 @@
 # </auto-generated>
 
 import unittest
-import units.luminous_energy.talbot
+import unit_conversions.luminous_energy.talbot
 
 class TestTalbotMethods(unittest.TestCase):
 
 	def test_convert_known_talbot_to_lumen_second(self):
-		self.assertAlmostEqual(100.0, units.luminous_energy.talbot.to_lumen_second(100.0), places=1)
-		self.assertAlmostEqual(0.9, units.luminous_energy.talbot.to_lumen_second(0.9), places=1)
-		self.assertAlmostEqual(23.1, units.luminous_energy.talbot.to_lumen_second(23.1), places=1)
+		self.assertAlmostEqual(100.0, unit_conversions.luminous_energy.talbot.to_lumen_second(100.0), places=1)
+		self.assertAlmostEqual(0.9, unit_conversions.luminous_energy.talbot.to_lumen_second(0.9), places=1)
+		self.assertAlmostEqual(23.1, unit_conversions.luminous_energy.talbot.to_lumen_second(23.1), places=1)
 
 	def test_convert_known_talbot_to_lumen_hour(self):
-		self.assertAlmostEqual(0.222, units.luminous_energy.talbot.to_lumen_hour(800.0), places=1)
-		self.assertAlmostEqual(1.885833, units.luminous_energy.talbot.to_lumen_hour(6789.0), places=1)
-		self.assertAlmostEqual(3.027778, units.luminous_energy.talbot.to_lumen_hour(10900.0), places=1)
+		self.assertAlmostEqual(0.222, unit_conversions.luminous_energy.talbot.to_lumen_hour(800.0), places=1)
+		self.assertAlmostEqual(1.885833, unit_conversions.luminous_energy.talbot.to_lumen_hour(6789.0), places=1)
+		self.assertAlmostEqual(3.027778, unit_conversions.luminous_energy.talbot.to_lumen_hour(10900.0), places=1)
 
 	def test_convert_known_talbot_to_lumen_minute(self):
-		self.assertAlmostEqual(15.0, units.luminous_energy.talbot.to_lumen_minute(900.0), places=1)
-		self.assertAlmostEqual(1.315, units.luminous_energy.talbot.to_lumen_minute(78.9), places=1)
-		self.assertAlmostEqual(25.0, units.luminous_energy.talbot.to_lumen_minute(1500.0), places=1)
+		self.assertAlmostEqual(15.0, unit_conversions.luminous_energy.talbot.to_lumen_minute(900.0), places=1)
+		self.assertAlmostEqual(1.315, unit_conversions.luminous_energy.talbot.to_lumen_minute(78.9), places=1)
+		self.assertAlmostEqual(25.0, unit_conversions.luminous_energy.talbot.to_lumen_minute(1500.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.mass.ounces
+import unit_conversions.mass.ounces
 
 class TestOuncesMethods(unittest.TestCase):
 
 	def test_convert_known_ounces_to_milligrams(self):
-		self.assertAlmostEqual(5669.9, units.mass.ounces.to_milligrams(0.2), places=1)
-		self.assertAlmostEqual(340194.2772, units.mass.ounces.to_milligrams(12.0), places=1)
-		self.assertAlmostEqual(51029.141579, units.mass.ounces.to_milligrams(1.8), places=1)
+		self.assertAlmostEqual(5669.9, unit_conversions.mass.ounces.to_milligrams(0.2), places=1)
+		self.assertAlmostEqual(340194.2772, unit_conversions.mass.ounces.to_milligrams(12.0), places=1)
+		self.assertAlmostEqual(51029.141579, unit_conversions.mass.ounces.to_milligrams(1.8), places=1)
 
 	def test_convert_known_ounces_to_grams(self):
-		self.assertAlmostEqual(56.699, units.mass.ounces.to_grams(2.0), places=1)
-		self.assertAlmostEqual(8.50486, units.mass.ounces.to_grams(0.3), places=1)
-		self.assertAlmostEqual(198.447, units.mass.ounces.to_grams(7.0), places=1)
+		self.assertAlmostEqual(56.699, unit_conversions.mass.ounces.to_grams(2.0), places=1)
+		self.assertAlmostEqual(8.50486, unit_conversions.mass.ounces.to_grams(0.3), places=1)
+		self.assertAlmostEqual(198.447, unit_conversions.mass.ounces.to_grams(7.0), places=1)
 
 	def test_convert_known_ounces_to_kilograms(self):
-		self.assertAlmostEqual(1.58757, units.mass.ounces.to_kilograms(56.0), places=1)
-		self.assertAlmostEqual(3.48699, units.mass.ounces.to_kilograms(123.0), places=1)
-		self.assertAlmostEqual(2.8604669, units.mass.ounces.to_kilograms(100.9), places=1)
+		self.assertAlmostEqual(1.58757, unit_conversions.mass.ounces.to_kilograms(56.0), places=1)
+		self.assertAlmostEqual(3.48699, unit_conversions.mass.ounces.to_kilograms(123.0), places=1)
+		self.assertAlmostEqual(2.8604669, unit_conversions.mass.ounces.to_kilograms(100.9), places=1)
 
 	def test_convert_known_ounces_to_tonnes(self):
-		self.assertAlmostEqual(0.2267962, units.mass.ounces.to_tonnes(8000.0), places=1)
-		self.assertAlmostEqual(34.99938572, units.mass.ounces.to_tonnes(1234567.0), places=1)
-		self.assertAlmostEqual(25.5372504, units.mass.ounces.to_tonnes(900800.0), places=1)
+		self.assertAlmostEqual(0.2267962, unit_conversions.mass.ounces.to_tonnes(8000.0), places=1)
+		self.assertAlmostEqual(34.99938572, unit_conversions.mass.ounces.to_tonnes(1234567.0), places=1)
+		self.assertAlmostEqual(25.5372504, unit_conversions.mass.ounces.to_tonnes(900800.0), places=1)
 
 	def test_convert_known_ounces_to_pounds(self):
-		self.assertAlmostEqual(5.625, units.mass.ounces.to_pounds(90.0), places=1)
-		self.assertAlmostEqual(0.325, units.mass.ounces.to_pounds(5.2), places=1)
-		self.assertAlmostEqual(0.75, units.mass.ounces.to_pounds(12.0), places=1)
+		self.assertAlmostEqual(5.625, unit_conversions.mass.ounces.to_pounds(90.0), places=1)
+		self.assertAlmostEqual(0.325, unit_conversions.mass.ounces.to_pounds(5.2), places=1)
+		self.assertAlmostEqual(0.75, unit_conversions.mass.ounces.to_pounds(12.0), places=1)
 
 	def test_convert_known_ounces_to_stones(self):
-		self.assertAlmostEqual(0.745536, units.mass.ounces.to_stones(167.0), places=1)
-		self.assertAlmostEqual(3.5745536, units.mass.ounces.to_stones(800.7), places=1)
-		self.assertAlmostEqual(5.51116071, units.mass.ounces.to_stones(1234.5), places=1)
+		self.assertAlmostEqual(0.745536, unit_conversions.mass.ounces.to_stones(167.0), places=1)
+		self.assertAlmostEqual(3.5745536, unit_conversions.mass.ounces.to_stones(800.7), places=1)
+		self.assertAlmostEqual(5.51116071, unit_conversions.mass.ounces.to_stones(1234.5), places=1)
 
 	def test_convert_known_ounces_to_carats(self):
-		self.assertAlmostEqual(0.170097139, units.mass.ounces.to_carats(0.0012), places=1)
-		self.assertAlmostEqual(566.99, units.mass.ounces.to_carats(4.0), places=1)
-		self.assertAlmostEqual(198.447, units.mass.ounces.to_carats(1.4), places=1)
+		self.assertAlmostEqual(0.170097139, unit_conversions.mass.ounces.to_carats(0.0012), places=1)
+		self.assertAlmostEqual(566.99, unit_conversions.mass.ounces.to_carats(4.0), places=1)
+		self.assertAlmostEqual(198.447, unit_conversions.mass.ounces.to_carats(1.4), places=1)
 
 	def test_convert_known_ounces_to_u_s_tons(self):
-		self.assertAlmostEqual(2.09375, units.mass.ounces.to_u_s_tons(67000.0), places=1)
-		self.assertAlmostEqual(2.465625, units.mass.ounces.to_u_s_tons(78900.0), places=1)
-		self.assertAlmostEqual(3.85625, units.mass.ounces.to_u_s_tons(123400.0), places=1)
+		self.assertAlmostEqual(2.09375, unit_conversions.mass.ounces.to_u_s_tons(67000.0), places=1)
+		self.assertAlmostEqual(2.465625, unit_conversions.mass.ounces.to_u_s_tons(78900.0), places=1)
+		self.assertAlmostEqual(3.85625, unit_conversions.mass.ounces.to_u_s_tons(123400.0), places=1)
 
 	def test_convert_known_ounces_to_imperial_tons(self):
-		self.assertAlmostEqual(2.755580357143, units.mass.ounces.to_imperial_tons(98760.0), places=1)
-		self.assertAlmostEqual(1.869419642857, units.mass.ounces.to_imperial_tons(67000.0), places=1)
-		self.assertAlmostEqual(2.267020089286, units.mass.ounces.to_imperial_tons(81250.0), places=1)
+		self.assertAlmostEqual(2.755580357143, unit_conversions.mass.ounces.to_imperial_tons(98760.0), places=1)
+		self.assertAlmostEqual(1.869419642857, unit_conversions.mass.ounces.to_imperial_tons(67000.0), places=1)
+		self.assertAlmostEqual(2.267020089286, unit_conversions.mass.ounces.to_imperial_tons(81250.0), places=1)
 
 	def test_convert_known_ounces_to_atomic_mass_units(self):
-		self.assertAlmostEqual(138713.9150785, units.mass.ounces.to_atomic_mass_units(8.125e-21), places=1)
-		self.assertAlmostEqual(134701.8818423, units.mass.ounces.to_atomic_mass_units(7.89e-21), places=1)
-		self.assertAlmostEqual(768261.6835114, units.mass.ounces.to_atomic_mass_units(4.5e-20), places=1)
+		self.assertAlmostEqual(138713.9150785, unit_conversions.mass.ounces.to_atomic_mass_units(8.125e-21), places=1)
+		self.assertAlmostEqual(134701.8818423, unit_conversions.mass.ounces.to_atomic_mass_units(7.89e-21), places=1)
+		self.assertAlmostEqual(768261.6835114, unit_conversions.mass.ounces.to_atomic_mass_units(4.5e-20), places=1)
 
 if __name__ == '__main__':
     unittest.main()

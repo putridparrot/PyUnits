@@ -5,34 +5,34 @@
 # </auto-generated>
 
 import unittest
-import units.power.megawatts
+import unit_conversions.power.megawatts
 
 class TestMegawattsMethods(unittest.TestCase):
 
 	def test_convert_known_megawatts_to_mechanical_horse_power(self):
-		self.assertAlmostEqual(10580.6642869, units.power.megawatts.to_mechanical_horse_power(7.89), places=1)
-		self.assertAlmostEqual(10862.27892572, units.power.megawatts.to_mechanical_horse_power(8.1), places=1)
-		self.assertAlmostEqual(121898.9079442, units.power.megawatts.to_mechanical_horse_power(90.9), places=1)
+		self.assertAlmostEqual(10580.6642869, unit_conversions.power.megawatts.to_mechanical_horse_power(7.89), places=1)
+		self.assertAlmostEqual(10862.27892572, unit_conversions.power.megawatts.to_mechanical_horse_power(8.1), places=1)
+		self.assertAlmostEqual(121898.9079442, unit_conversions.power.megawatts.to_mechanical_horse_power(90.9), places=1)
 
 	def test_convert_known_megawatts_to_metric_horse_power(self):
-		self.assertAlmostEqual(16315.45940765, units.power.megawatts.to_metric_horse_power(12.0), places=1)
-		self.assertAlmostEqual(452753.9985622, units.power.megawatts.to_metric_horse_power(333.0), places=1)
-		self.assertAlmostEqual(167777.3075753, units.power.megawatts.to_metric_horse_power(123.4), places=1)
+		self.assertAlmostEqual(16315.45940765, unit_conversions.power.megawatts.to_metric_horse_power(12.0), places=1)
+		self.assertAlmostEqual(452753.9985622, unit_conversions.power.megawatts.to_metric_horse_power(333.0), places=1)
+		self.assertAlmostEqual(167777.3075753, unit_conversions.power.megawatts.to_metric_horse_power(123.4), places=1)
 
 	def test_convert_known_megawatts_to_watts(self):
-		self.assertAlmostEqual(450000.0, units.power.megawatts.to_watts(0.45), places=1)
-		self.assertAlmostEqual(170000.0, units.power.megawatts.to_watts(0.17), places=1)
-		self.assertAlmostEqual(812500.0, units.power.megawatts.to_watts(0.8125), places=1)
+		self.assertAlmostEqual(450000.0, unit_conversions.power.megawatts.to_watts(0.45), places=1)
+		self.assertAlmostEqual(170000.0, unit_conversions.power.megawatts.to_watts(0.17), places=1)
+		self.assertAlmostEqual(812500.0, unit_conversions.power.megawatts.to_watts(0.8125), places=1)
 
 	def test_convert_known_megawatts_to_kilowatts(self):
-		self.assertAlmostEqual(71300.0, units.power.megawatts.to_kilowatts(71.3), places=1)
-		self.assertAlmostEqual(90900.0, units.power.megawatts.to_kilowatts(90.9), places=1)
-		self.assertAlmostEqual(7890.0, units.power.megawatts.to_kilowatts(7.89), places=1)
+		self.assertAlmostEqual(71300.0, unit_conversions.power.megawatts.to_kilowatts(71.3), places=1)
+		self.assertAlmostEqual(90900.0, unit_conversions.power.megawatts.to_kilowatts(90.9), places=1)
+		self.assertAlmostEqual(7890.0, unit_conversions.power.megawatts.to_kilowatts(7.89), places=1)
 
 	def test_convert_known_megawatts_to_btu_per_hour(self):
-		self.assertAlmostEqual(189544.4677203, units.power.megawatts.to_btu_per_hour(0.05555), places=1)
-		self.assertAlmostEqual(682087.1124623, units.power.megawatts.to_btu_per_hour(0.1999), places=1)
-		self.assertAlmostEqual(276383.4722834, units.power.megawatts.to_btu_per_hour(0.081), places=1)
+		self.assertAlmostEqual(189544.4677203, unit_conversions.power.megawatts.to_btu_per_hour(0.05555), places=1)
+		self.assertAlmostEqual(682087.1124623, unit_conversions.power.megawatts.to_btu_per_hour(0.1999), places=1)
+		self.assertAlmostEqual(276383.4722834, unit_conversions.power.megawatts.to_btu_per_hour(0.081), places=1)
 
 if __name__ == '__main__':
     unittest.main()

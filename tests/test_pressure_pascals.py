@@ -5,54 +5,54 @@
 # </auto-generated>
 
 import unittest
-import units.pressure.pascals
+import unit_conversions.pressure.pascals
 
 class TestPascalsMethods(unittest.TestCase):
 
 	def test_convert_known_pascals_to_atmospheres(self):
-		self.assertAlmostEqual(0.88823094, units.pressure.pascals.to_atmospheres(90000.0), places=1)
-		self.assertAlmostEqual(12.18422897, units.pressure.pascals.to_atmospheres(1234567.0), places=1)
-		self.assertAlmostEqual(2.01391562, units.pressure.pascals.to_atmospheres(204060.0), places=1)
+		self.assertAlmostEqual(0.88823094, unit_conversions.pressure.pascals.to_atmospheres(90000.0), places=1)
+		self.assertAlmostEqual(12.18422897, unit_conversions.pressure.pascals.to_atmospheres(1234567.0), places=1)
+		self.assertAlmostEqual(2.01391562, unit_conversions.pressure.pascals.to_atmospheres(204060.0), places=1)
 
 	def test_convert_known_pascals_to_bars(self):
-		self.assertAlmostEqual(0.1, units.pressure.pascals.to_bars(10000.0), places=1)
-		self.assertAlmostEqual(0.12345, units.pressure.pascals.to_bars(12345.0), places=1)
-		self.assertAlmostEqual(0.8, units.pressure.pascals.to_bars(80000.0), places=1)
+		self.assertAlmostEqual(0.1, unit_conversions.pressure.pascals.to_bars(10000.0), places=1)
+		self.assertAlmostEqual(0.12345, unit_conversions.pressure.pascals.to_bars(12345.0), places=1)
+		self.assertAlmostEqual(0.8, unit_conversions.pressure.pascals.to_bars(80000.0), places=1)
 
 	def test_convert_known_pascals_to_torrs(self):
-		self.assertAlmostEqual(600.04935, units.pressure.pascals.to_torrs(80000.0), places=1)
-		self.assertAlmostEqual(9.255761, units.pressure.pascals.to_torrs(1234.0), places=1)
-		self.assertAlmostEqual(0.600049, units.pressure.pascals.to_torrs(80.0), places=1)
+		self.assertAlmostEqual(600.04935, unit_conversions.pressure.pascals.to_torrs(80000.0), places=1)
+		self.assertAlmostEqual(9.255761, unit_conversions.pressure.pascals.to_torrs(1234.0), places=1)
+		self.assertAlmostEqual(0.600049, unit_conversions.pressure.pascals.to_torrs(80.0), places=1)
 
 	def test_convert_known_pascals_to_psi(self):
-		self.assertAlmostEqual(0.11603, units.pressure.pascals.to_psi(800.0), places=1)
-		self.assertAlmostEqual(1.257477, units.pressure.pascals.to_psi(8670.0), places=1)
-		self.assertAlmostEqual(0.145038, units.pressure.pascals.to_psi(1000.0), places=1)
+		self.assertAlmostEqual(0.11603, unit_conversions.pressure.pascals.to_psi(800.0), places=1)
+		self.assertAlmostEqual(1.257477, unit_conversions.pressure.pascals.to_psi(8670.0), places=1)
+		self.assertAlmostEqual(0.145038, unit_conversions.pressure.pascals.to_psi(1000.0), places=1)
 
 	def test_convert_known_pascals_to_kilopascals(self):
-		self.assertAlmostEqual(7.13, units.pressure.pascals.to_kilopascals(7130.0), places=1)
-		self.assertAlmostEqual(1.1, units.pressure.pascals.to_kilopascals(1100.0), places=1)
-		self.assertAlmostEqual(1.999, units.pressure.pascals.to_kilopascals(1999.0), places=1)
+		self.assertAlmostEqual(7.13, unit_conversions.pressure.pascals.to_kilopascals(7130.0), places=1)
+		self.assertAlmostEqual(1.1, unit_conversions.pressure.pascals.to_kilopascals(1100.0), places=1)
+		self.assertAlmostEqual(1.999, unit_conversions.pressure.pascals.to_kilopascals(1999.0), places=1)
 
 	def test_convert_known_pascals_to_hectopascals(self):
-		self.assertAlmostEqual(2.5, units.pressure.pascals.to_hectopascals(250.0), places=1)
-		self.assertAlmostEqual(5.08, units.pressure.pascals.to_hectopascals(508.0), places=1)
-		self.assertAlmostEqual(8.125, units.pressure.pascals.to_hectopascals(812.5), places=1)
+		self.assertAlmostEqual(2.5, unit_conversions.pressure.pascals.to_hectopascals(250.0), places=1)
+		self.assertAlmostEqual(5.08, unit_conversions.pressure.pascals.to_hectopascals(508.0), places=1)
+		self.assertAlmostEqual(8.125, unit_conversions.pressure.pascals.to_hectopascals(812.5), places=1)
 
 	def test_convert_known_pascals_to_megapascals(self):
-		self.assertAlmostEqual(2.5, units.pressure.pascals.to_megapascals(2.5e+6), places=1)
-		self.assertAlmostEqual(5.08, units.pressure.pascals.to_megapascals(5.08e+6), places=1)
-		self.assertAlmostEqual(3.66, units.pressure.pascals.to_megapascals(3.66e+6), places=1)
+		self.assertAlmostEqual(2.5, unit_conversions.pressure.pascals.to_megapascals(2.5e+6), places=1)
+		self.assertAlmostEqual(5.08, unit_conversions.pressure.pascals.to_megapascals(5.08e+6), places=1)
+		self.assertAlmostEqual(3.66, unit_conversions.pressure.pascals.to_megapascals(3.66e+6), places=1)
 
 	def test_convert_known_pascals_to_millimetres_of_mercury(self):
-		self.assertAlmostEqual(6.818059724437, units.pressure.pascals.to_millimetres_of_mercury(909.0), places=1)
-		self.assertAlmostEqual(2.745225367595, units.pressure.pascals.to_millimetres_of_mercury(366.0), places=1)
-		self.assertAlmostEqual(2.497705047566, units.pressure.pascals.to_millimetres_of_mercury(333.0), places=1)
+		self.assertAlmostEqual(6.818059724437, unit_conversions.pressure.pascals.to_millimetres_of_mercury(909.0), places=1)
+		self.assertAlmostEqual(2.745225367595, unit_conversions.pressure.pascals.to_millimetres_of_mercury(366.0), places=1)
+		self.assertAlmostEqual(2.497705047566, unit_conversions.pressure.pascals.to_millimetres_of_mercury(333.0), places=1)
 
 	def test_convert_known_pascals_to_inches_of_mercury(self):
-		self.assertAlmostEqual(1.080797388817, units.pressure.pascals.to_inches_of_mercury(3660.0), places=1)
-		self.assertAlmostEqual(1.640390572371, units.pressure.pascals.to_inches_of_mercury(5555.0), places=1)
-		self.assertAlmostEqual(4.429497495152, units.pressure.pascals.to_inches_of_mercury(15000.0), places=1)
+		self.assertAlmostEqual(1.080797388817, unit_conversions.pressure.pascals.to_inches_of_mercury(3660.0), places=1)
+		self.assertAlmostEqual(1.640390572371, unit_conversions.pressure.pascals.to_inches_of_mercury(5555.0), places=1)
+		self.assertAlmostEqual(4.429497495152, unit_conversions.pressure.pascals.to_inches_of_mercury(15000.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()
