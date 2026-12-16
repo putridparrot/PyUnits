@@ -5,34 +5,34 @@
 # </auto-generated>
 
 import unittest
-import units.force.dynes
+import unit_conversions.force.dynes
 
 class TestDynesMethods(unittest.TestCase):
 
 	def test_convert_known_dynes_to_newtons(self):
-		self.assertAlmostEqual(0.009, units.force.dynes.to_newtons(900.0), places=1)
-		self.assertAlmostEqual(0.01234, units.force.dynes.to_newtons(1234.0), places=1)
-		self.assertAlmostEqual(0.00046, units.force.dynes.to_newtons(46.0), places=1)
+		self.assertAlmostEqual(0.009, unit_conversions.force.dynes.to_newtons(900.0), places=1)
+		self.assertAlmostEqual(0.01234, unit_conversions.force.dynes.to_newtons(1234.0), places=1)
+		self.assertAlmostEqual(0.00046, unit_conversions.force.dynes.to_newtons(46.0), places=1)
 
 	def test_convert_known_dynes_to_poundals(self):
-		self.assertAlmostEqual(0.73046207, units.force.dynes.to_poundals(10099.0), places=1)
-		self.assertAlmostEqual(5.7864111, units.force.dynes.to_poundals(80000.0), places=1)
-		self.assertAlmostEqual(0.89291556, units.force.dynes.to_poundals(12345.0), places=1)
+		self.assertAlmostEqual(0.73046207, unit_conversions.force.dynes.to_poundals(10099.0), places=1)
+		self.assertAlmostEqual(5.7864111, unit_conversions.force.dynes.to_poundals(80000.0), places=1)
+		self.assertAlmostEqual(0.89291556, unit_conversions.force.dynes.to_poundals(12345.0), places=1)
 
 	def test_convert_known_dynes_to_kilogramforce(self):
-		self.assertAlmostEqual(0.125890085, units.force.dynes.to_kilogramforce(123456.0), places=1)
-		self.assertAlmostEqual(0.081577297, units.force.dynes.to_kilogramforce(80000.0), places=1)
-		self.assertAlmostEqual(1007.12712394, units.force.dynes.to_kilogramforce(987654321.0), places=1)
+		self.assertAlmostEqual(0.125890085, unit_conversions.force.dynes.to_kilogramforce(123456.0), places=1)
+		self.assertAlmostEqual(0.081577297, unit_conversions.force.dynes.to_kilogramforce(80000.0), places=1)
+		self.assertAlmostEqual(1007.12712394, unit_conversions.force.dynes.to_kilogramforce(987654321.0), places=1)
 
 	def test_convert_known_dynes_to_pounds_force(self):
-		self.assertAlmostEqual(1.826572662685, units.force.dynes.to_pounds_force(812500.0), places=1)
-		self.assertAlmostEqual(9.485813354092, units.force.dynes.to_pounds_force(4219500.0), places=1)
-		self.assertAlmostEqual(2.472898374097, units.force.dynes.to_pounds_force(1.1e+6), places=1)
+		self.assertAlmostEqual(1.826572662685, unit_conversions.force.dynes.to_pounds_force(812500.0), places=1)
+		self.assertAlmostEqual(9.485813354092, unit_conversions.force.dynes.to_pounds_force(4219500.0), places=1)
+		self.assertAlmostEqual(2.472898374097, unit_conversions.force.dynes.to_pounds_force(1.1e+6), places=1)
 
 	def test_convert_known_dynes_to_kilonewtons(self):
-		self.assertAlmostEqual(6.7, units.force.dynes.to_kilonewtons(6.7e+8), places=1)
-		self.assertAlmostEqual(1.234, units.force.dynes.to_kilonewtons(1.234e+8), places=1)
-		self.assertAlmostEqual(3.66, units.force.dynes.to_kilonewtons(3.66e+8), places=1)
+		self.assertAlmostEqual(6.7, unit_conversions.force.dynes.to_kilonewtons(6.7e+8), places=1)
+		self.assertAlmostEqual(1.234, unit_conversions.force.dynes.to_kilonewtons(1.234e+8), places=1)
+		self.assertAlmostEqual(3.66, unit_conversions.force.dynes.to_kilonewtons(3.66e+8), places=1)
 
 if __name__ == '__main__':
     unittest.main()

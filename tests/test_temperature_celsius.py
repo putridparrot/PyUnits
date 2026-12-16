@@ -5,29 +5,29 @@
 # </auto-generated>
 
 import unittest
-import units.temperature.celsius
+import unit_conversions.temperature.celsius
 
 class TestCelsiusMethods(unittest.TestCase):
 
 	def test_convert_known_celsius_to_fahrenheit(self):
-		self.assertAlmostEqual(89.6, units.temperature.celsius.to_fahrenheit(32.0), places=1)
-		self.assertAlmostEqual(33.62, units.temperature.celsius.to_fahrenheit(0.9), places=1)
-		self.assertAlmostEqual(32.0, units.temperature.celsius.to_fahrenheit(0.0), places=1)
+		self.assertAlmostEqual(89.6, unit_conversions.temperature.celsius.to_fahrenheit(32.0), places=1)
+		self.assertAlmostEqual(33.62, unit_conversions.temperature.celsius.to_fahrenheit(0.9), places=1)
+		self.assertAlmostEqual(32.0, unit_conversions.temperature.celsius.to_fahrenheit(0.0), places=1)
 
 	def test_convert_known_celsius_to_kelvin(self):
-		self.assertAlmostEqual(274.15, units.temperature.celsius.to_kelvin(1.0), places=1)
-		self.assertAlmostEqual(283.05, units.temperature.celsius.to_kelvin(9.9), places=1)
-		self.assertAlmostEqual(373.15, units.temperature.celsius.to_kelvin(100.0), places=1)
+		self.assertAlmostEqual(274.15, unit_conversions.temperature.celsius.to_kelvin(1.0), places=1)
+		self.assertAlmostEqual(283.05, unit_conversions.temperature.celsius.to_kelvin(9.9), places=1)
+		self.assertAlmostEqual(373.15, unit_conversions.temperature.celsius.to_kelvin(100.0), places=1)
 
 	def test_convert_known_celsius_to_rankine(self):
-		self.assertAlmostEqual(2111.67, units.temperature.celsius.to_rankine(900.0), places=1)
-		self.assertAlmostEqual(513.27, units.temperature.celsius.to_rankine(12.0), places=1)
-		self.assertAlmostEqual(486.27, units.temperature.celsius.to_rankine(-3.0), places=1)
+		self.assertAlmostEqual(2111.67, unit_conversions.temperature.celsius.to_rankine(900.0), places=1)
+		self.assertAlmostEqual(513.27, unit_conversions.temperature.celsius.to_rankine(12.0), places=1)
+		self.assertAlmostEqual(486.27, unit_conversions.temperature.celsius.to_rankine(-3.0), places=1)
 
 	def test_convert_known_celsius_to_reaumur(self):
-		self.assertAlmostEqual(98.4, units.temperature.celsius.to_reaumur(123.0), places=1)
-		self.assertAlmostEqual(12.536, units.temperature.celsius.to_reaumur(15.67), places=1)
-		self.assertAlmostEqual(69.6, units.temperature.celsius.to_reaumur(87.0), places=1)
+		self.assertAlmostEqual(98.4, unit_conversions.temperature.celsius.to_reaumur(123.0), places=1)
+		self.assertAlmostEqual(12.536, unit_conversions.temperature.celsius.to_reaumur(15.67), places=1)
+		self.assertAlmostEqual(69.6, unit_conversions.temperature.celsius.to_reaumur(87.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

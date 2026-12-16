@@ -5,44 +5,44 @@
 # </auto-generated>
 
 import unittest
-import units.area.square_metres
+import unit_conversions.area.square_metres
 
 class TestSquareMetresMethods(unittest.TestCase):
 
 	def test_convert_known_square_metres_to_square_kilometres(self):
-		self.assertAlmostEqual(0.019, units.area.square_metres.to_square_kilometres(19000.0), places=1)
-		self.assertAlmostEqual(0.123456, units.area.square_metres.to_square_kilometres(123456.0), places=1)
-		self.assertAlmostEqual(0.9001, units.area.square_metres.to_square_kilometres(900100.0), places=1)
+		self.assertAlmostEqual(0.019, unit_conversions.area.square_metres.to_square_kilometres(19000.0), places=1)
+		self.assertAlmostEqual(0.123456, unit_conversions.area.square_metres.to_square_kilometres(123456.0), places=1)
+		self.assertAlmostEqual(0.9001, unit_conversions.area.square_metres.to_square_kilometres(900100.0), places=1)
 
 	def test_convert_known_square_metres_to_square_miles(self):
-		self.assertAlmostEqual(0.073362885, units.area.square_metres.to_square_miles(190009.0), places=1)
-		self.assertAlmostEqual(4.7666929245, units.area.square_metres.to_square_miles(12345678.0), places=1)
-		self.assertAlmostEqual(0.300258521, units.area.square_metres.to_square_miles(777666.0), places=1)
+		self.assertAlmostEqual(0.073362885, unit_conversions.area.square_metres.to_square_miles(190009.0), places=1)
+		self.assertAlmostEqual(4.7666929245, unit_conversions.area.square_metres.to_square_miles(12345678.0), places=1)
+		self.assertAlmostEqual(0.300258521, unit_conversions.area.square_metres.to_square_miles(777666.0), places=1)
 
 	def test_convert_known_square_metres_to_square_yards(self):
-		self.assertAlmostEqual(5.97995, units.area.square_metres.to_square_yards(5.0), places=1)
-		self.assertAlmostEqual(1.471068, units.area.square_metres.to_square_yards(1.23), places=1)
-		self.assertAlmostEqual(837.193, units.area.square_metres.to_square_yards(700.0), places=1)
+		self.assertAlmostEqual(5.97995, unit_conversions.area.square_metres.to_square_yards(5.0), places=1)
+		self.assertAlmostEqual(1.471068, unit_conversions.area.square_metres.to_square_yards(1.23), places=1)
+		self.assertAlmostEqual(837.193, unit_conversions.area.square_metres.to_square_yards(700.0), places=1)
 
 	def test_convert_known_square_metres_to_square_feet(self):
-		self.assertAlmostEqual(968.7519375, units.area.square_metres.to_square_feet(90.0), places=1)
-		self.assertAlmostEqual(1937.503875, units.area.square_metres.to_square_feet(180.0), places=1)
-		self.assertAlmostEqual(1328.2665454, units.area.square_metres.to_square_feet(123.4), places=1)
+		self.assertAlmostEqual(968.7519375, unit_conversions.area.square_metres.to_square_feet(90.0), places=1)
+		self.assertAlmostEqual(1937.503875, unit_conversions.area.square_metres.to_square_feet(180.0), places=1)
+		self.assertAlmostEqual(1328.2665454, unit_conversions.area.square_metres.to_square_feet(123.4), places=1)
 
 	def test_convert_known_square_metres_to_square_inches(self):
-		self.assertAlmostEqual(12400.0, units.area.square_metres.to_square_inches(8.0), places=1)
-		self.assertAlmostEqual(1906.504, units.area.square_metres.to_square_inches(1.23), places=1)
-		self.assertAlmostEqual(1395.0, units.area.square_metres.to_square_inches(0.9), places=1)
+		self.assertAlmostEqual(12400.0, unit_conversions.area.square_metres.to_square_inches(8.0), places=1)
+		self.assertAlmostEqual(1906.504, unit_conversions.area.square_metres.to_square_inches(1.23), places=1)
+		self.assertAlmostEqual(1395.0, unit_conversions.area.square_metres.to_square_inches(0.9), places=1)
 
 	def test_convert_known_square_metres_to_hectares(self):
-		self.assertAlmostEqual(0.1234, units.area.square_metres.to_hectares(1234.0), places=1)
-		self.assertAlmostEqual(0.05609, units.area.square_metres.to_hectares(560.9), places=1)
-		self.assertAlmostEqual(10.09, units.area.square_metres.to_hectares(100900.0), places=1)
+		self.assertAlmostEqual(0.1234, unit_conversions.area.square_metres.to_hectares(1234.0), places=1)
+		self.assertAlmostEqual(0.05609, unit_conversions.area.square_metres.to_hectares(560.9), places=1)
+		self.assertAlmostEqual(10.09, unit_conversions.area.square_metres.to_hectares(100900.0), places=1)
 
 	def test_convert_known_square_metres_to_acres(self):
-		self.assertAlmostEqual(0.243646, units.area.square_metres.to_acres(986.0), places=1)
-		self.assertAlmostEqual(0.2520475, units.area.square_metres.to_acres(1020.0), places=1)
-		self.assertAlmostEqual(164.599613, units.area.square_metres.to_acres(666111.0), places=1)
+		self.assertAlmostEqual(0.243646, unit_conversions.area.square_metres.to_acres(986.0), places=1)
+		self.assertAlmostEqual(0.2520475, unit_conversions.area.square_metres.to_acres(1020.0), places=1)
+		self.assertAlmostEqual(164.599613, unit_conversions.area.square_metres.to_acres(666111.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

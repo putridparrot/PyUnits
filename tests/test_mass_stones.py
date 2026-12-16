@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.mass.stones
+import unit_conversions.mass.stones
 
 class TestStonesMethods(unittest.TestCase):
 
 	def test_convert_known_stones_to_milligrams(self):
-		self.assertAlmostEqual(57152.63861, units.mass.stones.to_milligrams(0.009), places=1)
-		self.assertAlmostEqual(12700.586, units.mass.stones.to_milligrams(0.002), places=1)
-		self.assertAlmostEqual(3810.17591, units.mass.stones.to_milligrams(0.0006), places=1)
+		self.assertAlmostEqual(57152.63861, unit_conversions.mass.stones.to_milligrams(0.009), places=1)
+		self.assertAlmostEqual(12700.586, unit_conversions.mass.stones.to_milligrams(0.002), places=1)
+		self.assertAlmostEqual(3810.17591, unit_conversions.mass.stones.to_milligrams(0.0006), places=1)
 
 	def test_convert_known_stones_to_grams(self):
-		self.assertAlmostEqual(7620.35, units.mass.stones.to_grams(1.2), places=1)
-		self.assertAlmostEqual(50802.34543, units.mass.stones.to_grams(8.0), places=1)
-		self.assertAlmostEqual(571526.38619, units.mass.stones.to_grams(90.0), places=1)
+		self.assertAlmostEqual(7620.35, unit_conversions.mass.stones.to_grams(1.2), places=1)
+		self.assertAlmostEqual(50802.34543, unit_conversions.mass.stones.to_grams(8.0), places=1)
+		self.assertAlmostEqual(571526.38619, unit_conversions.mass.stones.to_grams(90.0), places=1)
 
 	def test_convert_known_stones_to_kilograms(self):
-		self.assertAlmostEqual(571.526, units.mass.stones.to_kilograms(90.0), places=1)
-		self.assertAlmostEqual(21.591, units.mass.stones.to_kilograms(3.4), places=1)
-		self.assertAlmostEqual(419.119, units.mass.stones.to_kilograms(66.0), places=1)
+		self.assertAlmostEqual(571.526, unit_conversions.mass.stones.to_kilograms(90.0), places=1)
+		self.assertAlmostEqual(21.591, unit_conversions.mass.stones.to_kilograms(3.4), places=1)
+		self.assertAlmostEqual(419.119, unit_conversions.mass.stones.to_kilograms(66.0), places=1)
 
 	def test_convert_known_stones_to_tonnes(self):
-		self.assertAlmostEqual(0.635029, units.mass.stones.to_tonnes(100.0), places=1)
-		self.assertAlmostEqual(78.394369, units.mass.stones.to_tonnes(12345.0), places=1)
-		self.assertAlmostEqual(64.131611, units.mass.stones.to_tonnes(10099.0), places=1)
+		self.assertAlmostEqual(0.635029, unit_conversions.mass.stones.to_tonnes(100.0), places=1)
+		self.assertAlmostEqual(78.394369, unit_conversions.mass.stones.to_tonnes(12345.0), places=1)
+		self.assertAlmostEqual(64.131611, unit_conversions.mass.stones.to_tonnes(10099.0), places=1)
 
 	def test_convert_known_stones_to_ounces(self):
-		self.assertAlmostEqual(7616.0, units.mass.stones.to_ounces(34.0), places=1)
-		self.assertAlmostEqual(268.8, units.mass.stones.to_ounces(1.2), places=1)
-		self.assertAlmostEqual(179200.0, units.mass.stones.to_ounces(800.0), places=1)
+		self.assertAlmostEqual(7616.0, unit_conversions.mass.stones.to_ounces(34.0), places=1)
+		self.assertAlmostEqual(268.8, unit_conversions.mass.stones.to_ounces(1.2), places=1)
+		self.assertAlmostEqual(179200.0, unit_conversions.mass.stones.to_ounces(800.0), places=1)
 
 	def test_convert_known_stones_to_pounds(self):
-		self.assertAlmostEqual(11200.0, units.mass.stones.to_pounds(800.0), places=1)
-		self.assertAlmostEqual(7.0, units.mass.stones.to_pounds(0.5), places=1)
-		self.assertAlmostEqual(729.4, units.mass.stones.to_pounds(52.1), places=1)
+		self.assertAlmostEqual(11200.0, unit_conversions.mass.stones.to_pounds(800.0), places=1)
+		self.assertAlmostEqual(7.0, unit_conversions.mass.stones.to_pounds(0.5), places=1)
+		self.assertAlmostEqual(729.4, unit_conversions.mass.stones.to_pounds(52.1), places=1)
 
 	def test_convert_known_stones_to_carats(self):
-		self.assertAlmostEqual(317.5147, units.mass.stones.to_carats(0.01), places=1)
-		self.assertAlmostEqual(190.5088, units.mass.stones.to_carats(0.006), places=1)
-		self.assertAlmostEqual(66677.25, units.mass.stones.to_carats(2.1), places=1)
+		self.assertAlmostEqual(317.5147, unit_conversions.mass.stones.to_carats(0.01), places=1)
+		self.assertAlmostEqual(190.5088, unit_conversions.mass.stones.to_carats(0.006), places=1)
+		self.assertAlmostEqual(66677.25, unit_conversions.mass.stones.to_carats(2.1), places=1)
 
 	def test_convert_known_stones_to_u_s_tons(self):
-		self.assertAlmostEqual(8.4, units.mass.stones.to_u_s_tons(1200.0), places=1)
-		self.assertAlmostEqual(2.31, units.mass.stones.to_u_s_tons(330.0), places=1)
-		self.assertAlmostEqual(1.05, units.mass.stones.to_u_s_tons(150.0), places=1)
+		self.assertAlmostEqual(8.4, unit_conversions.mass.stones.to_u_s_tons(1200.0), places=1)
+		self.assertAlmostEqual(2.31, unit_conversions.mass.stones.to_u_s_tons(330.0), places=1)
+		self.assertAlmostEqual(1.05, unit_conversions.mass.stones.to_u_s_tons(150.0), places=1)
 
 	def test_convert_known_stones_to_imperial_tons(self):
-		self.assertAlmostEqual(9.375, units.mass.stones.to_imperial_tons(1500.0), places=1)
-		self.assertAlmostEqual(1.5625, units.mass.stones.to_imperial_tons(250.0), places=1)
-		self.assertAlmostEqual(4.45625, units.mass.stones.to_imperial_tons(713.0), places=1)
+		self.assertAlmostEqual(9.375, unit_conversions.mass.stones.to_imperial_tons(1500.0), places=1)
+		self.assertAlmostEqual(1.5625, unit_conversions.mass.stones.to_imperial_tons(250.0), places=1)
+		self.assertAlmostEqual(4.45625, unit_conversions.mass.stones.to_imperial_tons(713.0), places=1)
 
 	def test_convert_known_stones_to_atomic_mass_units(self):
-		self.assertAlmostEqual(650120.1090692, units.mass.stones.to_atomic_mass_units(1.7e-22), places=1)
-		self.assertAlmostEqual(256223.807692, units.mass.stones.to_atomic_mass_units(6.7e-23), places=1)
-		self.assertAlmostEqual(212436.3062282, units.mass.stones.to_atomic_mass_units(5.555e-23), places=1)
+		self.assertAlmostEqual(650120.1090692, unit_conversions.mass.stones.to_atomic_mass_units(1.7e-22), places=1)
+		self.assertAlmostEqual(256223.807692, unit_conversions.mass.stones.to_atomic_mass_units(6.7e-23), places=1)
+		self.assertAlmostEqual(212436.3062282, unit_conversions.mass.stones.to_atomic_mass_units(5.555e-23), places=1)
 
 if __name__ == '__main__':
     unittest.main()

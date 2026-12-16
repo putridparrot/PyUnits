@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.mass.imperial_tons
+import unit_conversions.mass.imperial_tons
 
 class TestImperialTonsMethods(unittest.TestCase):
 
 	def test_convert_known_imperial_tons_to_milligrams(self):
-		self.assertAlmostEqual(172727.974496, units.mass.imperial_tons.to_milligrams(0.00017), places=1)
-		self.assertAlmostEqual(254011.7272, units.mass.imperial_tons.to_milligrams(0.00025), places=1)
-		self.assertAlmostEqual(338343.6206304, units.mass.imperial_tons.to_milligrams(0.000333), places=1)
+		self.assertAlmostEqual(172727.974496, unit_conversions.mass.imperial_tons.to_milligrams(0.00017), places=1)
+		self.assertAlmostEqual(254011.7272, unit_conversions.mass.imperial_tons.to_milligrams(0.00025), places=1)
+		self.assertAlmostEqual(338343.6206304, unit_conversions.mass.imperial_tons.to_milligrams(0.000333), places=1)
 
 	def test_convert_known_imperial_tons_to_grams(self):
-		self.assertAlmostEqual(650270.021632, units.mass.imperial_tons.to_grams(0.64), places=1)
-		self.assertAlmostEqual(724441.4459744, units.mass.imperial_tons.to_grams(0.713), places=1)
-		self.assertAlmostEqual(338343.6206304, units.mass.imperial_tons.to_grams(0.333), places=1)
+		self.assertAlmostEqual(650270.021632, unit_conversions.mass.imperial_tons.to_grams(0.64), places=1)
+		self.assertAlmostEqual(724441.4459744, unit_conversions.mass.imperial_tons.to_grams(0.713), places=1)
+		self.assertAlmostEqual(338343.6206304, unit_conversions.mass.imperial_tons.to_grams(0.333), places=1)
 
 	def test_convert_known_imperial_tons_to_kilograms(self):
-		self.assertAlmostEqual(42872.09931682, units.mass.imperial_tons.to_kilograms(42.195), places=1)
-		self.assertAlmostEqual(12192.5629056, units.mass.imperial_tons.to_kilograms(12.0), places=1)
-		self.assertAlmostEqual(25401.17272, units.mass.imperial_tons.to_kilograms(25.0), places=1)
+		self.assertAlmostEqual(42872.09931682, unit_conversions.mass.imperial_tons.to_kilograms(42.195), places=1)
+		self.assertAlmostEqual(12192.5629056, unit_conversions.mass.imperial_tons.to_kilograms(12.0), places=1)
+		self.assertAlmostEqual(25401.17272, unit_conversions.mass.imperial_tons.to_kilograms(25.0), places=1)
 
 	def test_convert_known_imperial_tons_to_tonnes(self):
-		self.assertAlmostEqual(92.35866400992, units.mass.imperial_tons.to_tonnes(90.9), places=1)
-		self.assertAlmostEqual(37.18731686208, units.mass.imperial_tons.to_tonnes(36.6), places=1)
-		self.assertAlmostEqual(2.540117272, units.mass.imperial_tons.to_tonnes(2.5), places=1)
+		self.assertAlmostEqual(92.35866400992, unit_conversions.mass.imperial_tons.to_tonnes(90.9), places=1)
+		self.assertAlmostEqual(37.18731686208, unit_conversions.mass.imperial_tons.to_tonnes(36.6), places=1)
+		self.assertAlmostEqual(2.540117272, unit_conversions.mass.imperial_tons.to_tonnes(2.5), places=1)
 
 	def test_convert_known_imperial_tons_to_ounces(self):
-		self.assertAlmostEqual(199091.2, units.mass.imperial_tons.to_ounces(5.555), places=1)
-		self.assertAlmostEqual(325785.6, units.mass.imperial_tons.to_ounces(9.09), places=1)
-		self.assertAlmostEqual(89600.0, units.mass.imperial_tons.to_ounces(2.5), places=1)
+		self.assertAlmostEqual(199091.2, unit_conversions.mass.imperial_tons.to_ounces(5.555), places=1)
+		self.assertAlmostEqual(325785.6, unit_conversions.mass.imperial_tons.to_ounces(9.09), places=1)
+		self.assertAlmostEqual(89600.0, unit_conversions.mass.imperial_tons.to_ounces(2.5), places=1)
 
 	def test_convert_known_imperial_tons_to_pounds(self):
-		self.assertAlmostEqual(15008.0, units.mass.imperial_tons.to_pounds(6.7), places=1)
-		self.assertAlmostEqual(81984.0, units.mass.imperial_tons.to_pounds(36.6), places=1)
-		self.assertAlmostEqual(276416.0, units.mass.imperial_tons.to_pounds(123.4), places=1)
+		self.assertAlmostEqual(15008.0, unit_conversions.mass.imperial_tons.to_pounds(6.7), places=1)
+		self.assertAlmostEqual(81984.0, unit_conversions.mass.imperial_tons.to_pounds(36.6), places=1)
+		self.assertAlmostEqual(276416.0, unit_conversions.mass.imperial_tons.to_pounds(123.4), places=1)
 
 	def test_convert_known_imperial_tons_to_stones(self):
-		self.assertAlmostEqual(53280.0, units.mass.imperial_tons.to_stones(333.0), places=1)
-		self.assertAlmostEqual(15801.6, units.mass.imperial_tons.to_stones(98.76), places=1)
-		self.assertAlmostEqual(400.0, units.mass.imperial_tons.to_stones(2.5), places=1)
+		self.assertAlmostEqual(53280.0, unit_conversions.mass.imperial_tons.to_stones(333.0), places=1)
+		self.assertAlmostEqual(15801.6, unit_conversions.mass.imperial_tons.to_stones(98.76), places=1)
+		self.assertAlmostEqual(400.0, unit_conversions.mass.imperial_tons.to_stones(2.5), places=1)
 
 	def test_convert_known_imperial_tons_to_carats(self):
-		self.assertAlmostEqual(228610.55448, units.mass.imperial_tons.to_carats(0.045), places=1)
-		self.assertAlmostEqual(167647.739952, units.mass.imperial_tons.to_carats(0.033), places=1)
-		self.assertAlmostEqual(362220.7229872, units.mass.imperial_tons.to_carats(0.0713), places=1)
+		self.assertAlmostEqual(228610.55448, unit_conversions.mass.imperial_tons.to_carats(0.045), places=1)
+		self.assertAlmostEqual(167647.739952, unit_conversions.mass.imperial_tons.to_carats(0.033), places=1)
+		self.assertAlmostEqual(362220.7229872, unit_conversions.mass.imperial_tons.to_carats(0.0713), places=1)
 
 	def test_convert_known_imperial_tons_to_u_s_tons(self):
-		self.assertAlmostEqual(138.208, units.mass.imperial_tons.to_u_s_tons(123.4), places=1)
-		self.assertAlmostEqual(2.8, units.mass.imperial_tons.to_u_s_tons(2.5), places=1)
-		self.assertAlmostEqual(1.232, units.mass.imperial_tons.to_u_s_tons(1.1), places=1)
+		self.assertAlmostEqual(138.208, unit_conversions.mass.imperial_tons.to_u_s_tons(123.4), places=1)
+		self.assertAlmostEqual(2.8, unit_conversions.mass.imperial_tons.to_u_s_tons(2.5), places=1)
+		self.assertAlmostEqual(1.232, unit_conversions.mass.imperial_tons.to_u_s_tons(1.1), places=1)
 
 	def test_convert_known_imperial_tons_to_atomic_mass_units(self):
-		self.assertAlmostEqual(495620.9772669, units.mass.imperial_tons.to_atomic_mass_units(8.1e-25), places=1)
-		self.assertAlmostEqual(409958.0923072, units.mass.imperial_tons.to_atomic_mass_units(6.7e-25), places=1)
-		self.assertAlmostEqual(203755.2906542, units.mass.imperial_tons.to_atomic_mass_units(3.33e-25), places=1)
+		self.assertAlmostEqual(495620.9772669, unit_conversions.mass.imperial_tons.to_atomic_mass_units(8.1e-25), places=1)
+		self.assertAlmostEqual(409958.0923072, unit_conversions.mass.imperial_tons.to_atomic_mass_units(6.7e-25), places=1)
+		self.assertAlmostEqual(203755.2906542, unit_conversions.mass.imperial_tons.to_atomic_mass_units(3.33e-25), places=1)
 
 if __name__ == '__main__':
     unittest.main()

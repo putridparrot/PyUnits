@@ -5,34 +5,34 @@
 # </auto-generated>
 
 import unittest
-import units.flow_rate.litres_per_second
+import unit_conversions.flow_rate.litres_per_second
 
 class TestLitresPerSecondMethods(unittest.TestCase):
 
 	def test_convert_known_litres_per_second_to_litres_per_minute(self):
-		self.assertAlmostEqual(2196.0, units.flow_rate.litres_per_second.to_litres_per_minute(36.6), places=1)
-		self.assertAlmostEqual(270.0, units.flow_rate.litres_per_second.to_litres_per_minute(4.5), places=1)
-		self.assertAlmostEqual(7404.0, units.flow_rate.litres_per_second.to_litres_per_minute(123.4), places=1)
+		self.assertAlmostEqual(2196.0, unit_conversions.flow_rate.litres_per_second.to_litres_per_minute(36.6), places=1)
+		self.assertAlmostEqual(270.0, unit_conversions.flow_rate.litres_per_second.to_litres_per_minute(4.5), places=1)
+		self.assertAlmostEqual(7404.0, unit_conversions.flow_rate.litres_per_second.to_litres_per_minute(123.4), places=1)
 
 	def test_convert_known_litres_per_second_to_cubic_metres_per_hour(self):
-		self.assertAlmostEqual(355.536, units.flow_rate.litres_per_second.to_cubic_metres_per_hour(98.76), places=1)
-		self.assertAlmostEqual(256.68, units.flow_rate.litres_per_second.to_cubic_metres_per_hour(71.3), places=1)
-		self.assertAlmostEqual(61.2, units.flow_rate.litres_per_second.to_cubic_metres_per_hour(17.0), places=1)
+		self.assertAlmostEqual(355.536, unit_conversions.flow_rate.litres_per_second.to_cubic_metres_per_hour(98.76), places=1)
+		self.assertAlmostEqual(256.68, unit_conversions.flow_rate.litres_per_second.to_cubic_metres_per_hour(71.3), places=1)
+		self.assertAlmostEqual(61.2, unit_conversions.flow_rate.litres_per_second.to_cubic_metres_per_hour(17.0), places=1)
 
 	def test_convert_known_litres_per_second_to_u_s_gallons_per_minute(self):
-		self.assertAlmostEqual(1955.92987566, units.flow_rate.litres_per_second.to_u_s_gallons_per_minute(123.4), places=1)
-		self.assertAlmostEqual(269.4554934053, units.flow_rate.litres_per_second.to_u_s_gallons_per_minute(17.0), places=1)
-		self.assertAlmostEqual(17.43535545564, units.flow_rate.litres_per_second.to_u_s_gallons_per_minute(1.1), places=1)
+		self.assertAlmostEqual(1955.92987566, unit_conversions.flow_rate.litres_per_second.to_u_s_gallons_per_minute(123.4), places=1)
+		self.assertAlmostEqual(269.4554934053, unit_conversions.flow_rate.litres_per_second.to_u_s_gallons_per_minute(17.0), places=1)
+		self.assertAlmostEqual(17.43535545564, unit_conversions.flow_rate.litres_per_second.to_u_s_gallons_per_minute(1.1), places=1)
 
 	def test_convert_known_litres_per_second_to_gallons_per_minute(self):
-		self.assertAlmostEqual(88.42763781623, units.flow_rate.litres_per_second.to_gallons_per_minute(6.7), places=1)
-		self.assertAlmostEqual(263.8311164099, units.flow_rate.litres_per_second.to_gallons_per_minute(19.99), places=1)
-		self.assertAlmostEqual(733.1575045809, units.flow_rate.litres_per_second.to_gallons_per_minute(55.55), places=1)
+		self.assertAlmostEqual(88.42763781623, unit_conversions.flow_rate.litres_per_second.to_gallons_per_minute(6.7), places=1)
+		self.assertAlmostEqual(263.8311164099, unit_conversions.flow_rate.litres_per_second.to_gallons_per_minute(19.99), places=1)
+		self.assertAlmostEqual(733.1575045809, unit_conversions.flow_rate.litres_per_second.to_gallons_per_minute(55.55), places=1)
 
 	def test_convert_known_litres_per_second_to_cubic_feet_per_minute(self):
-		self.assertAlmostEqual(52.97200008223, units.flow_rate.litres_per_second.to_cubic_feet_per_minute(25.0), places=1)
-		self.assertAlmostEqual(117.7037841827, units.flow_rate.litres_per_second.to_cubic_feet_per_minute(55.55), places=1)
-		self.assertAlmostEqual(317.8320004934, units.flow_rate.litres_per_second.to_cubic_feet_per_minute(150.0), places=1)
+		self.assertAlmostEqual(52.97200008223, unit_conversions.flow_rate.litres_per_second.to_cubic_feet_per_minute(25.0), places=1)
+		self.assertAlmostEqual(117.7037841827, unit_conversions.flow_rate.litres_per_second.to_cubic_feet_per_minute(55.55), places=1)
+		self.assertAlmostEqual(317.8320004934, unit_conversions.flow_rate.litres_per_second.to_cubic_feet_per_minute(150.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

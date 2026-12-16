@@ -5,54 +5,54 @@
 # </auto-generated>
 
 import unittest
-import units.pressure.millimetres_of_mercury
+import unit_conversions.pressure.millimetres_of_mercury
 
 class TestMillimetresOfMercuryMethods(unittest.TestCase):
 
 	def test_convert_known_millimetres_of_mercury_to_pascals(self):
-		self.assertAlmostEqual(5625.538136976, units.pressure.millimetres_of_mercury.to_pascals(42.195), places=1)
-		self.assertAlmostEqual(16451.98260701, units.pressure.millimetres_of_mercury.to_pascals(123.4), places=1)
-		self.assertAlmostEqual(2665.114524426, units.pressure.millimetres_of_mercury.to_pascals(19.99), places=1)
+		self.assertAlmostEqual(5625.538136976, unit_conversions.pressure.millimetres_of_mercury.to_pascals(42.195), places=1)
+		self.assertAlmostEqual(16451.98260701, unit_conversions.pressure.millimetres_of_mercury.to_pascals(123.4), places=1)
+		self.assertAlmostEqual(2665.114524426, unit_conversions.pressure.millimetres_of_mercury.to_pascals(19.99), places=1)
 
 	def test_convert_known_millimetres_of_mercury_to_bars(self):
-		self.assertAlmostEqual(7.406058620903, units.pressure.millimetres_of_mercury.to_bars(5555.0), places=1)
-		self.assertAlmostEqual(2.665114524426, units.pressure.millimetres_of_mercury.to_bars(1999.0), places=1)
-		self.assertAlmostEqual(4.43963550092, units.pressure.millimetres_of_mercury.to_bars(3330.0), places=1)
+		self.assertAlmostEqual(7.406058620903, unit_conversions.pressure.millimetres_of_mercury.to_bars(5555.0), places=1)
+		self.assertAlmostEqual(2.665114524426, unit_conversions.pressure.millimetres_of_mercury.to_bars(1999.0), places=1)
+		self.assertAlmostEqual(4.43963550092, unit_conversions.pressure.millimetres_of_mercury.to_bars(3330.0), places=1)
 
 	def test_convert_known_millimetres_of_mercury_to_atmospheres(self):
-		self.assertAlmostEqual(7.309211567632, units.pressure.millimetres_of_mercury.to_atmospheres(5555.0), places=1)
-		self.assertAlmostEqual(3.28947415285, units.pressure.millimetres_of_mercury.to_atmospheres(2500.0), places=1)
-		self.assertAlmostEqual(8.815790729637, units.pressure.millimetres_of_mercury.to_atmospheres(6700.0), places=1)
+		self.assertAlmostEqual(7.309211567632, unit_conversions.pressure.millimetres_of_mercury.to_atmospheres(5555.0), places=1)
+		self.assertAlmostEqual(3.28947415285, unit_conversions.pressure.millimetres_of_mercury.to_atmospheres(2500.0), places=1)
+		self.assertAlmostEqual(8.815790729637, unit_conversions.pressure.millimetres_of_mercury.to_atmospheres(6700.0), places=1)
 
 	def test_convert_known_millimetres_of_mercury_to_torrs(self):
-		self.assertAlmostEqual(90.90001295019, units.pressure.millimetres_of_mercury.to_torrs(90.9), places=1)
-		self.assertAlmostEqual(333.0000474413, units.pressure.millimetres_of_mercury.to_torrs(333.0), places=1)
-		self.assertAlmostEqual(25.00000356166, units.pressure.millimetres_of_mercury.to_torrs(25.0), places=1)
+		self.assertAlmostEqual(90.90001295019, unit_conversions.pressure.millimetres_of_mercury.to_torrs(90.9), places=1)
+		self.assertAlmostEqual(333.0000474413, unit_conversions.pressure.millimetres_of_mercury.to_torrs(333.0), places=1)
+		self.assertAlmostEqual(25.00000356166, unit_conversions.pressure.millimetres_of_mercury.to_torrs(25.0), places=1)
 
 	def test_convert_known_millimetres_of_mercury_to_psi(self):
-		self.assertAlmostEqual(2.386158338498, units.pressure.millimetres_of_mercury.to_psi(123.4), places=1)
-		self.assertAlmostEqual(4.834194364866, units.pressure.millimetres_of_mercury.to_psi(250.0), places=1)
-		self.assertAlmostEqual(1.353574422162, units.pressure.millimetres_of_mercury.to_psi(70.0), places=1)
+		self.assertAlmostEqual(2.386158338498, unit_conversions.pressure.millimetres_of_mercury.to_psi(123.4), places=1)
+		self.assertAlmostEqual(4.834194364866, unit_conversions.pressure.millimetres_of_mercury.to_psi(250.0), places=1)
+		self.assertAlmostEqual(1.353574422162, unit_conversions.pressure.millimetres_of_mercury.to_psi(70.0), places=1)
 
 	def test_convert_known_millimetres_of_mercury_to_kilopascals(self):
-		self.assertAlmostEqual(19.99835811225, units.pressure.millimetres_of_mercury.to_kilopascals(150.0), places=1)
-		self.assertAlmostEqual(1.079911338062, units.pressure.millimetres_of_mercury.to_kilopascals(8.1), places=1)
-		self.assertAlmostEqual(108.3244397747, units.pressure.millimetres_of_mercury.to_kilopascals(812.5), places=1)
+		self.assertAlmostEqual(19.99835811225, unit_conversions.pressure.millimetres_of_mercury.to_kilopascals(150.0), places=1)
+		self.assertAlmostEqual(1.079911338062, unit_conversions.pressure.millimetres_of_mercury.to_kilopascals(8.1), places=1)
+		self.assertAlmostEqual(108.3244397747, unit_conversions.pressure.millimetres_of_mercury.to_kilopascals(812.5), places=1)
 
 	def test_convert_known_millimetres_of_mercury_to_hectopascals(self):
-		self.assertAlmostEqual(26.65114524426, units.pressure.millimetres_of_mercury.to_hectopascals(19.99), places=1)
-		self.assertAlmostEqual(74.06058620903, units.pressure.millimetres_of_mercury.to_hectopascals(55.55), places=1)
-		self.assertAlmostEqual(4.399638784695, units.pressure.millimetres_of_mercury.to_hectopascals(3.3), places=1)
+		self.assertAlmostEqual(26.65114524426, unit_conversions.pressure.millimetres_of_mercury.to_hectopascals(19.99), places=1)
+		self.assertAlmostEqual(74.06058620903, unit_conversions.pressure.millimetres_of_mercury.to_hectopascals(55.55), places=1)
+		self.assertAlmostEqual(4.399638784695, unit_conversions.pressure.millimetres_of_mercury.to_hectopascals(3.3), places=1)
 
 	def test_convert_known_millimetres_of_mercury_to_megapascals(self):
-		self.assertAlmostEqual(4.399638784695, units.pressure.millimetres_of_mercury.to_megapascals(33000.0), places=1)
-		self.assertAlmostEqual(3.333059685375, units.pressure.millimetres_of_mercury.to_megapascals(25000.0), places=1)
-		self.assertAlmostEqual(2.665114524426, units.pressure.millimetres_of_mercury.to_megapascals(19990.0), places=1)
+		self.assertAlmostEqual(4.399638784695, unit_conversions.pressure.millimetres_of_mercury.to_megapascals(33000.0), places=1)
+		self.assertAlmostEqual(3.333059685375, unit_conversions.pressure.millimetres_of_mercury.to_megapascals(25000.0), places=1)
+		self.assertAlmostEqual(2.665114524426, unit_conversions.pressure.millimetres_of_mercury.to_megapascals(19990.0), places=1)
 
 	def test_convert_known_millimetres_of_mercury_to_inches_of_mercury(self):
-		self.assertAlmostEqual(9.842519685039, units.pressure.millimetres_of_mercury.to_inches_of_mercury(250.0), places=1)
-		self.assertAlmostEqual(3.188976377953, units.pressure.millimetres_of_mercury.to_inches_of_mercury(81.0), places=1)
-		self.assertAlmostEqual(3.106299212598, units.pressure.millimetres_of_mercury.to_inches_of_mercury(78.9), places=1)
+		self.assertAlmostEqual(9.842519685039, unit_conversions.pressure.millimetres_of_mercury.to_inches_of_mercury(250.0), places=1)
+		self.assertAlmostEqual(3.188976377953, unit_conversions.pressure.millimetres_of_mercury.to_inches_of_mercury(81.0), places=1)
+		self.assertAlmostEqual(3.106299212598, unit_conversions.pressure.millimetres_of_mercury.to_inches_of_mercury(78.9), places=1)
 
 if __name__ == '__main__':
     unittest.main()

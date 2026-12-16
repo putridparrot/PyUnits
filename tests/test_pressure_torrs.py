@@ -5,54 +5,54 @@
 # </auto-generated>
 
 import unittest
-import units.pressure.torrs
+import unit_conversions.pressure.torrs
 
 class TestTorrsMethods(unittest.TestCase):
 
 	def test_convert_known_torrs_to_bars(self):
-		self.assertAlmostEqual(0.133322, units.pressure.torrs.to_bars(100.0), places=1)
-		self.assertAlmostEqual(11.9991465, units.pressure.torrs.to_bars(9000.1), places=1)
-		self.assertAlmostEqual(1.645198, units.pressure.torrs.to_bars(1234.0), places=1)
+		self.assertAlmostEqual(0.133322, unit_conversions.pressure.torrs.to_bars(100.0), places=1)
+		self.assertAlmostEqual(11.9991465, unit_conversions.pressure.torrs.to_bars(9000.1), places=1)
+		self.assertAlmostEqual(1.645198, unit_conversions.pressure.torrs.to_bars(1234.0), places=1)
 
 	def test_convert_known_torrs_to_pascals(self):
-		self.assertAlmostEqual(25331.2499, units.pressure.torrs.to_pascals(190.0), places=1)
-		self.assertAlmostEqual(866.595, units.pressure.torrs.to_pascals(6.5), places=1)
-		self.assertAlmostEqual(453.296, units.pressure.torrs.to_pascals(3.4), places=1)
+		self.assertAlmostEqual(25331.2499, unit_conversions.pressure.torrs.to_pascals(190.0), places=1)
+		self.assertAlmostEqual(866.595, unit_conversions.pressure.torrs.to_pascals(6.5), places=1)
+		self.assertAlmostEqual(453.296, unit_conversions.pressure.torrs.to_pascals(3.4), places=1)
 
 	def test_convert_known_torrs_to_atmospheres(self):
-		self.assertAlmostEqual(7.471053, units.pressure.torrs.to_atmospheres(5678.0), places=1)
-		self.assertAlmostEqual(0.131579, units.pressure.torrs.to_atmospheres(100.0), places=1)
-		self.assertAlmostEqual(5.932895, units.pressure.torrs.to_atmospheres(4509.0), places=1)
+		self.assertAlmostEqual(7.471053, unit_conversions.pressure.torrs.to_atmospheres(5678.0), places=1)
+		self.assertAlmostEqual(0.131579, unit_conversions.pressure.torrs.to_atmospheres(100.0), places=1)
+		self.assertAlmostEqual(5.932895, unit_conversions.pressure.torrs.to_atmospheres(4509.0), places=1)
 
 	def test_convert_known_torrs_to_psi(self):
-		self.assertAlmostEqual(87.01549, units.pressure.torrs.to_psi(4500.0), places=1)
-		self.assertAlmostEqual(23.86158, units.pressure.torrs.to_psi(1234.0), places=1)
-		self.assertAlmostEqual(17.4031, units.pressure.torrs.to_psi(900.0), places=1)
+		self.assertAlmostEqual(87.01549, unit_conversions.pressure.torrs.to_psi(4500.0), places=1)
+		self.assertAlmostEqual(23.86158, unit_conversions.pressure.torrs.to_psi(1234.0), places=1)
+		self.assertAlmostEqual(17.4031, unit_conversions.pressure.torrs.to_psi(900.0), places=1)
 
 	def test_convert_known_torrs_to_kilopascals(self):
-		self.assertAlmostEqual(9.505884868421, units.pressure.torrs.to_kilopascals(71.3), places=1)
-		self.assertAlmostEqual(13.16691710526, units.pressure.torrs.to_kilopascals(98.76), places=1)
-		self.assertAlmostEqual(6.772776315789, units.pressure.torrs.to_kilopascals(50.8), places=1)
+		self.assertAlmostEqual(9.505884868421, unit_conversions.pressure.torrs.to_kilopascals(71.3), places=1)
+		self.assertAlmostEqual(13.16691710526, unit_conversions.pressure.torrs.to_kilopascals(98.76), places=1)
+		self.assertAlmostEqual(6.772776315789, unit_conversions.pressure.torrs.to_kilopascals(50.8), places=1)
 
 	def test_convert_known_torrs_to_hectopascals(self):
-		self.assertAlmostEqual(131.6691710526, units.pressure.torrs.to_hectopascals(98.76), places=1)
-		self.assertAlmostEqual(4.399638157895, units.pressure.torrs.to_hectopascals(3.3), places=1)
-		self.assertAlmostEqual(10.51913486842, units.pressure.torrs.to_hectopascals(7.89), places=1)
+		self.assertAlmostEqual(131.6691710526, unit_conversions.pressure.torrs.to_hectopascals(98.76), places=1)
+		self.assertAlmostEqual(4.399638157895, unit_conversions.pressure.torrs.to_hectopascals(3.3), places=1)
+		self.assertAlmostEqual(10.51913486842, unit_conversions.pressure.torrs.to_hectopascals(7.89), places=1)
 
 	def test_convert_known_torrs_to_megapascals(self):
-		self.assertAlmostEqual(9.332565789474, units.pressure.torrs.to_megapascals(70000.0), places=1)
-		self.assertAlmostEqual(1.645198026316, units.pressure.torrs.to_megapascals(12340.0), places=1)
-		self.assertAlmostEqual(1.466546052632, units.pressure.torrs.to_megapascals(11000.0), places=1)
+		self.assertAlmostEqual(9.332565789474, unit_conversions.pressure.torrs.to_megapascals(70000.0), places=1)
+		self.assertAlmostEqual(1.645198026316, unit_conversions.pressure.torrs.to_megapascals(12340.0), places=1)
+		self.assertAlmostEqual(1.466546052632, unit_conversions.pressure.torrs.to_megapascals(11000.0), places=1)
 
 	def test_convert_known_torrs_to_millimetres_of_mercury(self):
-		self.assertAlmostEqual(8.099998846023, units.pressure.torrs.to_millimetres_of_mercury(8.1), places=1)
-		self.assertAlmostEqual(6.999999002736, units.pressure.torrs.to_millimetres_of_mercury(7.0), places=1)
-		self.assertAlmostEqual(4.499999358902, units.pressure.torrs.to_millimetres_of_mercury(4.5), places=1)
+		self.assertAlmostEqual(8.099998846023, unit_conversions.pressure.torrs.to_millimetres_of_mercury(8.1), places=1)
+		self.assertAlmostEqual(6.999999002736, unit_conversions.pressure.torrs.to_millimetres_of_mercury(7.0), places=1)
+		self.assertAlmostEqual(4.499999358902, unit_conversions.pressure.torrs.to_millimetres_of_mercury(4.5), places=1)
 
 	def test_convert_known_torrs_to_inches_of_mercury(self):
-		self.assertAlmostEqual(9.842518282812, units.pressure.torrs.to_inches_of_mercury(250.0), places=1)
-		self.assertAlmostEqual(31.98818441914, units.pressure.torrs.to_inches_of_mercury(812.5), places=1)
-		self.assertAlmostEqual(1.771653290906, units.pressure.torrs.to_inches_of_mercury(45.0), places=1)
+		self.assertAlmostEqual(9.842518282812, unit_conversions.pressure.torrs.to_inches_of_mercury(250.0), places=1)
+		self.assertAlmostEqual(31.98818441914, unit_conversions.pressure.torrs.to_inches_of_mercury(812.5), places=1)
+		self.assertAlmostEqual(1.771653290906, unit_conversions.pressure.torrs.to_inches_of_mercury(45.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

@@ -5,24 +5,24 @@
 # </auto-generated>
 
 import unittest
-import units.acceleration.feet_per_second_squared
+import unit_conversions.acceleration.feet_per_second_squared
 
 class TestFeetPerSecondSquaredMethods(unittest.TestCase):
 
 	def test_convert_known_feet_per_second_squared_to_metres_per_second_squared(self):
-		self.assertAlmostEqual(12.861036, units.acceleration.feet_per_second_squared.to_metres_per_second_squared(42.195), places=1)
-		self.assertAlmostEqual(1.548384, units.acceleration.feet_per_second_squared.to_metres_per_second_squared(5.08), places=1)
-		self.assertAlmostEqual(1.3716, units.acceleration.feet_per_second_squared.to_metres_per_second_squared(4.5), places=1)
+		self.assertAlmostEqual(12.861036, unit_conversions.acceleration.feet_per_second_squared.to_metres_per_second_squared(42.195), places=1)
+		self.assertAlmostEqual(1.548384, unit_conversions.acceleration.feet_per_second_squared.to_metres_per_second_squared(5.08), places=1)
+		self.assertAlmostEqual(1.3716, unit_conversions.acceleration.feet_per_second_squared.to_metres_per_second_squared(4.5), places=1)
 
 	def test_convert_known_feet_per_second_squared_to_centimetres_per_second_squared(self):
-		self.assertAlmostEqual(4572.0, units.acceleration.feet_per_second_squared.to_centimetres_per_second_squared(150.0), places=1)
-		self.assertAlmostEqual(154.8384, units.acceleration.feet_per_second_squared.to_centimetres_per_second_squared(5.08), places=1)
-		self.assertAlmostEqual(204.216, units.acceleration.feet_per_second_squared.to_centimetres_per_second_squared(6.7), places=1)
+		self.assertAlmostEqual(4572.0, unit_conversions.acceleration.feet_per_second_squared.to_centimetres_per_second_squared(150.0), places=1)
+		self.assertAlmostEqual(154.8384, unit_conversions.acceleration.feet_per_second_squared.to_centimetres_per_second_squared(5.08), places=1)
+		self.assertAlmostEqual(204.216, unit_conversions.acceleration.feet_per_second_squared.to_centimetres_per_second_squared(6.7), places=1)
 
 	def test_convert_known_feet_per_second_squared_to_standard_gravity(self):
-		self.assertAlmostEqual(2.17566651201, units.acceleration.feet_per_second_squared.to_standard_gravity(70.0), places=1)
-		self.assertAlmostEqual(7.770237542892, units.acceleration.feet_per_second_squared.to_standard_gravity(250.0), places=1)
-		self.assertAlmostEqual(5.283761529166, units.acceleration.feet_per_second_squared.to_standard_gravity(170.0), places=1)
+		self.assertAlmostEqual(2.17566651201, unit_conversions.acceleration.feet_per_second_squared.to_standard_gravity(70.0), places=1)
+		self.assertAlmostEqual(7.770237542892, unit_conversions.acceleration.feet_per_second_squared.to_standard_gravity(250.0), places=1)
+		self.assertAlmostEqual(5.283761529166, unit_conversions.acceleration.feet_per_second_squared.to_standard_gravity(170.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

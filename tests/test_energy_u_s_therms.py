@@ -5,54 +5,54 @@
 # </auto-generated>
 
 import unittest
-import units.energy.u_s_therms
+import unit_conversions.energy.u_s_therms
 
 class TestUSThermsMethods(unittest.TestCase):
 
 	def test_convert_known_u_s_therms_to_kilojoules(self):
-		self.assertAlmostEqual(949.3236, units.energy.u_s_therms.to_kilojoules(0.009), places=1)
-		self.assertAlmostEqual(445074.5478, units.energy.u_s_therms.to_kilojoules(4.2195), places=1)
-		self.assertAlmostEqual(116028.44, units.energy.u_s_therms.to_kilojoules(1.1), places=1)
+		self.assertAlmostEqual(949.3236, unit_conversions.energy.u_s_therms.to_kilojoules(0.009), places=1)
+		self.assertAlmostEqual(445074.5478, unit_conversions.energy.u_s_therms.to_kilojoules(4.2195), places=1)
+		self.assertAlmostEqual(116028.44, unit_conversions.energy.u_s_therms.to_kilojoules(1.1), places=1)
 
 	def test_convert_known_u_s_therms_to_kilocalories(self):
-		self.assertAlmostEqual(27731.484079398004, units.energy.u_s_therms.to_kilocalories(1.1), places=1)
-		self.assertAlmostEqual(1008.417, units.energy.u_s_therms.to_kilocalories(0.04), places=1)
-		self.assertAlmostEqual(310.088174, units.energy.u_s_therms.to_kilocalories(0.0123), places=1)
+		self.assertAlmostEqual(27731.484079398004, unit_conversions.energy.u_s_therms.to_kilocalories(1.1), places=1)
+		self.assertAlmostEqual(1008.417, unit_conversions.energy.u_s_therms.to_kilocalories(0.04), places=1)
+		self.assertAlmostEqual(310.088174, unit_conversions.energy.u_s_therms.to_kilocalories(0.0123), places=1)
 
 	def test_convert_known_u_s_therms_to_joules(self):
-		self.assertAlmostEqual(843843.2, units.energy.u_s_therms.to_joules(0.008), places=1)
-		self.assertAlmostEqual(358.633, units.energy.u_s_therms.to_joules(3.4e-6), places=1)
-		self.assertAlmostEqual(715157.112, units.energy.u_s_therms.to_joules(0.00678), places=1)
+		self.assertAlmostEqual(843843.2, unit_conversions.energy.u_s_therms.to_joules(0.008), places=1)
+		self.assertAlmostEqual(358.633, unit_conversions.energy.u_s_therms.to_joules(3.4e-6), places=1)
+		self.assertAlmostEqual(715157.112, unit_conversions.energy.u_s_therms.to_joules(0.00678), places=1)
 
 	def test_convert_known_u_s_therms_to_btu(self):
-		self.assertAlmostEqual(665.8409891, units.energy.u_s_therms.to_btu(0.00666), places=1)
-		self.assertAlmostEqual(199952.249, units.energy.u_s_therms.to_btu(2.0), places=1)
-		self.assertAlmostEqual(89978.51204, units.energy.u_s_therms.to_btu(0.9), places=1)
+		self.assertAlmostEqual(665.8409891, unit_conversions.energy.u_s_therms.to_btu(0.00666), places=1)
+		self.assertAlmostEqual(199952.249, unit_conversions.energy.u_s_therms.to_btu(2.0), places=1)
+		self.assertAlmostEqual(89978.51204, unit_conversions.energy.u_s_therms.to_btu(0.9), places=1)
 
 	def test_convert_known_u_s_therms_to_calories(self):
-		self.assertAlmostEqual(75631.262, units.energy.u_s_therms.to_calories(0.003), places=1)
-		self.assertAlmostEqual(171430.856, units.energy.u_s_therms.to_calories(6.8e-3), places=1)
-		self.assertAlmostEqual(20168.3365, units.energy.u_s_therms.to_calories(0.0008), places=1)
+		self.assertAlmostEqual(75631.262, unit_conversions.energy.u_s_therms.to_calories(0.003), places=1)
+		self.assertAlmostEqual(171430.856, unit_conversions.energy.u_s_therms.to_calories(6.8e-3), places=1)
+		self.assertAlmostEqual(20168.3365, unit_conversions.energy.u_s_therms.to_calories(0.0008), places=1)
 
 	def test_convert_known_u_s_therms_to_watt_hours(self):
-		self.assertAlmostEqual(175800.59, units.energy.u_s_therms.to_watt_hours(6.0), places=1)
-		self.assertAlmostEqual(55670.189, units.energy.u_s_therms.to_watt_hours(1.9), places=1)
-		self.assertAlmostEqual(2051.008, units.energy.u_s_therms.to_watt_hours(0.07), places=1)
+		self.assertAlmostEqual(175800.59, unit_conversions.energy.u_s_therms.to_watt_hours(6.0), places=1)
+		self.assertAlmostEqual(55670.189, unit_conversions.energy.u_s_therms.to_watt_hours(1.9), places=1)
+		self.assertAlmostEqual(2051.008, unit_conversions.energy.u_s_therms.to_watt_hours(0.07), places=1)
 
 	def test_convert_known_u_s_therms_to_kilowatt_hours(self):
-		self.assertAlmostEqual(26.3701, units.energy.u_s_therms.to_kilowatt_hours(0.9), places=1)
-		self.assertAlmostEqual(231.471, units.energy.u_s_therms.to_kilowatt_hours(7.9), places=1)
-		self.assertAlmostEqual(41.0202, units.energy.u_s_therms.to_kilowatt_hours(1.4), places=1)
+		self.assertAlmostEqual(26.3701, unit_conversions.energy.u_s_therms.to_kilowatt_hours(0.9), places=1)
+		self.assertAlmostEqual(231.471, unit_conversions.energy.u_s_therms.to_kilowatt_hours(7.9), places=1)
+		self.assertAlmostEqual(41.0202, unit_conversions.energy.u_s_therms.to_kilowatt_hours(1.4), places=1)
 
 	def test_convert_known_u_s_therms_to_foot_pounds(self):
-		self.assertAlmostEqual(630166.6392981, units.energy.u_s_therms.to_foot_pounds(0.0081), places=1)
-		self.assertAlmostEqual(194495.8763266, units.energy.u_s_therms.to_foot_pounds(0.0025), places=1)
-		self.assertAlmostEqual(116697.5257959, units.energy.u_s_therms.to_foot_pounds(0.0015), places=1)
+		self.assertAlmostEqual(630166.6392981, unit_conversions.energy.u_s_therms.to_foot_pounds(0.0081), places=1)
+		self.assertAlmostEqual(194495.8763266, unit_conversions.energy.u_s_therms.to_foot_pounds(0.0025), places=1)
+		self.assertAlmostEqual(116697.5257959, unit_conversions.energy.u_s_therms.to_foot_pounds(0.0015), places=1)
 
 	def test_convert_known_u_s_therms_to_electronvolts(self):
-		self.assertAlmostEqual(131605.5390682, units.energy.u_s_therms.to_electronvolts(1.999e-22), places=1)
-		self.assertAlmostEqual(598446.398264, units.energy.u_s_therms.to_electronvolts(9.09e-22), places=1)
-		self.assertAlmostEqual(724192.5611555, units.energy.u_s_therms.to_electronvolts(1.1e-21), places=1)
+		self.assertAlmostEqual(131605.5390682, unit_conversions.energy.u_s_therms.to_electronvolts(1.999e-22), places=1)
+		self.assertAlmostEqual(598446.398264, unit_conversions.energy.u_s_therms.to_electronvolts(9.09e-22), places=1)
+		self.assertAlmostEqual(724192.5611555, unit_conversions.energy.u_s_therms.to_electronvolts(1.1e-21), places=1)
 
 if __name__ == '__main__':
     unittest.main()

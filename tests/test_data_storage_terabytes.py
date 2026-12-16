@@ -5,114 +5,114 @@
 # </auto-generated>
 
 import unittest
-import units.data_storage.terabytes
+import unit_conversions.data_storage.terabytes
 
 class TestTerabytesMethods(unittest.TestCase):
 
 	def test_convert_known_terabytes_to_bits(self):
-		self.assertAlmostEqual(640000000.0, units.data_storage.terabytes.to_bits(0.00008), places=1)
-		self.assertAlmostEqual(9.6, units.data_storage.terabytes.to_bits(1.2e-12), places=1)
-		self.assertAlmostEqual(7.2e+13, units.data_storage.terabytes.to_bits(9.0), places=1)
+		self.assertAlmostEqual(640000000.0, unit_conversions.data_storage.terabytes.to_bits(0.00008), places=1)
+		self.assertAlmostEqual(9.6, unit_conversions.data_storage.terabytes.to_bits(1.2e-12), places=1)
+		self.assertAlmostEqual(7.2e+13, unit_conversions.data_storage.terabytes.to_bits(9.0), places=1)
 
 	def test_convert_known_terabytes_to_kilobits(self):
-		self.assertAlmostEqual(72000000.0, units.data_storage.terabytes.to_kilobits(0.009), places=1)
-		self.assertAlmostEqual(11200.0, units.data_storage.terabytes.to_kilobits(1.4e-6), places=1)
-		self.assertAlmostEqual(488000.0, units.data_storage.terabytes.to_kilobits(6.1e-5), places=1)
+		self.assertAlmostEqual(72000000.0, unit_conversions.data_storage.terabytes.to_kilobits(0.009), places=1)
+		self.assertAlmostEqual(11200.0, unit_conversions.data_storage.terabytes.to_kilobits(1.4e-6), places=1)
+		self.assertAlmostEqual(488000.0, unit_conversions.data_storage.terabytes.to_kilobits(6.1e-5), places=1)
 
 	def test_convert_known_terabytes_to_kibibits(self):
-		self.assertAlmostEqual(7031250.0, units.data_storage.terabytes.to_kibibits(0.0009), places=1)
-		self.assertAlmostEqual(96093.75, units.data_storage.terabytes.to_kibibits(1.23e-5), places=1)
-		self.assertAlmostEqual(781250.0, units.data_storage.terabytes.to_kibibits(0.0001), places=1)
+		self.assertAlmostEqual(7031250.0, unit_conversions.data_storage.terabytes.to_kibibits(0.0009), places=1)
+		self.assertAlmostEqual(96093.75, unit_conversions.data_storage.terabytes.to_kibibits(1.23e-5), places=1)
+		self.assertAlmostEqual(781250.0, unit_conversions.data_storage.terabytes.to_kibibits(0.0001), places=1)
 
 	def test_convert_known_terabytes_to_megabits(self):
-		self.assertAlmostEqual(40000.0, units.data_storage.terabytes.to_megabits(0.005), places=1)
-		self.assertAlmostEqual(984.0, units.data_storage.terabytes.to_megabits(0.000123), places=1)
-		self.assertAlmostEqual(480.0, units.data_storage.terabytes.to_megabits(0.00006), places=1)
+		self.assertAlmostEqual(40000.0, unit_conversions.data_storage.terabytes.to_megabits(0.005), places=1)
+		self.assertAlmostEqual(984.0, unit_conversions.data_storage.terabytes.to_megabits(0.000123), places=1)
+		self.assertAlmostEqual(480.0, unit_conversions.data_storage.terabytes.to_megabits(0.00006), places=1)
 
 	def test_convert_known_terabytes_to_mebibits(self):
-		self.assertAlmostEqual(61035.156, units.data_storage.terabytes.to_mebibits(0.008), places=1)
-		self.assertAlmostEqual(15258789.0625, units.data_storage.terabytes.to_mebibits(2.0), places=1)
-		self.assertAlmostEqual(511169.4335938, units.data_storage.terabytes.to_mebibits(0.067), places=1)
+		self.assertAlmostEqual(61035.156, unit_conversions.data_storage.terabytes.to_mebibits(0.008), places=1)
+		self.assertAlmostEqual(15258789.0625, unit_conversions.data_storage.terabytes.to_mebibits(2.0), places=1)
+		self.assertAlmostEqual(511169.4335938, unit_conversions.data_storage.terabytes.to_mebibits(0.067), places=1)
 
 	def test_convert_known_terabytes_to_gigabits(self):
-		self.assertAlmostEqual(64.0, units.data_storage.terabytes.to_gigabits(0.008), places=1)
-		self.assertAlmostEqual(0.0024, units.data_storage.terabytes.to_gigabits(3.0e-7), places=1)
-		self.assertAlmostEqual(1.84, units.data_storage.terabytes.to_gigabits(0.00023), places=1)
+		self.assertAlmostEqual(64.0, unit_conversions.data_storage.terabytes.to_gigabits(0.008), places=1)
+		self.assertAlmostEqual(0.0024, unit_conversions.data_storage.terabytes.to_gigabits(3.0e-7), places=1)
+		self.assertAlmostEqual(1.84, unit_conversions.data_storage.terabytes.to_gigabits(0.00023), places=1)
 
 	def test_convert_known_terabytes_to_gibibits(self):
-		self.assertAlmostEqual(24586.91596985, units.data_storage.terabytes.to_gibibits(3.3), places=1)
-		self.assertAlmostEqual(89406.96716309, units.data_storage.terabytes.to_gibibits(12.0), places=1)
-		self.assertAlmostEqual(18626.45149231, units.data_storage.terabytes.to_gibibits(2.5), places=1)
+		self.assertAlmostEqual(24586.91596985, unit_conversions.data_storage.terabytes.to_gibibits(3.3), places=1)
+		self.assertAlmostEqual(89406.96716309, unit_conversions.data_storage.terabytes.to_gibibits(12.0), places=1)
+		self.assertAlmostEqual(18626.45149231, unit_conversions.data_storage.terabytes.to_gibibits(2.5), places=1)
 
 	def test_convert_known_terabytes_to_terabits(self):
-		self.assertAlmostEqual(40.0, units.data_storage.terabytes.to_terabits(5.0), places=1)
-		self.assertAlmostEqual(9.84, units.data_storage.terabytes.to_terabits(1.23), places=1)
-		self.assertAlmostEqual(6400.0, units.data_storage.terabytes.to_terabits(800.0), places=1)
+		self.assertAlmostEqual(40.0, unit_conversions.data_storage.terabytes.to_terabits(5.0), places=1)
+		self.assertAlmostEqual(9.84, unit_conversions.data_storage.terabytes.to_terabits(1.23), places=1)
+		self.assertAlmostEqual(6400.0, unit_conversions.data_storage.terabytes.to_terabits(800.0), places=1)
 
 	def test_convert_known_terabytes_to_tebibits(self):
-		self.assertAlmostEqual(32.74180926383, units.data_storage.terabytes.to_tebibits(4.5), places=1)
-		self.assertAlmostEqual(24.01066012681, units.data_storage.terabytes.to_tebibits(3.3), places=1)
-		self.assertAlmostEqual(5.093170329928, units.data_storage.terabytes.to_tebibits(0.7), places=1)
+		self.assertAlmostEqual(32.74180926383, unit_conversions.data_storage.terabytes.to_tebibits(4.5), places=1)
+		self.assertAlmostEqual(24.01066012681, unit_conversions.data_storage.terabytes.to_tebibits(3.3), places=1)
+		self.assertAlmostEqual(5.093170329928, unit_conversions.data_storage.terabytes.to_tebibits(0.7), places=1)
 
 	def test_convert_known_terabytes_to_petabits(self):
-		self.assertAlmostEqual(9.6, units.data_storage.terabytes.to_petabits(1200.0), places=1)
-		self.assertAlmostEqual(6.5, units.data_storage.terabytes.to_petabits(812.5), places=1)
-		self.assertAlmostEqual(7.9008, units.data_storage.terabytes.to_petabits(987.6), places=1)
+		self.assertAlmostEqual(9.6, unit_conversions.data_storage.terabytes.to_petabits(1200.0), places=1)
+		self.assertAlmostEqual(6.5, unit_conversions.data_storage.terabytes.to_petabits(812.5), places=1)
+		self.assertAlmostEqual(7.9008, unit_conversions.data_storage.terabytes.to_petabits(987.6), places=1)
 
 	def test_convert_known_terabytes_to_pebibits(self):
-		self.assertAlmostEqual(4.547473508865, units.data_storage.terabytes.to_pebibits(640.0), places=1)
-		self.assertAlmostEqual(8.76809735928, units.data_storage.terabytes.to_pebibits(1234.0), places=1)
-		self.assertAlmostEqual(1.420374928784, units.data_storage.terabytes.to_pebibits(199.9), places=1)
+		self.assertAlmostEqual(4.547473508865, unit_conversions.data_storage.terabytes.to_pebibits(640.0), places=1)
+		self.assertAlmostEqual(8.76809735928, unit_conversions.data_storage.terabytes.to_pebibits(1234.0), places=1)
+		self.assertAlmostEqual(1.420374928784, unit_conversions.data_storage.terabytes.to_pebibits(199.9), places=1)
 
 	def test_convert_known_terabytes_to_bytes(self):
-		self.assertAlmostEqual(713000.0, units.data_storage.terabytes.to_bytes(7.13e-7), places=1)
-		self.assertAlmostEqual(450000.0, units.data_storage.terabytes.to_bytes(4.5e-7), places=1)
-		self.assertAlmostEqual(250000.0, units.data_storage.terabytes.to_bytes(2.5e-7), places=1)
+		self.assertAlmostEqual(713000.0, unit_conversions.data_storage.terabytes.to_bytes(7.13e-7), places=1)
+		self.assertAlmostEqual(450000.0, unit_conversions.data_storage.terabytes.to_bytes(4.5e-7), places=1)
+		self.assertAlmostEqual(250000.0, unit_conversions.data_storage.terabytes.to_bytes(2.5e-7), places=1)
 
 	def test_convert_known_terabytes_to_kilobytes(self):
-		self.assertAlmostEqual(900000.0, units.data_storage.terabytes.to_kilobytes(0.0009), places=1)
-		self.assertAlmostEqual(314.0, units.data_storage.terabytes.to_kilobytes(3.14e-7), places=1)
-		self.assertAlmostEqual(630000.0, units.data_storage.terabytes.to_kilobytes(0.00063), places=1)
+		self.assertAlmostEqual(900000.0, unit_conversions.data_storage.terabytes.to_kilobytes(0.0009), places=1)
+		self.assertAlmostEqual(314.0, unit_conversions.data_storage.terabytes.to_kilobytes(3.14e-7), places=1)
+		self.assertAlmostEqual(630000.0, unit_conversions.data_storage.terabytes.to_kilobytes(0.00063), places=1)
 
 	def test_convert_known_terabytes_to_kibibytes(self):
-		self.assertAlmostEqual(195214.84375, units.data_storage.terabytes.to_kibibytes(0.0001999), places=1)
-		self.assertAlmostEqual(120507.8125, units.data_storage.terabytes.to_kibibytes(0.0001234), places=1)
-		self.assertAlmostEqual(770507.8125, units.data_storage.terabytes.to_kibibytes(0.000789), places=1)
+		self.assertAlmostEqual(195214.84375, unit_conversions.data_storage.terabytes.to_kibibytes(0.0001999), places=1)
+		self.assertAlmostEqual(120507.8125, unit_conversions.data_storage.terabytes.to_kibibytes(0.0001234), places=1)
+		self.assertAlmostEqual(770507.8125, unit_conversions.data_storage.terabytes.to_kibibytes(0.000789), places=1)
 
 	def test_convert_known_terabytes_to_megabytes(self):
-		self.assertAlmostEqual(9000.0, units.data_storage.terabytes.to_megabytes(0.009), places=1)
-		self.assertAlmostEqual(234000.0, units.data_storage.terabytes.to_megabytes(0.234), places=1)
-		self.assertAlmostEqual(2.0e+6, units.data_storage.terabytes.to_megabytes(2.0), places=1)
+		self.assertAlmostEqual(9000.0, unit_conversions.data_storage.terabytes.to_megabytes(0.009), places=1)
+		self.assertAlmostEqual(234000.0, unit_conversions.data_storage.terabytes.to_megabytes(0.234), places=1)
+		self.assertAlmostEqual(2.0e+6, unit_conversions.data_storage.terabytes.to_megabytes(2.0), places=1)
 
 	def test_convert_known_terabytes_to_mebibytes(self):
-		self.assertAlmostEqual(238418.5791016, units.data_storage.terabytes.to_mebibytes(0.25), places=1)
-		self.assertAlmostEqual(104904.1748047, units.data_storage.terabytes.to_mebibytes(0.11), places=1)
-		self.assertAlmostEqual(866889.9536133, units.data_storage.terabytes.to_mebibytes(0.909), places=1)
+		self.assertAlmostEqual(238418.5791016, unit_conversions.data_storage.terabytes.to_mebibytes(0.25), places=1)
+		self.assertAlmostEqual(104904.1748047, unit_conversions.data_storage.terabytes.to_mebibytes(0.11), places=1)
+		self.assertAlmostEqual(866889.9536133, unit_conversions.data_storage.terabytes.to_mebibytes(0.909), places=1)
 
 	def test_convert_known_terabytes_to_gigabytes(self):
-		self.assertAlmostEqual(2700.0, units.data_storage.terabytes.to_gigabytes(2.7), places=1)
-		self.assertAlmostEqual(900.0, units.data_storage.terabytes.to_gigabytes(0.9), places=1)
-		self.assertAlmostEqual(12.3, units.data_storage.terabytes.to_gigabytes(0.0123), places=1)
+		self.assertAlmostEqual(2700.0, unit_conversions.data_storage.terabytes.to_gigabytes(2.7), places=1)
+		self.assertAlmostEqual(900.0, unit_conversions.data_storage.terabytes.to_gigabytes(0.9), places=1)
+		self.assertAlmostEqual(12.3, unit_conversions.data_storage.terabytes.to_gigabytes(0.0123), places=1)
 
 	def test_convert_known_terabytes_to_gibibytes(self):
-		self.assertAlmostEqual(114925.2057076, units.data_storage.terabytes.to_gibibytes(123.4), places=1)
-		self.assertAlmostEqual(91977.41746902, units.data_storage.terabytes.to_gibibytes(98.76), places=1)
-		self.assertAlmostEqual(7543.712854385, units.data_storage.terabytes.to_gibibytes(8.1), places=1)
+		self.assertAlmostEqual(114925.2057076, unit_conversions.data_storage.terabytes.to_gibibytes(123.4), places=1)
+		self.assertAlmostEqual(91977.41746902, unit_conversions.data_storage.terabytes.to_gibibytes(98.76), places=1)
+		self.assertAlmostEqual(7543.712854385, unit_conversions.data_storage.terabytes.to_gibibytes(8.1), places=1)
 
 	def test_convert_known_terabytes_to_tebibytes(self):
-		self.assertAlmostEqual(10.91393642128, units.data_storage.terabytes.to_tebibytes(12.0), places=1)
-		self.assertAlmostEqual(4.620233085006, units.data_storage.terabytes.to_tebibytes(5.08), places=1)
-		self.assertAlmostEqual(6.36646291241, units.data_storage.terabytes.to_tebibytes(7.0), places=1)
+		self.assertAlmostEqual(10.91393642128, unit_conversions.data_storage.terabytes.to_tebibytes(12.0), places=1)
+		self.assertAlmostEqual(4.620233085006, unit_conversions.data_storage.terabytes.to_tebibytes(5.08), places=1)
+		self.assertAlmostEqual(6.36646291241, unit_conversions.data_storage.terabytes.to_tebibytes(7.0), places=1)
 
 	def test_convert_known_terabytes_to_petabytes(self):
-		self.assertAlmostEqual(9.09, units.data_storage.terabytes.to_petabytes(9090.0), places=1)
-		self.assertAlmostEqual(2.5, units.data_storage.terabytes.to_petabytes(2500.0), places=1)
-		self.assertAlmostEqual(3.66, units.data_storage.terabytes.to_petabytes(3660.0), places=1)
+		self.assertAlmostEqual(9.09, unit_conversions.data_storage.terabytes.to_petabytes(9090.0), places=1)
+		self.assertAlmostEqual(2.5, unit_conversions.data_storage.terabytes.to_petabytes(2500.0), places=1)
+		self.assertAlmostEqual(3.66, unit_conversions.data_storage.terabytes.to_petabytes(3660.0), places=1)
 
 	def test_convert_known_terabytes_to_pebibytes(self):
-		self.assertAlmostEqual(3.996802888651, units.data_storage.terabytes.to_pebibytes(4500.0), places=1)
-		self.assertAlmostEqual(6.332712132462, units.data_storage.terabytes.to_pebibytes(7130.0), places=1)
-		self.assertAlmostEqual(4.933831121434, units.data_storage.terabytes.to_pebibytes(5555.0), places=1)
+		self.assertAlmostEqual(3.996802888651, unit_conversions.data_storage.terabytes.to_pebibytes(4500.0), places=1)
+		self.assertAlmostEqual(6.332712132462, unit_conversions.data_storage.terabytes.to_pebibytes(7130.0), places=1)
+		self.assertAlmostEqual(4.933831121434, unit_conversions.data_storage.terabytes.to_pebibytes(5555.0), places=1)
 
 if __name__ == '__main__':
     unittest.main()

@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.mass.tonnes
+import unit_conversions.mass.tonnes
 
 class TestTonnesMethods(unittest.TestCase):
 
 	def test_convert_known_tonnes_to_milligrams(self):
-		self.assertAlmostEqual(9000000.0, units.mass.tonnes.to_milligrams(0.009), places=1)
-		self.assertAlmostEqual(810000.0, units.mass.tonnes.to_milligrams(0.00081), places=1)
-		self.assertAlmostEqual(1230000.0, units.mass.tonnes.to_milligrams(0.00123), places=1)
+		self.assertAlmostEqual(9000000.0, unit_conversions.mass.tonnes.to_milligrams(0.009), places=1)
+		self.assertAlmostEqual(810000.0, unit_conversions.mass.tonnes.to_milligrams(0.00081), places=1)
+		self.assertAlmostEqual(1230000.0, unit_conversions.mass.tonnes.to_milligrams(0.00123), places=1)
 
 	def test_convert_known_tonnes_to_grams(self):
-		self.assertAlmostEqual(1230.0, units.mass.tonnes.to_grams(0.00123), places=1)
-		self.assertAlmostEqual(800000.0, units.mass.tonnes.to_grams(0.8), places=1)
-		self.assertAlmostEqual(30000.0, units.mass.tonnes.to_grams(0.03), places=1)
+		self.assertAlmostEqual(1230.0, unit_conversions.mass.tonnes.to_grams(0.00123), places=1)
+		self.assertAlmostEqual(800000.0, unit_conversions.mass.tonnes.to_grams(0.8), places=1)
+		self.assertAlmostEqual(30000.0, unit_conversions.mass.tonnes.to_grams(0.03), places=1)
 
 	def test_convert_known_tonnes_to_kilograms(self):
-		self.assertAlmostEqual(30.0, units.mass.tonnes.to_kilograms(0.03), places=1)
-		self.assertAlmostEqual(4000.0, units.mass.tonnes.to_kilograms(4.0), places=1)
-		self.assertAlmostEqual(1200.0, units.mass.tonnes.to_kilograms(1.2), places=1)
+		self.assertAlmostEqual(30.0, unit_conversions.mass.tonnes.to_kilograms(0.03), places=1)
+		self.assertAlmostEqual(4000.0, unit_conversions.mass.tonnes.to_kilograms(4.0), places=1)
+		self.assertAlmostEqual(1200.0, unit_conversions.mass.tonnes.to_kilograms(1.2), places=1)
 
 	def test_convert_known_tonnes_to_ounces(self):
-		self.assertAlmostEqual(42328.754376824065, units.mass.tonnes.to_ounces(1.2), places=1)
-		self.assertAlmostEqual(28219.169584549378, units.mass.tonnes.to_ounces(0.8), places=1)
-		self.assertAlmostEqual(35.273962, units.mass.tonnes.to_ounces(0.001), places=1)
+		self.assertAlmostEqual(42328.754376824065, unit_conversions.mass.tonnes.to_ounces(1.2), places=1)
+		self.assertAlmostEqual(28219.169584549378, unit_conversions.mass.tonnes.to_ounces(0.8), places=1)
+		self.assertAlmostEqual(35.273962, unit_conversions.mass.tonnes.to_ounces(0.001), places=1)
 
 	def test_convert_known_tonnes_to_pounds(self):
-		self.assertAlmostEqual(2645.55, units.mass.tonnes.to_pounds(1.2), places=1)
-		self.assertAlmostEqual(1984.16, units.mass.tonnes.to_pounds(0.9), places=1)
-		self.assertAlmostEqual(74957.08, units.mass.tonnes.to_pounds(34.0), places=1)
+		self.assertAlmostEqual(2645.55, unit_conversions.mass.tonnes.to_pounds(1.2), places=1)
+		self.assertAlmostEqual(1984.16, unit_conversions.mass.tonnes.to_pounds(0.9), places=1)
+		self.assertAlmostEqual(74957.08, unit_conversions.mass.tonnes.to_pounds(34.0), places=1)
 
 	def test_convert_known_tonnes_to_stones(self):
-		self.assertAlmostEqual(1889.68, units.mass.tonnes.to_stones(12.0), places=1)
-		self.assertAlmostEqual(1322.77, units.mass.tonnes.to_stones(8.4), places=1)
-		self.assertAlmostEqual(47.2419, units.mass.tonnes.to_stones(0.3), places=1)
+		self.assertAlmostEqual(1889.68, unit_conversions.mass.tonnes.to_stones(12.0), places=1)
+		self.assertAlmostEqual(1322.77, unit_conversions.mass.tonnes.to_stones(8.4), places=1)
+		self.assertAlmostEqual(47.2419, unit_conversions.mass.tonnes.to_stones(0.3), places=1)
 
 	def test_convert_known_tonnes_to_carats(self):
-		self.assertAlmostEqual(15000.0, units.mass.tonnes.to_carats(0.003), places=1)
-		self.assertAlmostEqual(450000.0, units.mass.tonnes.to_carats(0.09), places=1)
-		self.assertAlmostEqual(6000.0, units.mass.tonnes.to_carats(0.0012), places=1)
+		self.assertAlmostEqual(15000.0, unit_conversions.mass.tonnes.to_carats(0.003), places=1)
+		self.assertAlmostEqual(450000.0, unit_conversions.mass.tonnes.to_carats(0.09), places=1)
+		self.assertAlmostEqual(6000.0, unit_conversions.mass.tonnes.to_carats(0.0012), places=1)
 
 	def test_convert_known_tonnes_to_u_s_tons(self):
-		self.assertAlmostEqual(78.59479646891, units.mass.tonnes.to_u_s_tons(71.3), places=1)
-		self.assertAlmostEqual(22.03520310538, units.mass.tonnes.to_u_s_tons(19.99), places=1)
-		self.assertAlmostEqual(136.0252157681, units.mass.tonnes.to_u_s_tons(123.4), places=1)
+		self.assertAlmostEqual(78.59479646891, unit_conversions.mass.tonnes.to_u_s_tons(71.3), places=1)
+		self.assertAlmostEqual(22.03520310538, unit_conversions.mass.tonnes.to_u_s_tons(19.99), places=1)
+		self.assertAlmostEqual(136.0252157681, unit_conversions.mass.tonnes.to_u_s_tons(123.4), places=1)
 
 	def test_convert_known_tonnes_to_imperial_tons(self):
-		self.assertAlmostEqual(41.52859443255, units.mass.tonnes.to_imperial_tons(42.195), places=1)
-		self.assertAlmostEqual(54.67267260879, units.mass.tonnes.to_imperial_tons(55.55), places=1)
-		self.assertAlmostEqual(11.81047833133, units.mass.tonnes.to_imperial_tons(12.0), places=1)
+		self.assertAlmostEqual(41.52859443255, unit_conversions.mass.tonnes.to_imperial_tons(42.195), places=1)
+		self.assertAlmostEqual(54.67267260879, unit_conversions.mass.tonnes.to_imperial_tons(55.55), places=1)
+		self.assertAlmostEqual(11.81047833133, unit_conversions.mass.tonnes.to_imperial_tons(12.0), places=1)
 
 	def test_convert_known_tonnes_to_atomic_mass_units(self):
-		self.assertAlmostEqual(305924.7502863, units.mass.tonnes.to_atomic_mass_units(5.08e-25), places=1)
-		self.assertAlmostEqual(198730.644871, units.mass.tonnes.to_atomic_mass_units(3.3e-25), places=1)
-		self.assertAlmostEqual(421549.8527567, units.mass.tonnes.to_atomic_mass_units(7.0e-25), places=1)
+		self.assertAlmostEqual(305924.7502863, unit_conversions.mass.tonnes.to_atomic_mass_units(5.08e-25), places=1)
+		self.assertAlmostEqual(198730.644871, unit_conversions.mass.tonnes.to_atomic_mass_units(3.3e-25), places=1)
+		self.assertAlmostEqual(421549.8527567, unit_conversions.mass.tonnes.to_atomic_mass_units(7.0e-25), places=1)
 
 if __name__ == '__main__':
     unittest.main()

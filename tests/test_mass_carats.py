@@ -5,59 +5,59 @@
 # </auto-generated>
 
 import unittest
-import units.mass.carats
+import unit_conversions.mass.carats
 
 class TestCaratsMethods(unittest.TestCase):
 
 	def test_convert_known_carats_to_milligrams(self):
-		self.assertAlmostEqual(420.0, units.mass.carats.to_milligrams(2.1), places=1)
-		self.assertAlmostEqual(24600.0, units.mass.carats.to_milligrams(123.0), places=1)
-		self.assertAlmostEqual(160.0, units.mass.carats.to_milligrams(0.8), places=1)
+		self.assertAlmostEqual(420.0, unit_conversions.mass.carats.to_milligrams(2.1), places=1)
+		self.assertAlmostEqual(24600.0, unit_conversions.mass.carats.to_milligrams(123.0), places=1)
+		self.assertAlmostEqual(160.0, unit_conversions.mass.carats.to_milligrams(0.8), places=1)
 
 	def test_convert_known_carats_to_grams(self):
-		self.assertAlmostEqual(0.16, units.mass.carats.to_grams(0.8), places=1)
-		self.assertAlmostEqual(0.3, units.mass.carats.to_grams(1.5), places=1)
-		self.assertAlmostEqual(2.4, units.mass.carats.to_grams(12.0), places=1)
+		self.assertAlmostEqual(0.16, unit_conversions.mass.carats.to_grams(0.8), places=1)
+		self.assertAlmostEqual(0.3, unit_conversions.mass.carats.to_grams(1.5), places=1)
+		self.assertAlmostEqual(2.4, unit_conversions.mass.carats.to_grams(12.0), places=1)
 
 	def test_convert_known_carats_to_kilograms(self):
-		self.assertAlmostEqual(0.2018, units.mass.carats.to_kilograms(1009.0), places=1)
-		self.assertAlmostEqual(0.1998, units.mass.carats.to_kilograms(999.0), places=1)
-		self.assertAlmostEqual(0.2469, units.mass.carats.to_kilograms(1234.5), places=1)
+		self.assertAlmostEqual(0.2018, unit_conversions.mass.carats.to_kilograms(1009.0), places=1)
+		self.assertAlmostEqual(0.1998, unit_conversions.mass.carats.to_kilograms(999.0), places=1)
+		self.assertAlmostEqual(0.2469, unit_conversions.mass.carats.to_kilograms(1234.5), places=1)
 
 	def test_convert_known_carats_to_tonnes(self):
-		self.assertAlmostEqual(0.2469134, units.mass.carats.to_tonnes(1234567.0), places=1)
-		self.assertAlmostEqual(1.9999998, units.mass.carats.to_tonnes(9999999.0), places=1)
-		self.assertAlmostEqual(0.199775598, units.mass.carats.to_tonnes(998877.99), places=1)
+		self.assertAlmostEqual(0.2469134, unit_conversions.mass.carats.to_tonnes(1234567.0), places=1)
+		self.assertAlmostEqual(1.9999998, unit_conversions.mass.carats.to_tonnes(9999999.0), places=1)
+		self.assertAlmostEqual(0.199775598, unit_conversions.mass.carats.to_tonnes(998877.99), places=1)
 
 	def test_convert_known_carats_to_ounces(self):
-		self.assertAlmostEqual(6.34931, units.mass.carats.to_ounces(900.0), places=1)
-		self.assertAlmostEqual(0.870914121, units.mass.carats.to_ounces(123.45), places=1)
-		self.assertAlmostEqual(5.64383, units.mass.carats.to_ounces(800.0), places=1)
+		self.assertAlmostEqual(6.34931, unit_conversions.mass.carats.to_ounces(900.0), places=1)
+		self.assertAlmostEqual(0.870914121, unit_conversions.mass.carats.to_ounces(123.45), places=1)
+		self.assertAlmostEqual(5.64383, unit_conversions.mass.carats.to_ounces(800.0), places=1)
 
 	def test_convert_known_carats_to_pounds(self):
-		self.assertAlmostEqual(0.440925, units.mass.carats.to_pounds(1000.0), places=1)
-		self.assertAlmostEqual(54.4347781, units.mass.carats.to_pounds(123456.0), places=1)
-		self.assertAlmostEqual(0.35274, units.mass.carats.to_pounds(800.0), places=1)
+		self.assertAlmostEqual(0.440925, unit_conversions.mass.carats.to_pounds(1000.0), places=1)
+		self.assertAlmostEqual(54.4347781, unit_conversions.mass.carats.to_pounds(123456.0), places=1)
+		self.assertAlmostEqual(0.35274, unit_conversions.mass.carats.to_pounds(800.0), places=1)
 
 	def test_convert_known_carats_to_stones(self):
-		self.assertAlmostEqual(0.2834515, units.mass.carats.to_stones(9000.0), places=1)
-		self.assertAlmostEqual(3.88819843, units.mass.carats.to_stones(123456.0), places=1)
-		self.assertAlmostEqual(2.519593906, units.mass.carats.to_stones(80000.8), places=1)
+		self.assertAlmostEqual(0.2834515, unit_conversions.mass.carats.to_stones(9000.0), places=1)
+		self.assertAlmostEqual(3.88819843, unit_conversions.mass.carats.to_stones(123456.0), places=1)
+		self.assertAlmostEqual(2.519593906, unit_conversions.mass.carats.to_stones(80000.8), places=1)
 
 	def test_convert_known_carats_to_u_s_tons(self):
-		self.assertAlmostEqual(2.177285301338, units.mass.carats.to_u_s_tons(9.876e+6), places=1)
-		self.assertAlmostEqual(7.275254652101, units.mass.carats.to_u_s_tons(3.3e+7), places=1)
-		self.assertAlmostEqual(1.119948291899, units.mass.carats.to_u_s_tons(5.08e+6), places=1)
+		self.assertAlmostEqual(2.177285301338, unit_conversions.mass.carats.to_u_s_tons(9.876e+6), places=1)
+		self.assertAlmostEqual(7.275254652101, unit_conversions.mass.carats.to_u_s_tons(3.3e+7), places=1)
+		self.assertAlmostEqual(1.119948291899, unit_conversions.mass.carats.to_u_s_tons(5.08e+6), places=1)
 
 	def test_convert_known_carats_to_imperial_tons(self):
-		self.assertAlmostEqual(2.362095666267, units.mass.carats.to_imperial_tons(1.2e+7), places=1)
-		self.assertAlmostEqual(9.999538320528, units.mass.carats.to_imperial_tons(5.08e+7), places=1)
-		self.assertAlmostEqual(1.59441457473, units.mass.carats.to_imperial_tons(8.1e+6), places=1)
+		self.assertAlmostEqual(2.362095666267, unit_conversions.mass.carats.to_imperial_tons(1.2e+7), places=1)
+		self.assertAlmostEqual(9.999538320528, unit_conversions.mass.carats.to_imperial_tons(5.08e+7), places=1)
+		self.assertAlmostEqual(1.59441457473, unit_conversions.mass.carats.to_imperial_tons(8.1e+6), places=1)
 
 	def test_convert_known_carats_to_atomic_mass_units(self):
-		self.assertAlmostEqual(508208.458202, units.mass.carats.to_atomic_mass_units(4.2195e-18), places=1)
-		self.assertAlmostEqual(180664.22261, units.mass.carats.to_atomic_mass_units(1.5e-18), places=1)
-		self.assertAlmostEqual(975586.8020941, units.mass.carats.to_atomic_mass_units(8.1e-18), places=1)
+		self.assertAlmostEqual(508208.458202, unit_conversions.mass.carats.to_atomic_mass_units(4.2195e-18), places=1)
+		self.assertAlmostEqual(180664.22261, unit_conversions.mass.carats.to_atomic_mass_units(1.5e-18), places=1)
+		self.assertAlmostEqual(975586.8020941, unit_conversions.mass.carats.to_atomic_mass_units(8.1e-18), places=1)
 
 if __name__ == '__main__':
     unittest.main()

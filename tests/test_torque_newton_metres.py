@@ -5,24 +5,24 @@
 # </auto-generated>
 
 import unittest
-import units.torque.newton_metres
+import unit_conversions.torque.newton_metres
 
 class TestNewtonMetresMethods(unittest.TestCase):
 
 	def test_convert_known_newton_metres_to_pound_force_feet(self):
-		self.assertAlmostEqual(14.74386736405, units.torque.newton_metres.to_pound_force_feet(19.99), places=1)
-		self.assertAlmostEqual(52.58818124347, units.torque.newton_metres.to_pound_force_feet(71.3), places=1)
-		self.assertAlmostEqual(72.84163786262, units.torque.newton_metres.to_pound_force_feet(98.76), places=1)
+		self.assertAlmostEqual(14.74386736405, unit_conversions.torque.newton_metres.to_pound_force_feet(19.99), places=1)
+		self.assertAlmostEqual(52.58818124347, unit_conversions.torque.newton_metres.to_pound_force_feet(71.3), places=1)
+		self.assertAlmostEqual(72.84163786262, unit_conversions.torque.newton_metres.to_pound_force_feet(98.76), places=1)
 
 	def test_convert_known_newton_metres_to_pound_force_inches(self):
-		self.assertAlmostEqual(221.2686447832, units.torque.newton_metres.to_pound_force_inches(25.0), places=1)
-		self.assertAlmostEqual(39.82835606097, units.torque.newton_metres.to_pound_force_inches(4.5), places=1)
-		self.assertAlmostEqual(6.195522053929, units.torque.newton_metres.to_pound_force_inches(0.7), places=1)
+		self.assertAlmostEqual(221.2686447832, unit_conversions.torque.newton_metres.to_pound_force_inches(25.0), places=1)
+		self.assertAlmostEqual(39.82835606097, unit_conversions.torque.newton_metres.to_pound_force_inches(4.5), places=1)
+		self.assertAlmostEqual(6.195522053929, unit_conversions.torque.newton_metres.to_pound_force_inches(0.7), places=1)
 
 	def test_convert_known_newton_metres_to_kilogram_force_metres(self):
-		self.assertAlmostEqual(10.07071731937, units.torque.newton_metres.to_kilogram_force_metres(98.76), places=1)
-		self.assertAlmostEqual(33.95654989217, units.torque.newton_metres.to_kilogram_force_metres(333.0), places=1)
-		self.assertAlmostEqual(8.045560920396, units.torque.newton_metres.to_kilogram_force_metres(78.9), places=1)
+		self.assertAlmostEqual(10.07071731937, unit_conversions.torque.newton_metres.to_kilogram_force_metres(98.76), places=1)
+		self.assertAlmostEqual(33.95654989217, unit_conversions.torque.newton_metres.to_kilogram_force_metres(333.0), places=1)
+		self.assertAlmostEqual(8.045560920396, unit_conversions.torque.newton_metres.to_kilogram_force_metres(78.9), places=1)
 
 if __name__ == '__main__':
     unittest.main()

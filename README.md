@@ -32,9 +32,9 @@ pip install unit-conversions
 Example of usage:
 
 ```
-import units.angle.radians
+from unit_conversions.angle import radians
 
-deg = units.angle.radians.to_degrees(4.5)
+deg = radians.to_degrees(4.5)
 ```
 
 Each unit of measure then includes functions to convert to each for example, converting each Temperature unit of measure to each other Temperature.
